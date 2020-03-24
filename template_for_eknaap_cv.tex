@@ -54,27 +54,26 @@ $endfor$
 \section{appointments}
 $for(appointment)$
 \subsection{$appointment.place$}
-\vspace*{-0.2cm}
-
-$for(appointment.items)$
- $if(appointment.items.dept)$
- \footnotesize{$appointment.items.dept$} \normalsize \\
- $endif$
-$appointment.items.position$\hspace*{\fill} $appointment.items.date$ \\
+$for(appointment.info)$
+\vspace*{-0.1cm}
+$appointment.info.position$ \footnotesize{$appointment.info.dept$} \normalsize \hspace*{\fill} $appointment.info.date$ \\
+\vspace*{0.2cm}
 $endfor$
+\vspace*{-0.3cm}
+
 $endfor$
 
 \section{education}
 % Education uses a different field called ``items.''
 $for(education)$
-\subsection{$education.degree$, \textnormal{$education.place$ \hspace*{\fill}$education.date$}}
+\subsection{\textnormal{$education.degree$, $education.place$ \hspace*{\fill}$education.date$}}
 
 $if(education.info)$
 $for(education.info)$
 $if(education.info.text)$
 % Store certain things in a field called 'text' to allow another field
 % for priority.
-\ind \hspace{0.35in} \footnotesize $education.info.text$ \normalsize \\
+\ind \hspace{0.25in} \footnotesize $education.info.text$ \normalsize \\
 $else$
 $education.info$ \\
 $endif$
@@ -106,6 +105,23 @@ $else$
 % Raise an error if some publication is neither public nor academic;
 % otherwise I'll lose some out of stupidity.
 \error \ind{$publication.title$}
+$endif$
+$endif$
+$endfor$
+
+\vspace{0.05in}
+\subsection{Book Chapters}
+
+$for(publication)$
+$if(publication.public)$
+$if(publication.book_chapter)$
+$if(publication.citekey)$
+\ind \cite{$publication.citekey$}.\\[.2cm]
+$else$
+$if(publication.author)$$publication.author$,$endif$
+\ind ``$publication.title$.'' $if(publication.journal)$\textit{$publication.journal$}$if(publication.journal_info)$, $publication.journal_info$$endif$.$endif$ $publication.date$$if(publication.description)$. $publication.description$$endif$.\\[.2cm]
+$endif$
+% End of block for tech reports 
 $endif$
 $endif$
 $endfor$
@@ -166,14 +182,17 @@ $endfor$
 \section{awards}
 
 $for(awards)$
-\ind $awards$\\[.15cm]
+\ind $awards.title$\hspace*{\fill}$awards.date$\\
+\textit{$awards.giver$}\\[.2cm]
 $endfor$
 
 \section{grants}
 
 $for(grants)$
-\ind $grants$\\[.15cm]
+\ind $grants.funder$\hspace*{\fill}$grants.date$\\
+\textit{$grants.title$}\\[.2cm]
 $endfor$
+
 
 \section{invited talks}
 

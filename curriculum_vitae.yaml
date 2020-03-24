@@ -4,7 +4,7 @@ address:
     - Center for Geospatial Sciences
     - Suite 159 Tomas Rivera Library
     - 900 University Ave
-    - Riverside, CA 92505
+    - Riverside, CA 92521
 email:             ek@knaaptime.com
 twitter:           "@knaaptime"
 www:               knaaptime.com
@@ -17,39 +17,39 @@ bibliography:      knaap.bib
 
 appointment:
 
-  -
-    place:         University of California-Riverside
-    items:
-      -
-        position:  Associate Director
-        dept:      Center for Geospatial Sciences
-        date:      2019 –         
-      -
-        position:  Postdoctoral Scholar
-        dept:      School of Public Policy & Center for Geospatial Sciences
-        date:      2018 – 2019
-   
-  -
+- 
+  place:         University of California-Riverside
+  info:
+    - 
+      position:  Associate Director
+      dept:      Center for Geospatial Sciences
+      date:      2019 – Present
+    - 
+      position:  Postdoctoral Scholar
+      dept:      School of Public Policy & Center for Geospatial Sciences
+      date:      2018 – 2019
+
+-
     place:         University of Illinois at Chicago
-    items:
-      -
-        position:  Visiting Assistant Professor & Postdoctoral Research Associate
-        dept:      Dept. of Urban Planning and Policy
-        date:      2017 – 2018
-  -
+    info:
+    -
+      position:  Visiting Assistant Professor
+      dept:      Dept. of Urban Planning and Policy
+      date:      2017 – 2018
+-
     place:         University of Maryland 
-    items:
-      -
-        position:  Adjunct Professor
-        dept:      Dept. of Urban Studies and Planning & School of Information Studies
-        date:      2016 – 2017
-  -
+    info:
+    - 
+      position:  Adjunct Professor
+      dept:      Dept. of Urban Studies and Planning & School of Information Studies
+      date:      2016 – 2017
+-
     place:         Enterprise Community Partners, Inc.
-    items:
-      -
-        position:  Bart Harvey Postdoctoral Research Fellow
-        dept:      Knowledge, Impact, & Strategy Team
-        date:      2016 – 2017
+    info:
+    -
+      position:  Bart Harvey Postdoctoral Research Fellow
+      dept:      Knowledge, Impact, & Strategy Team
+      date:      2016 – 2017
 
   # -
   #   place:       University of Maryland
@@ -64,17 +64,17 @@ appointment:
 
 education:
   -
-    degree:        Ph.D. -  University of Maryland 
+    degree:        Ph.D. -  *University of Maryland*
     place:         Urban and Regional Planning & Design
-    date:          2016
+    date:          2013 -- 2016
   -
-    degree:        M.A.  -  University of Maryland
+    degree:        M.A.  -  *University of Maryland*
     place:         Community Planning
-    date:          2013
+    date:          2011 -- 2013
   -
-    degree:        B.A.  -  University of Maryland
+    degree:        B.A.  -  *University of Maryland*
     place:         Sociology
-    date:          2011
+    date:          2006 -- 2011
 
 publication:
 
@@ -118,17 +118,6 @@ publication:
     public:        true
     manuscript:    true
 
-
-  -
-    title: "Neighborhood Change in the United States: A Comparison of Sequence Analysis Methods"
-    author:        "Wei Kang, Sergio Rey, Levi Wolf, **Elijah Knaap** & Su Han"
-    journal:       "Computers, Environment, and Urban Systems"
-    date:          "Under Review"
-    twopage:       true
-    public:        true
-    manuscript:    true
-
-
   - 
     title:         "Comparative Spatial Segregation Analytics"
     author:        "Sergio Rey, Renan Xavier Cortes & **Elijah Knaap**"
@@ -153,14 +142,21 @@ publication:
 
 
   -
-    title:         "Machines Learn the Chicago School: Modeling Multidimensional Neighborhood Change as a Spatial Markov Process"
-    author:        "**Elijah Knaap**, Levi Wolf, & Sergio Rey"
-    journal:       "Urban Studies"
+    title:         "High-Resolution Spatio-Temporal Segregation Dynamics in U.S. Neighborhoods and Laborhoods"
+    author:        "**Elijah Knaap**, Sergio Rey, Renan Xavier Cortes, & Wei Kang"
     date:          "In Progress"
     twopage:       true
     public:        true
     manuscript:    true
 
+  -
+    title:         "Machines Learn the Chicago School: Modeling Multidimensional Neighborhood Change as a Spatial Markov Process"
+    author:        "**Elijah Knaap**, Sergio Rey Levi Wolf, & Nicholas Finio"
+    journal:       "Urban Studies"
+    date:          "In Progress"
+    twopage:       true
+    public:        true
+    manuscript:    true
 
   -
     title:         "Spatial Informatics for Measuring Urban Inequality in International Contexts"
@@ -170,6 +166,12 @@ publication:
     public:        true
     manuscript:    true
 
+  -
+    citekey: Rey2020
+    manuscript: true
+    twopage: true
+    public: true
+    date: "Under Review"
 #  -
 #    title: "Gentrification With a White Picket Fence: Neighborhood Upgrading in US Suburbs, 1980-2016"
 #    author:       "Nicholas Finio & **Elijah Knaap**"
@@ -200,6 +202,11 @@ publication:
 
 
 ### Start `published` section
+  -
+    citekey: Kang2020a
+    peer_reviewed: true
+    academic: true
+
   -
     citekey: Cortes2019a
     peer_reviewed: true
@@ -245,11 +252,6 @@ publication:
     academic:      true
     peer_reviewed: true
 
-  - 
-    citekey:       Nedovic-Budic2018
-    academic:      true
-    peer_reviewed: true
-
   -
     citekey:       Knaap2017
     academic:      true
@@ -276,7 +278,34 @@ publication:
     citekey:       mishra2014locating
     academic:      true
     peer_reviewed: true
-    
+
+
+# Book Chapters
+
+  -
+    title: "The Spatial Analysis of Gentrification: Techniques for Modeling a Multidimensional Urban Process"
+    author:        "**Elijah Knaap**"
+    journal:       "The Handbook of Spatial Analysis in the Social Sciences"
+    journal_info: "Eds: Sergio Rey & Rachel Franklin" 
+    date:          "Forthcoming"
+    twopage:       true
+    public:        true
+    book_chapter:    true
+  -
+    title: Smart Growth Without Gentrification?
+    author:        "Nicholas Finio & **Elijah Knaap**"
+    journal:       "The Handbook on Smart Growth"
+    journal_info: "Eds: Gerrit Knaap, Rebecca Lewis, & Arnab Chakraborty" 
+    date:          "Forthcoming"
+    twopage:       true
+    public:        true
+    book_chapter:    true
+
+  - 
+    citekey:       Nedovic-Budic2018
+    public:      true
+    book_chapter: true
+
 
 # Reports
   -
@@ -305,7 +334,12 @@ publication:
 
 # Software
 software:
-    
+  -
+    citekey:       Knaap2020
+    twopage:       true
+    academic:        true
+    software:        true
+
   -
     citekey:       Knaap2019
     twopage:       true
@@ -349,6 +383,14 @@ invited_talk:
 
 
 conference:
+
+-
+  title:           "Machines Learn the Chicago School: Modeling Multidimensional Neighborhood Change with Spatial Markov Chains"
+  author:          Elijah Knaap, Sergio Rey & Levi Wolf
+  host:            Symposium on Predicting Neighborhood Change Using Big Data and Machine Learning
+  place:           Berkeley, California
+  date:            January, 2020
+  twopage:         true
 
 -
   title:           "Comparing Spatial Inequality in International Contexts"
@@ -518,17 +560,17 @@ teaching:
   type:            Graduate
 
 -
-  title: "`URSP 688Q`: Intermediate GIS (Co-Taught with Chao Liu)"
+  title: "`URSP 688Q`: Intermediate GIS (Co-Instructor)"
   date:            Spring 2014
   type:            Graduate
 
 -
-  title: "`URSP 688G`: Urban Planning Technology; (Co-Taught with Chao Liu)"
+  title: "`URSP 688G`: Urban Planning Technology (Co-Instructor)"
   date:            Fall 2014
   type:            Graduate
 
 -
-  title: "`URSP 688G`: Urban Planning Technology; (Co-Taught with Chao Liu)"
+  title: "`URSP 688G`: Urban Planning Technology (Co-Instructor)"
   date:            Spring 2013
   type:            Graduate
 
@@ -549,15 +591,43 @@ media_coverage:
 
 
 grants:
-  - "All S.T.A.R. fellowship, $10,000 fellowship from the University of Maryland Graduate School"
-  - "URSP Course Development, $10,000 grant from UMD Department of Urban Studies and Planning. Course: Urban Planning Technology (with Chao Liu). 2012-2013."
-  - "URSP Course Development, $10,000 grant from UMD Department of Urban Studies and Planning. Course: Intermediate Geographic Information Systems (with Chao Liu). 2013-2014."
+-
+  title:  "RIDIR: Scalable Geospatial Analytics for Social Science Research"
+  funder: "National Science Foundation [#1831615](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1831615), $1,000,000 (Contributor)"
+  date: 2018 - Present
+
+-
+  title: "Comparative Regional Inequality Dynamics: Multiscalar and Multinational Perspectives"
+  funder: "National Science Foundation [#1759746](https://nsf.gov/awardsearch/showAward?AWD_ID=1759746&HistoricalAwards=false), $327,513 (Contributor)"
+  date: 2018 - Present
+
+-
+  title:  Neighborhoods in Space-Time Contexts
+  funder: "National Science Foundation [#1733705](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1733705), $319,949 (Contributor)"
+  date: 2017 - Present
+
 
 awards:
+- 
+  title: All S.T.A.R. Graduate Fellowship
+  giver: University of Maryland Graduate School 
+  date: 2015
 
-- Innovative Student Contribution to Planning Tools Award  - Scenario Planning Applications Network (2015)
-- Outstanding Graduate Assistant Award - National Center for Smart Growth (2014)
-- Robert Janes Award for contribution to the field of Urban Studies - University of Maryland Dept. of Urban Studies and Planning (2012)
+- 
+  title: Innovative Student Contribution to Planning Tools Award
+  giver: Scenario Planning Applications Network 
+  date: 2015
+
+- 
+  title: Outstanding Graduate Assistant Award
+  giver: National Center for Smart Growth Research & Education
+  date: 2014
+
+- 
+  title: Robert Janes Award for contribution to the field of Urban Studies
+  giver: University of Maryland Dept. of Urban Studies and Planning 
+  date: 2012
+
 
 service:
 -
