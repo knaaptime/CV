@@ -56,7 +56,7 @@ $for(appointment)$
 \subsection{$appointment.place$}
 $for(appointment.info)$
 \vspace*{-0.1cm}
-$appointment.info.position$ \footnotesize{$appointment.info.dept$} \normalsize \hspace*{\fill} $appointment.info.date$ \\
+\hspace*{0.07cm} $appointment.info.position$ \hspace*{0.03cm}  \footnotesize{$appointment.info.dept$} \normalsize \hspace*{\fill} $appointment.info.date$ \\
 \vspace*{0.2cm}
 $endfor$
 \vspace*{-0.3cm}
@@ -179,19 +179,14 @@ $endfor$
 
 %\vspace{0.09in}
 
-\section{awards}
-
-$for(awards)$
-\ind $awards.title$\hspace*{\fill}$awards.date$\\
-\textit{$awards.giver$}\\[.2cm]
-$endfor$
-
 \section{grants}
 
 $for(grants)$
-\ind $grants.funder$\hspace*{\fill}$grants.date$\\
-\textit{$grants.title$}\\[.2cm]
+$grants.title$ \\ 
+\ind \textit{$grants.funder$}  \hspace*{0.05cm}  \small{$grants.amount$} \normalsize \hspace*{\fill}$grants.date$\\[.2cm]
+
 $endfor$
+
 
 
 \section{invited talks}
@@ -211,10 +206,30 @@ $conference.place$.
 $conference.date$.\\[.15cm]
 $endfor$
 
+
+\section{awards}
+
+$for(awards)$
+\ind $awards.title$\hspace*{\fill}$awards.date$\\
+\textit{$awards.giver$}\\[.2cm]
+$endfor$
+
+
 \section{courses taught}
 
-$for(teaching)$
-\ind $teaching.title$\hspace*{\fill}$teaching.date$\\[.15cm]
+\subsection{University of California-Riverside}
+$for(ucr_teaching)$
+\ind $ucr_teaching.title$\hspace*{\fill}$ucr_teaching.date$\\[.15cm]
+$endfor$
+
+\subsection{University of Illinois at Chicago}
+$for(uic_teaching)$
+\ind $uic_teaching.title$\hspace*{\fill}$uic_teaching.date$\\[.15cm]
+$endfor$
+
+\subsection{University of Maryland}
+$for(umd_teaching)$
+\ind $umd_teaching.title$\hspace*{\fill}$umd_teaching.date$\\[.15cm]
 $endfor$
 
 

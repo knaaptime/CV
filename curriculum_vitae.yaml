@@ -8,7 +8,7 @@ address:
 email:             ek@knaaptime.com
 twitter:           "@knaaptime"
 www:               knaaptime.com
-tel:               240.441.2619
+tel:               301.246.0210
 orcid:             0000-0001-7520-2238
 github:            knaaptime
 bibliography:      knaap.bib
@@ -17,14 +17,18 @@ bibliography:      knaap.bib
 
 appointment:
 
-- 
+-
   place:         University of California-Riverside
   info:
-    - 
+    -
+      position:  Lecturer
+      dept:      School of Public Policy
+      date:      2021 – Present  
+    -
       position:  Associate Director
       dept:      Center for Geospatial Sciences
       date:      2019 – Present
-    - 
+    -
       position:  Postdoctoral Scholar
       dept:      School of Public Policy & Center for Geospatial Sciences
       date:      2018 – 2019
@@ -34,22 +38,23 @@ appointment:
     info:
     -
       position:  Visiting Assistant Professor
-      dept:      Dept. of Urban Planning and Policy
+      dept:      Urban Planning and Policy
       date:      2017 – 2018
 -
-    place:         University of Maryland 
-    info:
-    - 
-      position:  Adjunct Professor
-      dept:      Dept. of Urban Studies and Planning & School of Information Studies
-      date:      2016 – 2017
--
-    place:         Enterprise Community Partners, Inc.
+    place:         University of Maryland
     info:
     -
-      position:  Bart Harvey Postdoctoral Research Fellow
-      dept:      Knowledge, Impact, & Strategy Team
+      position:  Adjunct Professor
+      dept:      Urban Studies and Planning & School of Information Studies
       date:      2016 – 2017
+
+# -
+#     place:         Enterprise Community Partners, Inc.
+#     info:
+#     -
+#       position:  Bart Harvey Postdoctoral Research Fellow
+#       dept:      Knowledge, Impact, & Strategy Team
+#       date:      2016 – 2017
 
   # -
   #   place:       University of Maryland
@@ -68,7 +73,7 @@ education:
     place:         Urban and Regional Planning & Design
     date:          2013 -- 2016
   -
-    degree:        M.A.  -  *University of Maryland*
+    degree:        M.C.P.  -  *University of Maryland*
     place:         Community Planning
     date:          2011 -- 2013
   -
@@ -81,11 +86,27 @@ publication:
 # Refereed Articles
 
 ### Start `under review` section (denoted with manuscript=True)
-
   -
-    title: "Efficient Regionalization for Spatially Explicit Neighborhood Delineation"
-    author:        "Ran Wei, Sergio Rey, & **Elijah Knaap**"
-    journal:       "International Journal of Geographic Information Science"
+    title: "Capturing the Relationship Between Spatial Structure and Individual Outcomes: Variation in the Concept of 'Access to Parks' and its Association with BMI"
+    author:        "**Elijah Knaap**, Chandra Reynolds, Sergio Rey, Robin Corley & Sally Wadsworth"
+    journal:       "Landscape and Urban Planning"
+    date:          "Under Review"
+    twopage:       true
+    public:        true
+    manuscript:    true
+  -
+    title:         "The Daily Ballet of Temporary Integration: Spatio-Temporal Segregation Dynamics in Metropolitan U.S.A."
+    author:        "**Elijah Knaap**, Sergio Rey, Renan Xavier Cortes, & Wei Kang"
+    journal:       "Demography"
+    date:          "Under Review"
+    twopage:       true
+    public:        true
+    manuscript:    true
+  
+  -
+    title: "The Legacy of Redlining: A Spatial Dynamics Perspective"
+    author:        "Sergio Rey & **Elijah Knaap**"
+    journal:       "The Annals of Regional Science"
     date:          "Under Review"
     twopage:       true
     public:        true
@@ -109,69 +130,22 @@ publication:
     public:        true
     manuscript:    true
 
+
+  
   -
-    title: "A Visual Analytics System for Space-Time Dynamics of Regional Income Distributions Utilizing Animated Flow Maps and Rank-based Markov Chains"
-    author:        "Sergio Rey, Su Han, Wei Kang, **Elijah Knaap**, & Renan Cortes"
-    journal:       "Geographical Analysis"
+    title:         "The Chicago School Meets Machine Learning: Simulating Multivariate Neighborhood Change with Spatial Markov Chains and Cellular Automata"
+    author:        "**Elijah Knaap**, Sergio Rey Levi Wolf, & Nicholas Finio"
+    journal:       "Computers Environment and Urban Systems"
     date:          "Under Review"
     twopage:       true
     public:        true
     manuscript:    true
-
-  - 
-    title:         "Comparative Spatial Segregation Analytics"
-    author:        "Sergio Rey, Renan Xavier Cortes & **Elijah Knaap**"
-    journal:       "Sociological Methodology"
-    date:          "Under Review"
-    twopage:       true
-    public:        true
-    manuscript:    true
-
 
 ### Start `in progress` section (also denoted with manuscript=True)
 ### this is just for my own organization
 
-  -
-    title: "Urban Income Mobility Patterns in the United States: 1980-2010"
-    author:        "Wei Kang, Sergio Rey, & **Elijah Knaap**"
-    journal:       "Urban Studies"
-    date:          "Under Review"
-    twopage:       true
-    public:        true
-    manuscript:    true
 
 
-  -
-    title:         "High-Resolution Spatio-Temporal Segregation Dynamics in U.S. Neighborhoods and Laborhoods"
-    author:        "**Elijah Knaap**, Sergio Rey, Renan Xavier Cortes, & Wei Kang"
-    date:          "In Progress"
-    twopage:       true
-    public:        true
-    manuscript:    true
-
-  -
-    title:         "Machines Learn the Chicago School: Modeling Multidimensional Neighborhood Change as a Spatial Markov Process"
-    author:        "**Elijah Knaap**, Sergio Rey Levi Wolf, & Nicholas Finio"
-    journal:       "Urban Studies"
-    date:          "In Progress"
-    twopage:       true
-    public:        true
-    manuscript:    true
-
-  -
-    title:         "Spatial Informatics for Measuring Urban Inequality in International Contexts"
-    author:        "**Elijah Knaap**, Gerrit Knaap, Nicholas Finio & Sergio Rey"
-    journal:       "In Progress"
-    twopage:       true
-    public:        true
-    manuscript:    true
-
-  -
-    citekey: Rey2020
-    manuscript: true
-    twopage: true
-    public: true
-    date: "Under Review"
 #  -
 #    title: "Gentrification With a White Picket Fence: Neighborhood Upgrading in US Suburbs, 1980-2016"
 #    author:       "Nicholas Finio & **Elijah Knaap**"
@@ -199,9 +173,34 @@ publication:
 
 ### Start `forthcoming` section
 
-
+  -
+    title: "Urban Income Mobility Patterns in the United States: 1980-2010"
+    author:        "Wei Kang, **Elijah Knaap**, & Sergio Rey"
+    journal:       "Urban Studies"
+    date:          "Forthcoming"
+    academic:       true
 
 ### Start `published` section
+  -
+    citekey: Rey2019
+    peer_reviewed: true
+    academic: true
+
+  -
+    citekey: Rey2020
+    peer_reviewed: true
+    academic: true
+
+  - 
+    citekey: Rey2020a
+    peer_reviewed: true
+    academic: true
+
+  -
+    citekey: Wei2020
+    peer_reviewed: true
+    academic: true
+
   -
     citekey: Kang2020a
     peer_reviewed: true
@@ -212,12 +211,12 @@ publication:
     peer_reviewed: true
     academic: true
 
-  - 
+  -
     citekey:       Han2019a
     academic:      true
     peer_reviewed: true
 
-  - 
+  -
     citekey:       Lung-Amam2019
     academic:      true
     peer_reviewed: true
@@ -227,21 +226,21 @@ publication:
     academic:      true
     peer_reviewed: true
 
-  - 
+  -
     citekey:       Wadsworth2019
     academic:      true
     peer_reviewed: true
 
-  - 
+  -
     citekey:       Han2019
     academic:      true
     peer_reviewed: true
- 
-  - 
+
+  -
     citekey:       Finio2019
     academic:      true
     peer_reviewed: true
- 
+
   -
     citekey:       Lung-Amam
     academic:      true
@@ -273,7 +272,7 @@ publication:
     twopage:       true
     academic:      true
     peer_reviewed: true
-    
+
   -
     citekey:       mishra2014locating
     academic:      true
@@ -282,11 +281,12 @@ publication:
 
 # Book Chapters
 
+
   -
     title: "The Spatial Analysis of Gentrification: Techniques for Modeling a Multidimensional Urban Process"
     author:        "**Elijah Knaap**"
     journal:       "The Handbook of Spatial Analysis in the Social Sciences"
-    journal_info: "Eds: Sergio Rey & Rachel Franklin" 
+    journal_info: "Eds: Sergio Rey & Rachel Franklin"
     date:          "Forthcoming"
     twopage:       true
     public:        true
@@ -295,13 +295,13 @@ publication:
     title: Smart Growth Without Gentrification?
     author:        "Nicholas Finio & **Elijah Knaap**"
     journal:       "The Handbook on Smart Growth"
-    journal_info: "Eds: Gerrit Knaap, Rebecca Lewis, & Arnab Chakraborty" 
+    journal_info: "Eds: Gerrit Knaap, Rebecca Lewis, & Arnab Chakraborty"
     date:          "Forthcoming"
     twopage:       true
     public:        true
     book_chapter:    true
 
-  - 
+  -
     citekey:       Nedovic-Budic2018
     public:      true
     book_chapter: true
@@ -339,6 +339,11 @@ software:
     twopage:       true
     academic:        true
     software:        true
+  -
+    citekey:       Knaap2020b
+    twopage:       true
+    academic:        true
+    software:        true
 
   -
     citekey:       Knaap2019
@@ -351,7 +356,7 @@ software:
     twopage:       true
     academic:        true
     software:        true
- 
+
   -
     citekey:       Kang-giddy2019
     twopage:       true
@@ -549,11 +554,8 @@ conference:
   date:            2012
   twopage:         true
 
-teaching:
--
-  title: "`UPP 461`: GIS for Urban Planners"
-  date:            Fall 2017
-  type:            Graduate
+
+umd_teaching:
 -
   title: "`URSP 688Y`: Smart Cities and Urban Data Science"
   date:            Spring 2017
@@ -574,6 +576,22 @@ teaching:
   date:            Spring 2013
   type:            Graduate
 
+
+uic_teaching:
+-
+  title: "`UPP 461`: GIS for Urban Planners"
+  date:            Fall 2017
+  type:            Graduate
+
+ucr_teaching:
+-
+  title: "`SPP 150`: Exploring Urban Communities with GIS"
+  date:            Fall 2021
+  type:            Undergraduate
+
+
+
+
 media_coverage:
 -
   author:          "Misra, Tanvi"
@@ -591,41 +609,74 @@ media_coverage:
 
 
 grants:
+
+-
+  title:  "Building an innovative Ethno-Geographic Information System (EGIS) to address opioid overdose disparities in Inland Southern California"
+  funder: "National Institute on Drug Abuse [#R21DA054611](https://reporter.nih.gov/search/-JleayzR9Ui2hX62w1B1uw/project-details/10302741)"
+  date: 2021 - Present
+  amount: $232,949 (Co-PI)
+
+-
+  title:  "`geosnap`: Neighborhoods in Education"
+  funder: "Bill and Melinda Gates Foundation [#INV-024366](https://www.gatesfoundation.org/How-We-Work/Quick-Links/Grants-Database/Grants/2020/11/INV-024366)"
+  date: 2020 - Present
+  amount: $587,011 (Co-PI)
+
+-
+  title:  "Colorado Adoption/Twin Study of Lifespan behavioral development & cognitive aging"
+  funder: "National Institute of Health [#2R01AG046938-06](https://projectreporter.nih.gov/project_info_description.cfm?aid=10052608&icde=52816736&ddparam=&ddvalue=&ddsub=&cr=12&csb=default&cs=ASC&pball=)"
+  date: 2020 - Present
+  amount: $2,380,827 (Co-Investigator)
+
 -
   title:  "RIDIR: Scalable Geospatial Analytics for Social Science Research"
-  funder: "National Science Foundation [#1831615](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1831615), $1,000,000 (Contributor)"
+  funder: "National Science Foundation [#1831615](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1831615)"
   date: 2018 - Present
+  amount: $1,000,000 (Research Associate)
 
 -
   title: "Comparative Regional Inequality Dynamics: Multiscalar and Multinational Perspectives"
-  funder: "National Science Foundation [#1759746](https://nsf.gov/awardsearch/showAward?AWD_ID=1759746&HistoricalAwards=false), $327,513 (Contributor)"
+  funder: "National Science Foundation [#1759746](https://nsf.gov/awardsearch/showAward?AWD_ID=1759746&HistoricalAwards=false)"
   date: 2018 - Present
+  amount: $327,513 (Research Associate)
 
 -
-  title:  Neighborhoods in Space-Time Contexts
-  funder: "National Science Foundation [#1733705](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1733705), $319,949 (Contributor)"
-  date: 2017 - Present
+  title:  "Neighborhoods in Space-Time Contexts"
+  funder: "National Science Foundation [#1733705](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1733705)"
+  date: 2017 - 2020
+  amount: $319,949 (Research Associate)
+
+-
+  title:  "New Approaches for Spatial Distribution Dynamics"
+  funder: "National Science Foundation [#1733705](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1733705)"
+  date: 2014 - 2018
+  amount: $264,999 (Postdoctoral Scholar)
 
 
 awards:
-- 
+-
+  title: Staff Appreciation and Recognition (STAR) Award
+  giver: School of Public Policy, University of California, Riverside
+  date: 2020-2021
+
+-
   title: All S.T.A.R. Graduate Fellowship
-  giver: University of Maryland Graduate School 
+  giver: University of Maryland Graduate School
   date: 2015
 
-- 
+-
   title: Innovative Student Contribution to Planning Tools Award
-  giver: Scenario Planning Applications Network 
+  giver: Scenario Planning Applications Network
   date: 2015
 
-- 
+-
   title: Outstanding Graduate Assistant Award
   giver: National Center for Smart Growth Research & Education
   date: 2014
 
-- 
+-
   title: Robert Janes Award for contribution to the field of Urban Studies
-  giver: University of Maryland Dept. of Urban Studies and Planning 
+  giver: University of Maryland Dept. of Urban Studies and Planning
   date: 2012
 
 
