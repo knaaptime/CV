@@ -182,8 +182,8 @@ $endfor$
 \section{grants}
 
 $for(grants)$
-$grants.title$ \\ 
-\ind \textit{$grants.funder$}  \hspace*{0.05cm}  \small{$grants.amount$} \normalsize \hspace*{\fill}$grants.date$\\[.2cm]
+\ind $grants.funder$   \small{$grants.amount$}  \normalsize \hspace*{\fill}$grants.date$\\
+\textit{$grants.title$}  \hspace*{0.05cm}  \small{$grants.role$} \normalsize\\[.2cm] 
 
 $endfor$
 
@@ -217,10 +217,10 @@ $endfor$
 
 \section{courses taught}
 
-\subsection{University of California-Riverside}
-$for(ucr_teaching)$
-\ind $ucr_teaching.title$\hspace*{\fill}$ucr_teaching.date$\\[.15cm]
-$endfor$
+% \subsection{University of California-Riverside}
+% $for(ucr_teaching)$
+% \ind $ucr_teaching.title$\hspace*{\fill}$ucr_teaching.date$\\[.15cm]
+% $endfor$
 
 \subsection{University of Illinois at Chicago}
 $for(uic_teaching)$
