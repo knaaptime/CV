@@ -54,10 +54,12 @@ $endfor$
 \section{appointments}
 $for(appointment)$
 \subsection{$appointment.place$}
+\vspace*{-0.06cm}
+
 $for(appointment.info)$
-\vspace*{-0.1cm}
-\hspace*{0.07cm} $appointment.info.position$ \hspace*{0.03cm}  \footnotesize{$appointment.info.dept$} \normalsize \hspace*{\fill} $appointment.info.date$ \\
-\vspace*{0.2cm}
+\vspace*{-0.14cm}
+\hspace*{0.07cm} $appointment.info.dept$ \hspace*{0.03cm}  \footnotesize{ $appointment.info.position$ } \normalsize \hspace*{\fill} $appointment.info.date$ \\
+\vspace*{0.12cm}
 $endfor$
 \vspace*{-0.3cm}
 
@@ -65,8 +67,9 @@ $endfor$
 
 \section{education}
 % Education uses a different field called ``items.''
+\subsection{University of Maryland}
 $for(education)$
-\subsection{\textnormal{$education.degree$, $education.place$ \hspace*{\fill}$education.date$}}
+\textnormal{$education.degree$ ---  $education.place$ \hspace*{\fill}$education.date$}
 
 $if(education.info)$
 $for(education.info)$
@@ -83,7 +86,7 @@ $endfor$
 
 % A little wonky. I want my publications divided up based on tags.
 % (Yes, it would be better to just do this with bib file). That's for later.
-\vspace{0.12in}
+% \vspace{0.10in}
 
 \section{publications}
 
@@ -109,7 +112,7 @@ $endif$
 $endif$
 $endfor$
 
-\vspace{0.05in}
+\vspace{0.01in}
 \subsection{Book Chapters}
 
 $for(publication)$
@@ -126,7 +129,7 @@ $endif$
 $endif$
 $endfor$
 
-\vspace{0.05in}
+\vspace{0.01in}
 \subsection{Technical Reports}
 
 $for(publication)$
@@ -143,7 +146,7 @@ $endif$
 $endif$
 $endfor$
 
-\vspace{0.05in}
+\vspace{0.01in}
 \subsection{Software}
 
 $for(software)$
@@ -160,7 +163,7 @@ $endif$
 $endif$
 $endfor$
 
-\vspace{0.05in}
+\vspace{0.01in}
 \subsection{Manuscripts in Progress}
 
 $for(publication)$
@@ -182,8 +185,12 @@ $endfor$
 \section{grants}
 
 $for(grants)$
-\ind $grants.funder$   \small{$grants.amount$}  \normalsize \hspace*{\fill}$grants.date$\\
-\textit{$grants.title$}  \hspace*{0.05cm}  \small{$grants.role$} \normalsize\\[.2cm] 
+\subsection{\ind $grants.funder$  \hspace*{\fill} $grants.date$  }
+
+\vspace{-0.05in}
+$grants.title$ \\
+\small{$grants.role$}  \small{$grants.amount$} \normalsize\\[.2cm] 
+\vspace*{-0.3cm}
 
 $endfor$
 
@@ -259,8 +266,9 @@ $endfor$
 $for(service)$
 \subsection{$service.type$}
 $for(service.gigs)$
-$service.gigs.item$ \hspace*{\fill}$service.gigs.date$\\[.15cm]
+$service.gigs.item$, 
 $endfor$
+\\[.15cm]
 $endfor$
 
 

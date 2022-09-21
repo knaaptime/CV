@@ -1,33 +1,43 @@
 name:              Elijah Knaap
 address:
-    - University of California, Riverside
-    - Center for Geospatial Sciences
-    - Suite 159 Tomas Rivera Library
-    - 900 University Ave
-    - Riverside, CA 92521
+    - Center for Open Geographical Science
+    - San Diego State University
+    - 5500 Campanile Drive
+    - San Diego, CA 92182
 email:             ek@knaaptime.com
 twitter:           "@knaaptime"
 www:               knaaptime.com
 tel:               301.246.0210
 orcid:             0000-0001-7520-2238
 github:            knaaptime
+googlescholar: 06YccNQAAAAJ
 bibliography:      knaap.bib
 #csl:              apa-cv.csl
 
 
 appointment:
-
+-
+  place:         San Diego State University
+  info:
+    -
+      position:  Senior Research Scientist & Assoc. Director
+      dept:      Center for Open Geographical Science
+      date:      2022 -- Present
+    -
+      position:  Volunteer Faculty
+      dept:      School of Public Affairs
+      date:      2022 -- Present
 -
   place:         University of California-Riverside
   info:
     -
-      position:  Associate Director
+      position:  Senior Research Scientist & Assoc. Director
       dept:      Center for Geospatial Sciences
-      date:      2019 – Present
+      date:      2019 -- 2022
     -
       position:  Postdoctoral Scholar
-      dept:      School of Public Policy & Center for Geospatial Sciences
-      date:      2018 – 2019
+      dept:      School of Public Policy
+      date:      2018 -- 2019
 
 -
     place:         University of Illinois at Chicago
@@ -35,22 +45,25 @@ appointment:
     -
       position:  Visiting Assistant Professor
       dept:      Urban Planning and Policy
-      date:      2017 – 2018
+      date:      2017 -- 2018
 -
     place:         University of Maryland
     info:
     -
       position:  Adjunct Professor
-      dept:      Urban Studies and Planning & School of Information Studies
+      dept:      School of Information Studies
       date:      2016 – 2017
-
--
-     place:         Enterprise Community Partners, Inc.
-     info:
-     -
-       position:  Bart Harvey Postdoctoral Research Fellow
-       dept:      Knowledge, Impact, & Strategy
-       date:      2016 – 2017
+    -
+      position:  Adjunct Professor
+      dept:      Dept. Urban Studies and Planning
+      date:      2016 – 2017
+# -
+#      place:         Enterprise Community Partners, Inc.
+#      info:
+#      -
+#        position:  Bart Harvey Postdoctoral Research Fellow
+#        dept:      Knowledge, Impact, & Strategy
+#        date:      2016 – 2017
   # -
   #   place:       University of Maryland
   #   items:
@@ -64,23 +77,24 @@ appointment:
 
 education:
   -
-    degree:        Ph.D. -  *University of Maryland*
+    degree:        Ph.D. 
     place:         Urban and Regional Planning & Design
-    date:          2013 -- 2016
+    date:          2016
   -
-    degree:        M.C.P.  -  *University of Maryland*
+    degree:        M.A.
     place:         Community Planning
-    date:          2011 -- 2013
+    date:          2013
   -
-    degree:        B.A.  -  *University of Maryland*
+    degree:        B.A. 
     place:         Sociology
-    date:          2006 -- 2011
+    date:          2011
 
 publication:
 
 # Refereed Articles
 
 ### Start `under review` section (denoted with manuscript=True)
+
   -
     title: "Capturing the Relationship Between Spatial Structure and Individual Outcomes: Variation in the Concept of 'Access to Parks' and its Association with BMI"
     author:        "**Elijah Knaap**, Chandra Reynolds, Sergio Rey, Robin Corley & Sally Wadsworth"
@@ -89,23 +103,15 @@ publication:
     twopage:       true
     public:        true
     manuscript:    true
-  -
-    title:         "The Daily Ballet of Temporary Integration: Spatio-Temporal Segregation Dynamics in Metropolitan U.S.A."
-    author:        "**Elijah Knaap**, Sergio Rey, Renan Xavier Cortes, & Wei Kang"
-    journal:       "Demography"
-    date:          "Under Review"
-    twopage:       true
-    public:        true
-    manuscript:    true
+ # -
+ #   title:         "The Daily Ballet of Temporary Integration: Spatio-Temporal Segregation Dynamics in Metropolitan U.S.A."
+ #   author:        "**Elijah Knaap** & Sergio Rey"
+ #   journal:       "Environment and Planning B: Urban Analytics and City Science"
+ #   date:          "Under Review"
+ #   twopage:       true
+ #   public:        true
+ #   manuscript:    true
   
-  -
-    title: "The Legacy of Redlining: A Spatial Dynamics Perspective"
-    author:        "Sergio Rey & **Elijah Knaap**"
-    journal:       "The Annals of Regional Science"
-    date:          "Under Review"
-    twopage:       true
-    public:        true
-    manuscript:    true
 
   -
     title: "Modeling Urban Neighborhoods: A Survey of Approaches for Identifying Socio-Spatial Structure"
@@ -125,16 +131,30 @@ publication:
     public:        true
     manuscript:    true
 
-
-  
   -
-    title:         "The Chicago School Meets Machine Learning: Simulating Multivariate Neighborhood Change with Spatial Markov Chains and Cellular Automata"
-    author:        "**Elijah Knaap**, Sergio Rey Levi Wolf, & Nicholas Finio"
-    journal:       "Computers Environment and Urban Systems"
-    date:          "Under Review"
+    title: "Segregated by Design? The Effect of Street Network Topological Structure on the Measurement of Urban Segregation"
+    author:        "**Elijah Knaap** & Sergio Rey"
+    journal:       "In Progress"
     twopage:       true
     public:        true
     manuscript:    true
+
+  -
+    title: "Measuring Two Decades of Urban Spatial Structure: The Evolution of Agglomeration Economies in American Metros"
+    author:        "**Elijah Knaap** & Sergio Rey"
+    journal:       "In Progress"
+    twopage:       true
+    public:        true
+    manuscript:    true
+  
+ #-
+ #  title:         "The Chicago School Meets Machine Learning: Simulating Multivariate Neighborhood Change with Spatial Markov Chains and Cellular Automata"
+ #  author:        "**Elijah Knaap**, Sergio Rey Levi Wolf, & Nicholas Finio"
+ #  journal:       "Computers Environment and Urban Systems"
+ #  date:          "Under Review"
+ #  twopage:       true
+ #  public:        true
+ #  manuscript:    true
 
 ### Start `in progress` section (also denoted with manuscript=True)
 ### this is just for my own organization
@@ -169,6 +189,22 @@ publication:
 ### Start `forthcoming` section
 
   -
+    title: "American Community Survey (ACS) Data Uncertainty and the Analysis of Segregation Dynamics"
+    author:        "Ran Wei, **Elijah Knaap** & Sergio Rey"
+    journal:       "Population Research and Policy Review"
+    date:          "Forthcoming"
+    twopage:       true
+    academic:        true
+
+  - citekey: wei2022ReducingRacial
+    peer_reviewed: true
+    academic:       true
+
+  - citekey: Rey2022a
+    peer_reviewed: true
+    academic:       true
+
+  -
     citekey: Kang2021
     peer_reviewed: true
     academic:       true
@@ -178,7 +214,10 @@ publication:
     citekey: Rey2021
     peer_reviewed: true
     academic: true
-
+  -
+    citekey: Wei2020
+    peer_reviewed: true
+    academic: true
   -
     citekey: Rey2020
     peer_reviewed: true
@@ -186,11 +225,6 @@ publication:
 
   - 
     citekey: Rey2020a
-    peer_reviewed: true
-    academic: true
-
-  -
-    citekey: Wei2020
     peer_reviewed: true
     academic: true
 
@@ -381,6 +415,14 @@ invited_talk:
 
 
 conference:
+
+-
+  title:           "Workshop: Spatial and Urban Data Science with PySAL"
+  author:          Elijah Knaap
+  host:            "SciPy 2022, the 21st annual Scientific Computing with Python"
+  place:           Austin, Texas
+  date:            July, 2022
+  twopage:         true
 
 -
   title:           "Comparative Spatial Segregation Analytics"
@@ -624,28 +666,28 @@ grants:
   funder: "National Institute on Drug Abuse [#R21DA054611](https://reporter.nih.gov/search/-JleayzR9Ui2hX62w1B1uw/project-details/10302741)"
   date: 2021 - Present
   amount: $232,949 
-  role: "(Co-PI)   (PI: Jennifer Syvertsen)"
+  role: "  Co-PI (PI: Jennifer Syvertsen)"
 
 -
-  title:  "`geosnap`: Neighborhoods in Education"
+  title:  "geosnap4ed: Neighborhoods in Educational Research"
   funder: "Bill and Melinda Gates Foundation [#INV-024366](https://www.gatesfoundation.org/How-We-Work/Quick-Links/Grants-Database/Grants/2020/11/INV-024366)"
   date: 2020 - Present
   amount: $587,011 
-  role: "(Co-PI)  (PI: Sergio Rey)"
+  role: "  Co-PI  (PI: Sergio Rey)"
 
 -
   title:  "Colorado Adoption/Twin Study of Lifespan behavioral development & cognitive aging"
   funder: "National Institute of Health [#2R01AG046938-06](https://projectreporter.nih.gov/project_info_description.cfm?aid=10052608&icde=52816736&ddparam=&ddvalue=&ddsub=&cr=12&csb=default&cs=ASC&pball=)"
   date: 2020 - Present
   amount: $2,380,827 
-  role: "(Co-Investigator)  (PI: Chandra Reynolds)"
+  role: "Co-Investigator (PI: Chandra Reynolds)"
 
 -
   title:  "RIDIR: Scalable Geospatial Analytics for Social Science Research"
   funder: "National Science Foundation [#1831615](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1831615)"
   date: 2018 - Present
   amount: $1,000,000
-  role: "(Research Associate)  (PI Sergio Rey)"
+  role: "  Research Associate  (PI: Sergio Rey)"
 
 #-
 #  title: "Comparative Regional Inequality Dynamics: Multiscalar and Multinational Perspectives"
@@ -659,21 +701,27 @@ grants:
   funder: "National Science Foundation [#1733705](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1733705)"
   date: 2017 - 2020
   amount: $319,949
-  role: "(Research Associate) (PI Sergio Rey)"
+  role: "  Research Associate  (PI: Sergio Rey)"
 
 -
   title:  "New Approaches for Spatial Distribution Dynamics"
-  funder: "National Science Foundation [#1733705](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1733705)"
+  funder: "National Science Foundation [#1421935](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1421935)"
   date: 2014 - 2018
   amount: $264,999
-  role: "(Postdoctoral Scholar)  (PI Sergio Rey)"
+  role: "  Postdoctoral Scholar  (PI: Sergio Rey)"
 
 
 awards:
+
 -
   title: Staff Appreciation and Recognition (STAR) Award
   giver: School of Public Policy, University of California, Riverside
-  date: 2020-2021
+  date: 2022
+
+-
+  title: Staff Appreciation and Recognition (STAR) Award
+  giver: School of Public Policy, University of California, Riverside
+  date: 2021
 
 -
   title: All S.T.A.R. Graduate Fellowship
@@ -698,33 +746,40 @@ awards:
 
 service:
 -
-  type:            "Service to the Profession"
+  type:            "Professional Memberships"
   gigs:
 
     -
-      item:  "Member: American Association of Geographers"
-      date:        2013 -
+      item:  "American Association of Geographers"
       twopage:     true
 
     -
-      item:  "Member: Association of Collegiate Schools of Planning"
-      date:        2013 -
+      item:  "Association of Collegiate Schools of Planning"
       twopage:     true
 
     -
-      item:  "Member: American Sociological Association"
-      date:        2015 -
+      item:  "American Sociological Association"
       twopage:     true
 
     -
-      item:  "Member: Regional Science Association International"
-      date:        2018 -
+      item:  "Regional Science Association International"
       twopage:     true
 
+-
+  type:            "Invited Reviewer"
+  gigs:
+
     -
-      item:  "Peer Reviewer: NSF -- Methodology, Measurement, & Statistics Program"
-      date:        2019 -
-      twopage:     true
+      item:  "NSF: Methodology, Measurement, & Statistics Program"
+    -
+      item:  "Geographical Analysis"
+    -
+      item:  "Journal of Planning Education and Research"
+    -
+      item:  "Environment and Planning B: Urban Analytics and City Science"
+    -
+      item:  "Housing Policy Debate"
+
 
 
 competencies:

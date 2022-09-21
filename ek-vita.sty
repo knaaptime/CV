@@ -43,7 +43,7 @@
 \definecolor{navy}{HTML}{00004d}
 
 \setromanfont[Mapping={tex-text}, FontFace={sb}{n}{Font=bBTrial_Gute Sans Medium}]{bBTrial_Gute Sans Regular}
-\setsansfont[Mapping=tex-text,Scale=1.2,Colour=ImperialBlue]{Sunflower Light}
+\setsansfont[Mapping=tex-text,Scale=1.2,Colour=ImperialBlue]{Sunflower}
 \setmonofont[Mapping=tex-text,Scale=0.9]{Victor Mono} % Consolas, Pragmata, Lucida Console
 
 \DeclareRobustCommand{\sbseries}{\fontseries{sb}\selectfont}
@@ -98,7 +98,7 @@
 \def\tel#1{\def\@tel{#1}}
 \def\orcid#1{\def\@orcid{#1}}
 \def\github#1{\def\@github{#1}}
-%\def\googlescholar#1{\def\@googlescholar{#1}}
+\def\googlescholar#1{\def\@googlescholar{#1}}
 \def\postnoms#1{\def\@postnoms{#1}}
 \def\address#1{\def\@address{#1}}
 \def\subject#1{\def\@subject{#1}}
@@ -144,7 +144,8 @@
     {\scriptsize  \texttt{\href{http://\@www}{\@www}} \, \faGlobe} \\
     {\scriptsize  \texttt{\href{https://twitter.com/\@twitter}{\@twitter} \,\faTwitter}} \\
     {\scriptsize  \texttt{\href{https://github.com/\@github}{\@github}} \, \faGithub} \\
-    %{\scriptsize  \sffamily{\textsc{\href{https://scholar.google.ca/citations?user=\@googlescholar&hl=en}{Google Scholar}}} \, \faGoogle} \\
+    %{\scriptsize  \texttt{\href{https://github.com/\@github}{\@github}} \, \faGithub} \\
+    %{\scriptsize  \sffamily{\textsc{\href{https://scholar.google.com/citations?user=\@googlescholar&hl=en}{Google Scholar}}} \, \faGoogle} \\
 
   \end{minipage}
 
