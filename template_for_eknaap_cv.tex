@@ -4,7 +4,7 @@
 % It is modified from Ben Schmidt's original template.
 % The content is
 
-\usepackage[utf8]{inputenc}
+%\usepackage[utf8]{inputenc}
 
 \usepackage{ek-vita}
 %\usepackage[english]{isodate}
@@ -51,7 +51,7 @@ $endfor$
 
 
 
-\section{appointments}
+\section{academic \scriptsize{appointments}}
 $for(appointment)$
 \subsection{$appointment.place$}
 \vspace*{-0.06cm}
@@ -64,6 +64,17 @@ $endfor$
 \vspace*{-0.3cm}
 
 $endfor$
+\vspace*{0.2cm}
+
+\section{editorial \scriptsize{appointments}}
+$for(editorial)$
+\subsection{$editorial.journal$}
+\vspace*{-0.06cm}
+
+\vspace*{-0.14cm}
+\hspace*{0.07cm} $editorial.role$ \hspace*{\fill} $editorial.date$ \\
+$endfor$
+\vspace*{0.2cm}
 
 \section{education}
 % Education uses a different field called ``items.''
@@ -88,6 +99,7 @@ $endfor$
 % (Yes, it would be better to just do this with bib file). That's for later.
 % \vspace{0.10in}
 
+\vspace*{0.2cm}
 \section{publications}
 
 \subsection{Refereed Articles}
@@ -266,7 +278,7 @@ $endfor$
 $for(service)$
 \subsection{$service.type$}
 $for(service.gigs)$
-$service.gigs.item$, 
+\leavevmode \\$service.gigs.item$
 $endfor$
 \\[.15cm]
 $endfor$

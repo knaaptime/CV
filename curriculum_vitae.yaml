@@ -10,12 +10,13 @@ www:               knaaptime.com
 tel:               301.246.0210
 orcid:             0000-0001-7520-2238
 github:            knaaptime
-googlescholar: 06YccNQAAAAJ
+googlescholar:     06YccNQAAAAJ
 bibliography:      knaap.bib
 #csl:              apa-cv.csl
 
 
 appointment:
+
 -
   place:         San Diego State University
   info:
@@ -27,6 +28,7 @@ appointment:
       position:  Volunteer Faculty
       dept:      School of Public Affairs
       date:      2022 -- Present
+
 -
   place:         University of California-Riverside
   info:
@@ -40,14 +42,15 @@ appointment:
       date:      2018 -- 2019
 
 -
-    place:         University of Illinois at Chicago
+    place:       University of Illinois at Chicago
     info:
     -
       position:  Visiting Assistant Professor
       dept:      Urban Planning and Policy
       date:      2017 -- 2018
+
 -
-    place:         University of Maryland
+    place:       University of Maryland
     info:
     -
       position:  Adjunct Professor
@@ -57,6 +60,7 @@ appointment:
       position:  Adjunct Professor
       dept:      Dept. Urban Studies and Planning
       date:      2016 – 2017
+
 # -
 #      place:         Enterprise Community Partners, Inc.
 #      info:
@@ -75,34 +79,53 @@ appointment:
   #       position: Graduate Research Assistant
   #       date:    2011 – 2013
 
+editorial:
+
+-
+  journal:  "Growth and Change: A Journal of Urban and Regional Policy"
+  role:            "Editorial Board"
+  date: 2022 -- Present
+
+
 education:
+
   -
     degree:        Ph.D. 
     place:         Urban and Regional Planning & Design
     date:          2016
+
   -
     degree:        M.A.
     place:         Community Planning
     date:          2013
+
   -
     degree:        B.A. 
     place:         Sociology
     date:          2011
 
-publication:
-
 # Refereed Articles
-
+publication:
 ### Start `under review` section (denoted with manuscript=True)
 
   -
-    title: "Capturing the Relationship Between Spatial Structure and Individual Outcomes: Variation in the Concept of 'Access to Parks' and its Association with BMI"
+    title: "School Neighborhoods or Neighborhood Schools? The Spatial Structure of the School-Neighborhood Nexus"
+    author:        "Sergio Rey, **Elijah Knaap**, Ran Wei, & Dylan Skrah"
+    journal:       "American Educational Research Journal"
+    date:          "Under Review"
+    twopage:       true
+    public:        true
+    manuscript:    true
+
+  -
+    title: "Measuring the Relationship Between Park Accessibility and BMI: What's the Meaning of Access?"
     author:        "**Elijah Knaap**, Chandra Reynolds, Sergio Rey, Robin Corley & Sally Wadsworth"
     journal:       "Landscape and Urban Planning"
     date:          "Under Review"
     twopage:       true
     public:        true
     manuscript:    true
+
  # -
  #   title:         "The Daily Ballet of Temporary Integration: Spatio-Temporal Segregation Dynamics in Metropolitan U.S.A."
  #   author:        "**Elijah Knaap** & Sergio Rey"
@@ -196,6 +219,10 @@ publication:
     twopage:       true
     academic:        true
 
+
+### Start `published` section
+
+
   - citekey: wei2022ReducingRacial
     peer_reviewed: true
     academic:       true
@@ -209,22 +236,23 @@ publication:
     peer_reviewed: true
     academic:       true
 
-### Start `published` section
   -
-    citekey: Rey2021
+    citekey:       Feng2021
+    twopage:       true
+    academic:      true
+
+  -
+    citekey: rey2021PySALEcosystem
     peer_reviewed: true
     academic: true
+
   -
     citekey: Wei2020
     peer_reviewed: true
     academic: true
-  -
-    citekey: Rey2020
-    peer_reviewed: true
-    academic: true
 
-  - 
-    citekey: Rey2020a
+  -
+    citekey: rey2021ComparativeSpatial
     peer_reviewed: true
     academic: true
 
@@ -289,6 +317,7 @@ publication:
     academic:      true
     twopage:       true
     peer_reviewed: true
+
   -
     citekey:       pendall2015driving
     academic:      true
@@ -308,23 +337,15 @@ publication:
 
 # Book Chapters
 
-
   -
-    title: "The Spatial Analysis of Gentrification: Techniques for Modeling a Multidimensional Urban Process"
-    author:        "**Elijah Knaap**"
-    journal:       "The Handbook of Spatial Analysis in the Social Sciences"
-    journal_info: "Eds: Sergio Rey & Rachel Franklin"
-    date:          "Forthcoming"
+    citekey: knaap2022SpatialAnalysis
     twopage:       true
     public:        true
     book_chapter:    true
+
   -
-    title: Smart Growth Without Gentrification?
-    author:        "Nicholas Finio & **Elijah Knaap**"
-    journal:       "The Handbook on Smart Growth"
-    journal_info: "Eds: Gerrit Knaap, Rebecca Lewis, & Arnab Chakraborty"
-    date:          "Forthcoming"
-    twopage:       true
+    citekey: finio2022SmartGrowth
+    academid: true
     public:        true
     book_chapter:    true
 
@@ -359,13 +380,16 @@ publication:
     public:        true
     report:        true
 
+
 # Software
 software:
+
   -
     citekey:       Knaap2020
     twopage:       true
     academic:        true
     software:        true
+
   -
     citekey:       Knaap2020b
     twopage:       true
@@ -415,6 +439,30 @@ invited_talk:
 
 
 conference:
+
+-
+  title: "Measuring Two Decades of Urban Spatial Structure: The Evolution of Agglomeration Economies in American Metros"
+  author:        "Elijah Knaap & Sergio Rey"
+  host:            "North American Regional Science Conference"
+  place:           Montreal, Canada
+  date:            November, 2022
+  twopage:         true
+
+- 
+  title: "Segregated by Design? The Effect of Street Network Topological Structure on the Measurement of Urban Segregation"
+  author:          Elijah Knaap & Sergio Rey
+  host:            "North American Regional Science Conference"
+  place:           Montreal, Canada
+  date:            November, 2022
+  twopage:         true
+
+-
+  title:           "Workshop: Spatial and Urban Data Science with PySAL"
+  author:          Elijah Knaap & Sergio Rey
+  host:            "North American Regional Science Conference"
+  place:           Montreal, Canada
+  date:            November, 2022
+  twopage:         true
 
 -
   title:           "Workshop: Spatial and Urban Data Science with PySAL"
@@ -511,6 +559,7 @@ conference:
   place:           Houston, Texas
   date:            October, 2015
   twopage:         true
+
 -
   title: "Networks and Neighborhood Effects: The Role of Accessibility in Economic Mobility"
   author:          "Elijah Knaap & Casey Dawkins"
@@ -518,6 +567,7 @@ conference:
   place:           Washington D.C.
   date:            April 3, 2015
   twopage:         true
+
 -
   title:           "Improving Social and Economic Equity in Maryland"
   author:          "Chao Liu, Elijah Knaap & Gerrit Knaap"
@@ -525,6 +575,7 @@ conference:
   place:           Baltimore, Maryland
   date:            January 3, 2015
   twopage:         true
+
 -
   title: "Trajectories of Neighborhood Attainment: Evidence from MTO in Baltimore"
   author:          "Elijah Knaap"
@@ -644,6 +695,14 @@ uic_teaching:
 
 
 media_coverage:
+
+-
+  author:          "Austin, Sophie"
+  title:           "California Realtors apologize for role in racist housing"
+  url:             "http://www.citylab.com/housing/2016/01/baltimore-affordable-housing-voucher-opportunity/421722/"
+  journal:         "Associated Press"
+  date:            "October 21, 2022"
+
 -
   author:          "Misra, Tanvi"
   title:           "Baltimore's Housing Voucher Program Almost Gets It Right"
@@ -754,32 +813,71 @@ service:
       twopage:     true
 
     -
-      item:  "Association of Collegiate Schools of Planning"
+      item:  "American Sociological Association"
       twopage:     true
 
     -
-      item:  "American Sociological Association"
+      item:  "Northeastern Regional Science Association"
+      twopage:     true
+
+
+    -
+      item:  "Python Spatial Analysis Library (Core Developer, Steering Committee)"
+      twopage:     true
+
+    -
+      item:  "QuantEcon (Core Developer)"
       twopage:     true
 
     -
       item:  "Regional Science Association International"
       twopage:     true
 
+    -
+      item:  "Scenario Planning Applications Network"
+      twopage:     true
+
+    -
+      item:  "Western Regional Science Association"
+      twopage:     true
+
+
 -
   type:            "Invited Reviewer"
   gigs:
 
     -
-      item:  "NSF: Methodology, Measurement, & Statistics Program"
-    -
-      item:  "Geographical Analysis"
-    -
-      item:  "Journal of Planning Education and Research"
+      item:  "Cities"
+
     -
       item:  "Environment and Planning B: Urban Analytics and City Science"
+
+    -
+      item:  "Geographical Analysis"
+
     -
       item:  "Housing Policy Debate"
 
+    -
+      item:  "International Journal of Geographic Information Science"
+
+    -
+      item:  "Journal of Computational Social Science"
+
+    -
+      item:  "Journal of Maps"
+
+    -
+      item:  "Journal of Planning Education and Research"
+
+    -
+      item:  "Journal of Transport Geography"
+  
+    -
+      item:  "Journal of Urbanism"
+
+    -
+      item:  "NSF: Methodology, Measurement, & Statistics Program"
 
 
 competencies:
