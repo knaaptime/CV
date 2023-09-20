@@ -59,7 +59,7 @@ $for(appointment)$
 $for(appointment.info)$
 \vspace*{-0.14cm}
 \hspace*{0.07cm} $appointment.info.dept$ \hspace*{0.03cm}  \footnotesize{ $appointment.info.position$ } \normalsize \hspace*{\fill} $appointment.info.date$ \\
-\vspace*{0.12cm}
+\vspace*{0.08cm}
 $endfor$
 \vspace*{-0.3cm}
 
@@ -74,7 +74,7 @@ $for(editorial)$
 \vspace*{-0.14cm}
 \hspace*{0.07cm} $editorial.role$ \hspace*{\fill} $editorial.date$ \\
 $endfor$
-\vspace*{0.2cm}
+\vspace*{0.1cm}
 
 \section{education}
 % Education uses a different field called ``items.''
@@ -99,7 +99,7 @@ $endfor$
 % (Yes, it would be better to just do this with bib file). That's for later.
 % \vspace{0.10in}
 
-\vspace*{0.2cm}
+%\vspace*{0.2cm}
 \section{publications}
 
 \subsection{Refereed Articles}
@@ -107,12 +107,15 @@ $endfor$
 $for(publication)$
 $if(publication.academic)$
 $if(publication.citekey)$
-\ind \cite{$publication.citekey$}.\\[.2cm]
+\ind \cite{$publication.citekey$}.\\[.1cm]
 $else$
 $if(publication.author)$$publication.author$,$endif$
-\ind ``$publication.title$.'' $if(publication.journal)$\textit{$publication.journal$}$if(publication.journal_info)$, $publication.journal_info$$endif$.$endif$ $publication.date$$if(publication.description)$. $publication.description$$endif$.\\[.2cm]
+\ind ``$publication.title$.'' $if(publication.journal)$\textit{$publication.journal$}$if(publication.journal_info)$, $publication.journal_info$$endif$.$endif$ $publication.date$$if(publication.description)$. $publication.description$$endif$.\\[.1cm]
 % End of block for academic publications
 $endif$
+
+\vspace*{-0.03cm}  %densify citations slightly
+
 $else$
 
 $if(publication.public)$
@@ -131,10 +134,10 @@ $for(publication)$
 $if(publication.public)$
 $if(publication.book_chapter)$
 $if(publication.citekey)$
-\ind \cite{$publication.citekey$}.\\[.2cm]
+\ind \cite{$publication.citekey$}.\\[.1cm]
 $else$
 $if(publication.author)$$publication.author$,$endif$
-\ind ``$publication.title$.'' $if(publication.journal)$\textit{$publication.journal$}$if(publication.journal_info)$, $publication.journal_info$$endif$.$endif$ $publication.date$$if(publication.description)$. $publication.description$$endif$.\\[.2cm]
+\ind ``$publication.title$.'' $if(publication.journal)$\textit{$publication.journal$}$if(publication.journal_info)$, $publication.journal_info$$endif$.$endif$ $publication.date$$if(publication.description)$. $publication.description$$endif$.\\[.1cm]
 $endif$
 % End of block for tech reports 
 $endif$
@@ -148,10 +151,10 @@ $for(publication)$
 $if(publication.twopage)$
 $if(publication.report)$
 $if(publication.citekey)$
-\ind \cite{$publication.citekey$}.\\[.2cm]
+\ind \cite{$publication.citekey$}.\\[.1cm]
 $else$
 $if(publication.author)$$publication.author$,$endif$
-\ind ``$publication.title$.'' $if(publication.journal)$\textit{$publication.journal$}$if(publication.journal_info)$, $publication.journal_info$$endif$.$endif$ $publication.date$$if(publication.description)$. $publication.description$$endif$.\\[.2cm]
+\ind ``$publication.title$.'' $if(publication.journal)$\textit{$publication.journal$}$if(publication.journal_info)$, $publication.journal_info$$endif$.$endif$ $publication.date$$if(publication.description)$. $publication.description$$endif$.\\[.1cm]
 $endif$
 % End of block for tech reports 
 $endif$
@@ -165,10 +168,10 @@ $for(software)$
 $if(software.twopage)$
 $if(software.software)$
 $if(software.citekey)$
-\ind \cite{$software.citekey$}.\\[.2cm]
+\ind \cite{$software.citekey$}.\\[.1cm]
 $else$
 $if(software.author)$$software.author$,$endif$
-\ind ``$software.title$.'' $if(software.journal)$\textit{$software.journal$}$if(software.journal_info)$, $software.journal_info$$endif$.$endif$ $software.date$$if(software.description)$. $software.description$$endif$.\\[.2cm]
+\ind ``$software.title$.'' $if(software.journal)$\textit{$software.journal$}$if(software.journal_info)$, $software.journal_info$$endif$.$endif$ $software.date$$if(software.description)$. $software.description$$endif$.\\[.1cm]
 $endif$
 % End of block for in progress
 $endif$
@@ -182,10 +185,10 @@ $for(publication)$
 $if(publication.twopage)$
 $if(publication.manuscript)$
 $if(publication.citekey)$
-\ind \cite{$publication.citekey$}.\\[.2cm]
+\ind \cite{$publication.citekey$}.\\[.1cm]
 $else$
 $if(publication.author)$$publication.author$,$endif$
-\ind ``$publication.title$.'' $if(publication.journal)$\textit{$publication.journal$}$if(publication.journal_info)$, $publication.journal_info$$endif$.$endif$ $publication.date$$if(publication.description)$. $publication.description$$endif$.\\[.2cm]
+\ind ``$publication.title$.'' $if(publication.journal)$\textit{$publication.journal$}$if(publication.journal_info)$, $publication.journal_info$$endif$.$endif$ $publication.date$$if(publication.description)$. $publication.description$$endif$.\\[.1cm]
 $endif$
 % End of block for in progress
 $endif$
@@ -236,10 +239,18 @@ $endfor$
 
 \section{courses taught}
 
-% \subsection{University of California-Riverside}
-% $for(ucr_teaching)$
-% \ind $ucr_teaching.title$\hspace*{\fill}$ucr_teaching.date$\\[.15cm]
-% $endfor$
+
+\subsection{Invited and Short Courses}
+$for(workshops)$
+\ind $workshops.title$\hspace*{\fill}$workshops.date$\\[.15cm]
+$endfor$
+
+
+\subsection{University of California, Riverside}
+$for(ucr_teaching)$
+\ind $ucr_teaching.title$\hspace*{\fill}$ucr_teaching.date$\\[.15cm]
+$endfor$
+
 
 \subsection{University of Illinois at Chicago}
 $for(uic_teaching)$
