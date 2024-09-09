@@ -5,6 +5,7 @@
 % The content is
 
 %\usepackage[utf8]{inputenc}
+\usepackage{setspace}
 
 \usepackage{ek-vita}
 %\usepackage[english]{isodate}
@@ -54,33 +55,37 @@ $endfor$
 \section{academic \scriptsize{appointments}}
 $for(appointment)$
 \subsection{$appointment.place$}
-\vspace*{-0.06cm}
+\vspace*{-0.12cm}
 
 $for(appointment.info)$
-\vspace*{-0.14cm}
-\hspace*{0.07cm} $appointment.info.dept$ \hspace*{0.03cm}  \footnotesize{ $appointment.info.position$ } \normalsize \hspace*{\fill} $appointment.info.date$ \\
-\vspace*{0.08cm}
+\vspace*{-0.15cm}
+\hspace*{0.25cm} $appointment.info.dept$ \hspace*{0.03cm}  \footnotesize{ $appointment.info.position$ } \normalsize \hspace*{\fill} \footnotesize{$appointment.info.date$} \normalsize\\
+\vspace*{0.05cm}
 $endfor$
-\vspace*{-0.3cm}
+\vspace*{-0.36cm}
 
 $endfor$
-\vspace*{0.2cm}
+%\vspace*{0.2cm}
 
 \section{editorial \scriptsize{appointments}}
 $for(editorial)$
 \subsection{$editorial.journal$}
 \vspace*{-0.06cm}
 
-\vspace*{-0.14cm}
-\hspace*{0.07cm} $editorial.role$ \hspace*{\fill} $editorial.date$ \\
+\vspace*{-0.18cm}
+\hspace*{0.25cm} $editorial.role$ \hspace*{\fill} \footnotesize{$editorial.date$} \normalsize \\
+\vspace*{-0.3cm}
+
 $endfor$
 \vspace*{0.1cm}
 
 \section{education}
 % Education uses a different field called ``items.''
 \subsection{University of Maryland}
+\vspace*{-0.14cm}
+
 $for(education)$
-\textnormal{$education.degree$ ---  $education.place$ \hspace*{\fill}$education.date$}
+\hspace*{0.25cm} \textnormal{$education.degree$ ---  $education.place$  \hspace*{0.03cm} \footnotesize{$education.specialty$}\hspace*{\fill} \footnotesize{$education.date$} \normalsize}
 
 $if(education.info)$
 $for(education.info)$
@@ -88,9 +93,12 @@ $if(education.info.text)$
 % Store certain things in a field called 'text' to allow another field
 % for priority.
 \ind \hspace{0.25in} \footnotesize $education.info.text$ \normalsize \\
+
 $else$
 $education.info$ \\
 $endif$
+\vspace*{-0.8cm}
+
 $endfor$
 $endif$
 $endfor$
@@ -101,8 +109,26 @@ $endfor$
 
 %\vspace*{0.2cm}
 \section{publications}
+\setstretch{0.9}
+\subsection{Books}
 
-\subsection{Refereed Articles}
+$for(publication)$
+$if(publication.book)$
+$if(publication.citekey)$
+\ind \cite{$publication.citekey$}.\\[.1cm]
+$else$
+$if(publication.author)$$publication.author$,$endif$
+\ind ``$publication.title$.'' $if(publication.journal)$\textit{$publication.journal$}$if(publication.journal_info)$, $publication.journal_info$$endif$.$endif$ $publication.date$$if(publication.description)$. $publication.description$$endif$.\\[.1cm]
+% End of block for academic publications
+$endif$
+
+\vspace*{-0.01cm}  %densify citations slightly
+
+$endif$
+$endfor$
+
+\vspace{0.02in}
+\subsection{Peer-Reviewed Journal Articles \& Book Chapters}
 
 $for(publication)$
 $if(publication.academic)$
@@ -114,7 +140,7 @@ $if(publication.author)$$publication.author$,$endif$
 % End of block for academic publications
 $endif$
 
-\vspace*{-0.03cm}  %densify citations slightly
+\vspace*{-0.01cm}  %densify citations slightly
 
 $else$
 
@@ -127,25 +153,26 @@ $endif$
 $endif$
 $endfor$
 
-\vspace{0.01in}
-\subsection{Book Chapters}
+% \vspace{0.01in}
+% \subsection{Book Chapters}
 
-$for(publication)$
-$if(publication.public)$
-$if(publication.book_chapter)$
-$if(publication.citekey)$
-\ind \cite{$publication.citekey$}.\\[.1cm]
-$else$
-$if(publication.author)$$publication.author$,$endif$
-\ind ``$publication.title$.'' $if(publication.journal)$\textit{$publication.journal$}$if(publication.journal_info)$, $publication.journal_info$$endif$.$endif$ $publication.date$$if(publication.description)$. $publication.description$$endif$.\\[.1cm]
-$endif$
-% End of block for tech reports 
-$endif$
-$endif$
-$endfor$
+% $for(publication)$
+% $if(publication.public)$
+% $if(publication.book_chapter)$
+% $if(publication.citekey)$
+% \ind \cite{$publication.citekey$}.\\[.1cm]
+% $else$
+% $if(publication.author)$$publication.author$,$endif$
+% \ind ``$publication.title$.'' $if(publication.journal)$\textit{$publication.journal$}$if(publication.journal_info)$, $publication.journal_info$$endif$.$endif$ $publication.date$$if(publication.description)$. $publication.description$$endif$.\\[.1cm]
+% $endif$
+% % End of block for tech reports 
+% $endif$
+% $endif$
+% $endfor$
 
-\vspace{0.01in}
+\vspace{0.02in}
 \subsection{Technical Reports}
+\vspace{0.01in}
 
 $for(publication)$
 $if(publication.twopage)$
@@ -161,8 +188,9 @@ $endif$
 $endif$
 $endfor$
 
-\vspace{0.01in}
+\vspace{0.02in}
 \subsection{Software}
+\vspace{0.01in}
 
 $for(software)$
 $if(software.twopage)$
@@ -178,8 +206,9 @@ $endif$
 $endif$
 $endfor$
 
-\vspace{0.01in}
+\vspace{0.02in}
 \subsection{Manuscripts in Progress}
+\vspace{0.01in}
 
 $for(publication)$
 $if(publication.twopage)$

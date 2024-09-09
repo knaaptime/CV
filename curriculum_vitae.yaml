@@ -19,10 +19,10 @@ appointment:
     info:
       - position: Senior Research Scientist & Assoc. Director
         dept: Center for Open Geographical Science
-        date: 2022 -- Present
-      # - position: Volunteer Faculty
-      #   dept: School of Public Affairs
-      #   date: 2022 -- Present
+        date: 2022 --
+      - position: Adjunct Faculty
+        dept: School of Public Affairs
+        date: 2022 -- 
 
   - place: University of California-Riverside
     info:
@@ -72,35 +72,31 @@ appointment:
 editorial:
   - journal: "Growth and Change: A Journal of Urban and Regional Policy"
     role: "Editorial Board"
-    date: 2022 -- Present
+    date: 2022 --
+
+  - journal: "Reaching Regions"
+    role: "Editorial Board"
+    date: 2023 --
 
 education:
   - degree: Ph.D.
     place: Urban and Regional Planning & Design
     date: 2016
+    specialty: Housing and Urban Economics
 
   - degree: M.A.
     place: Community Planning
     date: 2013
+    specialty: Land-Use Policy and Planning Support Systems
 
   - degree: B.A.
     place: Sociology
     date: 2011
+    specialty: Social Stratification and Inequality
 
 # Refereed Articles
 publication:
-
   ### Start `under review` section (denoted with manuscript=True)
-
-  - title:
-      "School Neighborhoods or Neighborhood Schools? The Spatial Structure of
-      the School-Neighborhood Nexus"
-    author: "Sergio Rey, **Elijah Knaap**, Ran Wei, & Dylan Skrah"
-    journal: "Population Research and Policy Review"
-    date: "Under Review"
-    twopage: true
-    public: true
-    manuscript: true
 
   - title:
       "Measuring the Relationship Between Park Accessibility and BMI: What's the
@@ -109,28 +105,58 @@ publication:
       "**Elijah Knaap**, Chandra Reynolds, Sergio Rey, Robin Corley & Sally
       Wadsworth"
     journal: "Landscape and Urban Planning"
-    date: "Under Review"
+    date: "In Revision"
     twopage: true
     public: true
     manuscript: true
 
-  - title:         "The Daily Ballet of Temporary Integration: Spatio-Temporal Segregation Dynamics in Metropolitan U.S.A."
-    author:        "**Elijah Knaap** & Sergio Rey"
-    journal:       "Growth and Change: A Journal of Urban and Regional Policy"
-    date:          "Under Review"
-    twopage:       true
-    public:        true
-    manuscript:    true
+  - title:
+      "The Daily Ballet of Temporary Integration: Spatio-Temporal Segregation
+      Dynamics in Metropolitan U.S.A."
+    author: "**Elijah Knaap**, Sergio Rey, Renan Cortes & Wei Kang"
+    journal: "Growth and Change: A Journal of Urban and Regional Policy"
+    date: "In Revision"
+    twopage: true
+    public: true
+    manuscript: true
 
   - title:
       "Modeling Urban Neighborhoods: A Survey of Approaches for Identifying
       Socio-Spatial Structure"
     author: "**Elijah Knaap**, Levi Wolf, Sergio Rey, Su Han & Wei Kang"
     journal: "Geography Compass"
-    date: "Under Review"
+    date: "In Revision"
     twopage: true
     public: true
     manuscript: true
+
+  - title:
+      "School Neighborhoods or Neighborhood Schools? The Spatial Structure of
+      the School-Neighborhood Nexus"
+    author: "Sergio Rey, **Elijah Knaap**, Ran Wei, & Dylan Skrah"
+    journal: "Population Research and Policy Review"
+    date: "Forthcoming"
+    twopage: true
+    academic: true
+
+  - title:
+      "Measuring the Purple Line's Effect on Residential Rents: Spatial
+      Econometrics and Causal Inference in Urban Policy Analysis"
+    author: "**Elijah Knaap**"
+    journal: "Journal of Regional Science"
+    date: "In Revision"
+    twopage: true
+    public: true
+    manuscript: true
+
+  - title:
+      "Unraveling Incommensurate Spatial Partitions: A Bipartite Graph Approach
+      to School-Neighborhood Interactions and Their Impacts"
+    author: "Sergio Rey, **Elijah Knaap**, Zachary Neal, & Clio Andris"
+    journal: "Networks and Spatial Economics"
+    date: "Forthcoming"
+    twopage: true
+    academic: true
 
   - title:
       "Learning Geographical Manifolds: A Kernel Trick for Geographical Machine
@@ -142,11 +168,11 @@ publication:
     public: true
     manuscript: true
 
+
   - title:
-      "Measuring Two Decades of Urban Spatial Structure: The Evolution of
-      Agglomeration Economies in American Metros"
+      "The Geospatial Neighborhood Analysis Package: A Set of Open Tools for Urban, Regional, and Neighborhood Science"
     author: "**Elijah Knaap** & Sergio Rey"
-    journal: "Computers, Environment, and Urban Systems"
+    journal: "Proceedings of the 2024 Python in Science Conference"
     date: "Under Review"
     twopage: true
     public: true
@@ -199,6 +225,20 @@ publication:
   #   academic:        true
 
   ### Start `published` section
+  - title:
+      "Urban Analysis and Spatial Science: Theory, Methods, & Code for Studying
+      Neighborhoods, Cities, & Regions"
+    author: "**Knaap, Elijah**"
+    journal: "Under Contract with CRC Press"
+    date: "Forthcoming 2025. Online version available in draft at [https://knaaptime.com/urban_analysis](https://knaaptime.com/urban_analysis)"
+    book: true
+    public: true
+    twopage: true
+
+  - citekey: knaap2024MeasuringTwo
+    peer_reviewed: true
+    academic: true
+
   - citekey: knaap2023SegregatedDesign
     peer_reviewed: true
     academic: true
@@ -210,6 +250,17 @@ publication:
   - citekey: wei2022ReducingRacial
     peer_reviewed: true
     academic: true
+
+  - citekey: knaap2022SpatialAnalysis
+    twopage: true
+    public: true
+    peer_reviewed: true
+    academic: true
+
+  - citekey: finio2022SmartGrowth
+    academic: true
+    public: true
+    peer_reviewed: true
 
   - citekey: Rey2022a
     peer_reviewed: true
@@ -227,6 +278,10 @@ publication:
     peer_reviewed: true
     academic: true
 
+  - citekey: reynolds2020AccessibilityParksa
+    peer_reviewed: true
+    academic: true
+
   - citekey: Wei2020
     peer_reviewed: true
     academic: true
@@ -239,7 +294,7 @@ publication:
     peer_reviewed: true
     academic: true
 
-  - citekey: Cortes2020
+  - citekey: cortes2020OpensourceFramework
     peer_reviewed: true
     academic: true
 
@@ -275,6 +330,11 @@ publication:
     academic: true
     peer_reviewed: true
 
+  - citekey: Nedovic-Budic2018
+    public: true
+    peer_reviewed: true
+    academic: true
+
   - citekey: Knaap2017
     academic: true
     twopage: true
@@ -300,25 +360,16 @@ publication:
 
   # Book Chapters
 
-  - citekey: knaap2022SpatialAnalysisa
-    twopage: true
-    public: true
-    book_chapter: true
-
-  - citekey: finio2022SmartGrowth
-    academid: true
-    public: true
-    book_chapter: true
-
-  - citekey: Nedovic-Budic2018
-    public: true
-    book_chapter: true
-
   # Reports
 
   - title: "The State of Work in the Inland Empire"
-    author: "Ellen Reese, Saman Banafti, Marlenee Blas Pedral, Renan Cortes, Mirella Deniz-Zaragoza, Luis Higinio, **Elijah Knaap**, Karthick Ramakrishnan, Sono Shah, and Yiming Shao"
-    journal: "Economic Mobility Group, Center for Social Innovation at the University of California, Riverside"
+    author:
+      "Ellen Reese, Saman Banafti, Marlenee Blas Pedral, Renan Cortes, Mirella
+      Deniz-Zaragoza, Luis Higinio, **Elijah Knaap**, Karthick Ramakrishnan,
+      Sono Shah, and Yiming Shao"
+    journal:
+      "Economic Mobility Group, Center for Social Innovation at the University
+      of California, Riverside"
     date: 2018
     public: true
     report: true
@@ -346,12 +397,32 @@ publication:
 
 # Software
 software:
-  - citekey: Knaap2020
+  - citekey: knaap2020MandownScholarly
     twopage: true
     academic: true
     software: true
 
   - citekey: Knaap2020b
+    twopage: true
+    academic: true
+    software: true
+
+  - citekey: rey2023PysalLibpysal
+    twopage: true
+    academic: true
+    software: true
+
+  - citekey: rey2023PysalPointpats
+    twopage: true
+    academic: true
+    software: true
+
+  - citekey: gaboardi2023PysalSpopt
+    twopage: true
+    academic: true
+    software: true
+
+  - citekey: rey2023PysalEsda
     twopage: true
     academic: true
     software: true
@@ -371,9 +442,7 @@ software:
     academic: true
     software: true
 
-
 invited_talk:
-
   - title:
       "Segregated by Design? The Effect of Street Network Topological Structure
       on the Measurement of Urban Segregation"
@@ -381,12 +450,13 @@ invited_talk:
     host: Geography Seminar Series
     place: University of Maryland Department of Geography
     twopage: true
-  -
-    date:          May 4, 2016
-    title: "The Geography of Neighborhood Change: Poverty, Immigration and Gentrification"
-    host:          Makeover Montgomery 3
-    place:         Balancing Change in America's Suburbs
-    twopage:       true
+  - date: May 4, 2016
+    title:
+      "The Geography of Neighborhood Change: Poverty, Immigration and
+      Gentrification"
+    host: Makeover Montgomery 3
+    place: Balancing Change in America's Suburbs
+    twopage: true
 
   - date: March 14, 2015
     title:
@@ -404,23 +474,44 @@ invited_talk:
     place: Washington, DC
     twopage: true
 
-
 conference:
-
-  - title:
-      "The Effect of Transit Investments on Local Residential Rents: Causal Inference in Spatial Policy Analysis"
-    author: Elijah Knaap
-    host: "North American Regional Science Conference"
-    place: San Diego, California
-    date: November, 2022
+  - title: "GeoGraphs for Spatially Embedded Networks"
+    author: Sergio Rey, Elijah Knaap, Zachary Neal & Clio Andris
+    host: "American Association of Geographers Annual Meeting"
+    place: Honolulu, Hawaii
+    date: April, 2024
     twopage: true
 
   - title:
-      "PySAL and Friends: Reflections on Onboarding, Growth, and Change"
-    author: Elijah Knaap &  Sergio Rey
-    host: "Spatial Econometrics Association"
+      "Measuring the Purple Line's Effect on Residential Rents: Spatial
+      Econometrics and Causal Inference in Urban Policy Analysis"
+    author: Elijah Knaap
+    host: "Western Regional Science Association Annual Conference"
+    place: Monterrey, California
+    date: February, 2024
+    twopage: true
+
+  - title:
+      "The Effect of Transit Investments on Local Residential Rents: Causal
+      Inference in Spatial Policy Analysis"
+    author: Elijah Knaap
+    host: "North American Regional Science Council Annual Conference"
     place: San Diego, California
-    date: November, 2022
+    date: November, 2023
+    twopage: true
+
+  - title: "GeoGraphs for Spatially Embedded Networks"
+    author: Sergio Rey, Elijah Knaap, Zachary Neal & Clio Andris
+    host: "Spatial Econometrics Association Annual Conference"
+    place: San Diego, California
+    date: November, 2023
+    twopage: true
+
+  - title: "PySAL and Friends: Reflections on Onboarding, Growth, and Change"
+    author: Elijah Knaap &  Sergio Rey
+    host: "Spatial Econometrics Association Annual Conference"
+    place: San Diego, California
+    date: November, 2023
     twopage: true
 
   - title:
@@ -431,9 +522,10 @@ conference:
     place: Chicago, Illnois
     date: October, 2023
     twopage: true
-  
+
   - title:
-      "School Neighborhoods or Neighborhood Schools? The Spatial Structure of the School-Neighborhood Nexus"
+      "School Neighborhoods or Neighborhood Schools? The Spatial Structure of
+      the School-Neighborhood Nexus"
     author: "Sergio Rey, Elijah Knaap, Ran Wei, and Dylan Skrah"
     host: "Western Regional Science Association"
     place: Waikoloa Village, Hawaii
@@ -453,7 +545,7 @@ conference:
       "Segregated by Design? The Effect of Street Network Topological Structure
       on the Measurement of Urban Segregation"
     author: Elijah Knaap & Sergio Rey
-    host: "North American Regional Science Conference"
+    host: "North American Regional Science Council Annual Conference"
     place: Montreal, Canada
     date: November, 2022
     twopage: true
@@ -656,7 +748,14 @@ conference:
     twopage: true
 
 workshops:
-  - title: "Spatial Data Science with PySAL (CARTO SDSC)"
+  - title:
+      "Leveraging Python for Spatial Data Science (CARTO SDSC San Francisco)"
+    date: 2024
+  - title:
+      "Spatial Data Analysis and Econometrics with PySAL (Western Regional
+      Science Association)"
+    date: 2024
+  - title: "Spatial Data Science with PySAL (CARTO SDSC New York City)"
     date: 2023
   - title: "Spatial Data Analysis and Econometrics with PySAL (NARSC)"
     date: 2023
@@ -672,7 +771,7 @@ workshops:
     date: 2020
   - title: Spatial Data Science with PySAL (SciPy)
     date: 2020
-  
+
 umd_teaching:
   - title: "`URSP 688Y`: Smart Cities and Urban Data Science"
     date: Spring 2017
@@ -700,7 +799,6 @@ ucr_teaching:
     date: Fall 2021
     type: Undergraduate
 
-
 media_coverage:
   - author: "Austin, Sophie"
     title: "California Realtors apologize for role in racist housing"
@@ -720,8 +818,14 @@ media_coverage:
     journal: "The Baltimore Sun"
     date: "August 3, 2015"
 
-
 grants:
+
+  - title: "POSE: Phase II: An Open Source Ecosystem for Spatial Data Science "
+    funder: "National Science Foundation [#2345820](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2345820&HistoricalAwards=false)"
+    date: 2024 - Present
+    amount: $1,484,914 
+    role: "  Co-PI (PI: Sergio Rey)"
+
   - title:
       "Building an innovative Ethno-Geographic Information System (EGIS) to
       address opioid overdose disparities in Inland Southern California"
@@ -732,38 +836,41 @@ grants:
     amount: $232,949
     role: "  Co-PI (PI: Jennifer Syvertsen)"
 
-  - title: "geosnap4ed: Neighborhoods in Educational Research"
-    funder:
-      "Bill and Melinda Gates Foundation
-      [#INV-024366](https://www.gatesfoundation.org/How-We-Work/Quick-Links/Grants-Database/Grants/2020/11/INV-024366)"
-    date: 2020 - Present
-    amount: $587,011
-    role: "  Co-PI  (PI: Sergio Rey)"
-
   - title:
       "Colorado Adoption/Twin Study of Lifespan behavioral development &
       cognitive aging"
     funder:
-      "National Institute of Health
+      "National Institute On Aging
       [#2R01AG046938-06](https://projectreporter.nih.gov/project_info_description.cfm?aid=10052608&icde=52816736&ddparam=&ddvalue=&ddsub=&cr=12&csb=default&cs=ASC&pball=)"
     date: 2020 - Present
-    amount: $2,380,827
+    amount: $11,308,000
     role: "Co-Investigator (PI: Chandra Reynolds)"
+
+  - title: "geosnap4ed: Neighborhoods in Educational Research"
+    funder:
+      "Bill and Melinda Gates Foundation
+      [#INV-024366](https://www.gatesfoundation.org/How-We-Work/Quick-Links/Grants-Database/Grants/2020/11/INV-024366)"
+    date: 2020 - 2024
+    amount: $587,011
+    role: "  Co-PI  (PI: Sergio Rey)"
 
   - title: "RIDIR: Scalable Geospatial Analytics for Social Science Research"
     funder:
       "National Science Foundation
       [#1831615](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1831615)"
-    date: 2018 - Present
+    date: 2018 - 2023
     amount: $1,000,000
-    role: "  Research Associate  (PI: Sergio Rey)"
+    role: "  Research Associate  (PI: Ran Wei)"
 
-  #-
-  #  title: "Comparative Regional Inequality Dynamics: Multiscalar and Multinational Perspectives"
-  #  funder: "National Science Foundation [#1759746](https://nsf.gov/awardsearch/showAward?AWD_ID=1759746&HistoricalAwards=false)"
-  #  date: 2018 - Present
-  #  amount: $327,513
-  #  role: "(Research Associate)  (PI Sergio Rey)"
+  - title:
+      "Comparative Regional Inequality Dynamics: Multiscalar and Multinational
+      Perspectives"
+    funder:
+      "National Science Foundation
+      [#1759746](https://nsf.gov/awardsearch/showAward?AWD_ID=1759746&HistoricalAwards=false)"
+    date: 2018 - 2023
+    amount: $327,513
+    role: "(Research Associate)  (PI Sergio Rey)"
 
   - title: "Neighborhoods in Space-Time Contexts"
     funder:
@@ -815,6 +922,11 @@ service:
       - item: "American Sociological Association"
         twopage: true
 
+      - item:
+          "North American Regional Science Council (Councillor-At-Large
+          2024-2026)"
+        twopage: true
+
       - item: "Northeastern Regional Science Association (Treasurer)"
         twopage: true
 
@@ -831,11 +943,16 @@ service:
       - item: "Scenario Planning Applications Network"
         twopage: true
 
+      - item: "Spatial Econometrics Association"
+        twopage: true
+
       - item: "Western Regional Science Association"
         twopage: true
 
   - type: "Invited Reviewer"
     gigs:
+      - item: "Applied Spatial Analysis and Policy"
+
       - item: "Cities"
 
       - item: "Environment and Planning B: Urban Analytics and City Science"
@@ -848,7 +965,11 @@ service:
 
       - item: "International Journal of Geographic Information Science"
 
+      - item: "Journal of Advanced Transportation"
+
       - item: "Journal of Computational Social Science"
+
+      - item: "Journal of Geographical Systems"
 
       - item: "Journal of Maps"
 
@@ -860,19 +981,31 @@ service:
 
       - item: "Journal of Urbanism"
 
+      - item: "Nature Cities"
+
+      - item: "Networks and Spatial Economics"
+
       - item: "NSF: Methodology, Measurement, & Statistics Program"
+
+      - item: "Socio-Economic Planning Sciences"
+
+      - item: "Transactions in GIS"
 
       - item: "Urban Studies"
 
 competencies:
   - type: Programming
     items:
-      - "Python, R, Git, HTML5/CSS, LaTeX, Postgresql/PostGIS, Javascript"
+      - "Python (PyData NumPy, Pandas, Scikit-Learn, Scipy, statsmodels, seaborn, matplotlib, geopandas, pysal, lineramodels), R (tidyverse, sp, sf, sfdep, spdep, sphet, splm, nlme, lme4, lavaan), Bash, Git, HTML5/CSS, LaTeX, Make, Postgresql/PostGIS,
+        Javascript"
+  - type: DevOps
+    items:
+      - "Git/Version Control, Continuous Integration/Continuous Development, Test-Driven Development, Cloud Computing, Docker/Virtualization, "
   - type: Geographic Information Systems
     items:
       - "ArcGIS, [QGIS](https://qgis.org/en/site/),
         [GeoDa](https://geodacenter.github.io/),
         [STARS](https://github.com/sjsrey/stars), [`PySAL`](http://pysal.org/),
         [`GeoPandas`](http://geopandas.readthedocs.io/en/latest/),
-        [`sf`](http://r-spatial.github.io/sf/),
+        [`r-spatial`](https://github.com/r-spatial),
         [`spdep`](https://github.com/r-spatial/spdep/)"

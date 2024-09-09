@@ -14,7 +14,7 @@
 \usepackage{paralist,ragged2e,datetime}
 \usepackage{hyperref,fancyhdr,enumitem,color}
 \usepackage[centering]{geometry}
-\usepackage{fontawesome}
+\usepackage{fontawesome5}
 \usepackage[compact,small,sf,bf]{titlesec}
 \usepackage{etaremune}
 \usepackage[notmath]{sansmathfonts}
@@ -42,9 +42,9 @@
 \definecolor{ImperialLightBlue}{rgb}{0.545,0.682,0.8}
 \definecolor{navy}{HTML}{00004d}
 
-\setromanfont[Scale=0.85, Mapping={tex-text}, FontFace={sb}{n}{Font=IBM Plex Sans Medium}]{IBM Plex Sans}
-\setsansfont[Mapping=tex-text,Scale=1.1,Colour=ImperialBlue]{Sunflower}
-\setmonofont[Mapping=tex-text,Scale=0.85]{Victor Mono} % Consolas, Pragmata, Lucida Console
+\setromanfont[Scale=0.83, Mapping={tex-text}, FontFace={sb}{n}{Font=IBM Plex Sans Medium}]{IBM Plex Sans}
+\setsansfont[Mapping=tex-text,Scale=1.0,Colour=ImperialBlue]{Sunflower}
+\setmonofont[Mapping=tex-text,Scale=0.76]{Victor Mono} % Consolas, Pragmata, Lucida Console
 
 \DeclareRobustCommand{\sbseries}{\fontseries{sb}\selectfont}
 \DeclareTextFontCommand{\textsb}{\sbseries}
@@ -142,7 +142,7 @@
     {\scriptsize \texttt{\@tel \, \faPhone} } \\
     {\scriptsize  \texttt{\href{mailto:\@email}{\@email}} \, \faEnvelope} \\
     {\scriptsize  \texttt{\href{http://\@www}{\@www}} \, \faGlobe} \\
-    {\scriptsize  \texttt{\href{https://twitter.com/\@twitter}{\@twitter} \,\faTwitter}} \\
+    {\scriptsize  \texttt{\href{https://x.com/\@twitter}{\@twitter} \,\faTwitter}} \\
     {\scriptsize  \texttt{\href{https://github.com/\@github}{\@github}} \, \faGithub} \\
     %{\scriptsize  \texttt{\href{https://github.com/\@github}{\@github}} \, \faGithub} \\
     %{\scriptsize  \sffamily{\textsc{\href{https://scholar.google.com/citations?user=\@googlescholar&hl=en}{Google Scholar}}} \, \faGoogle} \\
@@ -220,7 +220,7 @@
 %\usepackage[bibstyle=iest, citestyle=iest, isbn=false, backend=biber]{biblatex}
 %\usepackage[citestyle=authoryear,notes,natbib,isbn=false,backend=biber,url=false,numbermonth=true, maxbibnames=20]{biblatex-chicago}
 %\usepackage[citestyle=verbose,bibstyle=bwl-FU,maxnames=20,natbib,isbn=false,sorting=ynt,backend=biber]{biblatex}
-\usepackage[citestyle=verbose,  bibstyle=publist, maxnames=20, natbib, isbn=false, bibencoding=inputenc, backend=biber, plauthorhandling=highlight, boldyear=false]{biblatex}
+\usepackage[citestyle=verbose,  bibstyle=publist, maxnames=30, natbib, isbn=false, bibencoding=inputenc, backend=biber, plauthorhandling=highlight, boldyear=false]{biblatex}
 \plauthorname[Elijah]{Knaap}
 \plauthorname[eli]{knaap}
 \plauthorname[Eli]{Knaap}
