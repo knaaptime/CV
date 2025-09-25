@@ -38,10 +38,10 @@ $endfor$
 \www{$www$}
 \email{$email$}
 \tel{$tel$}
-\twitter{$twitter$}
+%\twitter{$twitter$}
 \orcid{$orcid$}
 \github{$github$}
-%\googlescholar{$scholar$}
+\googlescholar{$scholar$}
 \subject{}
 
 
@@ -74,7 +74,7 @@ $for(editorial)$
 
 \vspace*{-0.18cm}
 \hspace*{0.25cm} $editorial.role$ \hspace*{\fill} \footnotesize{$editorial.date$} \normalsize \\
-\vspace*{-0.3cm}
+\vspace*{-0.4cm}
 
 $endfor$
 \vspace*{0.1cm}
@@ -82,7 +82,7 @@ $endfor$
 \section{education}
 % Education uses a different field called ``items.''
 \subsection{University of Maryland}
-\vspace*{-0.14cm}
+\vspace*{-0.2cm}
 
 $for(education)$
 \hspace*{0.25cm} \textnormal{$education.degree$ ---  $education.place$  \hspace*{0.03cm} \footnotesize{$education.specialty$}\hspace*{\fill} \footnotesize{$education.date$} \normalsize}
@@ -97,10 +97,12 @@ $if(education.info.text)$
 $else$
 $education.info$ \\
 $endif$
-\vspace*{-0.8cm}
 
 $endfor$
 $endif$
+
+\vspace*{-0.1cm}
+
 $endfor$
 
 % A little wonky. I want my publications divided up based on tags.
