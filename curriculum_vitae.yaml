@@ -16,12 +16,20 @@ bibliography: knaap.bib
 
 appointment:
   - place: University of California, Irvine
+    location: Irvine, CA
     info:
       - position: Assistant Professor
         dept: Dept. Urban Planning and Public Policy
         date: 2025 --
-    
+      - position: Faculty Affiliate
+        dept: Institute for Transportation Studies
+        date: 2025 --
+      - position: Faculty Affiliate
+        dept: Center for Population Inequality & Policy
+        date: 2025 --
+
   - place: San Diego State University
+    location: San Diego, CA
     info:
       - position: Adjunct Professor
         dept: Dept. of Geographical Sciences
@@ -34,6 +42,7 @@ appointment:
         date: 2022 -- 2025
 
   - place: University of California, Riverside
+    location: Riverside, CA
     info:
       - position: Research Scientist & Assoc. Director
         dept: Center for Geospatial Sciences
@@ -46,12 +55,14 @@ appointment:
         date: 2018 -- 2019
 
   - place: University of Illinois at Chicago
+    location: Chicago, IL
     info:
       - position: Visiting Assistant Professor
         dept: Urban Planning and Policy
         date: 2017 -- 2018
 
   - place: University of Maryland
+    location: College Park, MD
     info:
       - position: Adjunct Professor
         dept: School of Information Studies
@@ -89,17 +100,23 @@ editorial:
 
 education:
   - degree: Ph.D.
-    place: Urban and Regional Planning & Design
+    place: University of Maryland
+    location: College Park, MD
+    field: Urban and Regional Planning & Design
     date: 2016
     specialty: Housing and Urban Economics
 
   - degree: M.A.
-    place: Community Planning
+    place: University of Maryland
+    location: College Park, MD
+    field: Community Planning
     date: 2013
     specialty: Land-Use Policy and Planning Support Systems
 
   - degree: B.A.
-    place: Sociology
+    place: University of Maryland
+    location: College Park, MD
+    field: Sociology
     date: 2011
     specialty: Social Stratification and Inequality
 
@@ -107,36 +124,36 @@ education:
 publication:
   ### Start `under review` section (denoted with manuscript=True)
 
-  - title:
-      "Measuring the Relationship Between Park Accessibility and BMI: What's the
-      Meaning of Access?"
-    author:
-      "**Elijah Knaap**, Chandra Reynolds, Sergio Rey, Robin Corley & Sally
-      Wadsworth"
-    journal: "Landscape and Urban Planning"
-    date: "In Revision"
-    twopage: true
-    public: true
-    manuscript: true
+  # - title:
+  #     "Measuring the Relationship Between Park Accessibility and BMI: What's the
+  #     Meaning of Access?"
+  #   author:
+  #     "**Elijah Knaap**, Chandra Reynolds, Sergio Rey, Robin Corley & Sally
+  #     Wadsworth"
+  #   journal: "Landscape and Urban Planning"
+  #   date: "In Revision"
+  #   twopage: true
+  #   public: true
+  #   manuscript: true
 
-  - title:
-      "The Daily Ballet of Temporary Integration: Spatio-Temporal Segregation
-      Dynamics in Metropolitan U.S.A."
-    author: "**Elijah Knaap**, Sergio Rey, Renan Cortes & Wei Kang"
-    journal: "Growth and Change: A Journal of Urban and Regional Policy"
-    date: "In Revision"
-    twopage: true
-    public: true
-    manuscript: true
+  # - title:
+  #     "The Daily Ballet of Temporary Integration: Spatio-Temporal Segregation
+  #     Dynamics in Metropolitan U.S.A."
+  #   author: "**Elijah Knaap**, Sergio Rey, Renan Cortes & Wei Kang"
+  #   journal: "Growth and Change: A Journal of Urban and Regional Policy"
+  #   date: "In Revision"
+  #   twopage: true
+  #   public: true
+  #   manuscript: true
 
-  - title: "Modeling Urban Neighborhoods: A Survey of Approaches for Identifying
-      Socio-Spatial Structure"
-    author: "**Elijah Knaap**, Levi Wolf, Sergio Rey, Su Han & Wei Kang"
-    journal: "Geography Compass"
-    date: "In Revision"
-    twopage: true
-    public: true
-    manuscript: true
+  # - title: "Modeling Urban Neighborhoods: A Survey of Approaches for Identifying
+  #     Socio-Spatial Structure"
+  #   author: "**Elijah Knaap**, Levi Wolf, Sergio Rey, Su Han & Wei Kang"
+  #   journal: "Geography Compass"
+  #   date: "In Revision"
+  #   twopage: true
+  #   public: true
+  #   manuscript: true
 
   - title: "Measuring the Purple Line's Effect on Residential Rents: Spatial
       Econometrics and Causal Inference in Urban Policy Analysis"
@@ -147,23 +164,48 @@ publication:
     public: true
     manuscript: true
 
-  - title: "Exploring Space-Time Interactions in Fatal Opioid Overdoses"
-    author: "Sergio J. Rey, **Elijah Knaap**, Jennifer Syvertsen, & Alejandra Cabral"
-    journal: "Geographical Analysis"
+  - title: "A Bayesian Lagrange-Multiplier Framework for Spatial Cross-Section, Panel, and Flow Models"
+    author: "**Elijah Knaap**"
+    journal: "Spatial Economic Analysis"
     date: "Under Review"
     twopage: true
-    manuscript: true
     public: true
+    manuscript: true
 
-  - title:
-      "Learning Geographical Manifolds: A Kernel Trick for Geographical Machine
-      Learning"
-    author: "Levi Wolf & **Elijah Knaap**"
-    journal: "Geographical Analysis"
+  - title: "Zoning and Segregation in Principal Cities and Suburbs: Another Look at the Examples of Houston and Dallas, Texas"
+    author: "**Elijah Knaap**"
+    journal: "Annnals of Regional Science"
     date: "Under Review"
     twopage: true
     public: true
     manuscript: true
+
+  - title:  "Locating Harm Reduction Services to Mitigate Fatal Overdose Risk in Riverside County, California"
+    author: "**Elijah Knaap**, Sergio Rey, Jennifer Syvertsen & Alejandra Cabral"
+    journal: "Health and Place"
+    date: "Under Review"
+    twopage: true
+    public: true
+    manuscript: true
+
+  - title: 'The "Chilling Effect" of ICE Enforcement: Evidence from High-Frequency Mobility and Spending Data in the Los Angeles Region'
+    author: "T. William Lester, Matthew Wilson, & **Elijah Knaap**"
+    journal: "Journal of Policy Analysis and Management"
+    date: "Under Review"
+    twopage: true
+    public: true
+    manuscript: true
+
+
+  # - title:
+  #     "Learning Geographical Manifolds: A Kernel Trick for Geographical Machine
+  #     Learning"
+  #   author: "Levi Wolf & **Elijah Knaap**"
+  #   journal: "Geographical Analysis"
+  #   date: "Under Review"
+  #   twopage: true
+  #   public: true
+  #   manuscript: true
 
   #-
   #  title:         "The Chicago School Meets Machine Learning: Simulating Multivariate Neighborhood Change with Spatial Markov Chains and Cellular Automata"
@@ -285,7 +327,7 @@ publication:
     peer_reviewed: true
     academic: true
 
-  - citekey: reynolds2020AccessibilityParksa
+  - citekey: reynolds2020AccessibilityParks
     peer_reviewed: true
     academic: true
 
@@ -450,6 +492,27 @@ software:
     software: true
 
 invited_talk:
+
+  - title:
+      "Urban Inequality Through the Lens of Travel Networks: Examples from Residential Segregation and Public Health" 
+    date: December 5, 2025
+    host: Institute for Transportation Studies
+    place: University of California, Irvine
+    twopage: true
+
+  - title:
+      "Zoning and Segregation in Principal Cities and Suburbs: Another Look at the Examples of Houston and Dallas, Texas" 
+    date: October 28, 2025
+    host: Urban Growth Seminar Series
+    place: University of Southern California
+    twopage: true
+
+  - title:
+      "Locating Harm Reduction Services to Mitigate Fatal Overdose Risk: An Integrated Spatial Modeling Approach" 
+    date: October 17, 2025
+    host: Geography Colloquium Series
+    place: San Diego State University
+    twopage: true
 
   - title:
       "Mitigating Fatal Overdose Risk with Spatial Models: An Integrated Approach to Harm Reduction using Location Choice and Optimal Coverage" 
@@ -773,35 +836,79 @@ workshops:
     date: 2020
   - title: Spatial Data Science with PySAL (ACM SIGSPATIAL)
     date: 2020
-  - title: Spatial Data Science with PySAL (SciPy)
+  - title: Spatial Data Science with PySAL
+    location: SciPy
     date: 2020
 
-umd_teaching:
-  - title: "`URSP 688Y`: Smart Cities and Urban Data Science"
-    date: Spring 2017
-    type: Graduate
+teaching:
+  - institution: University of California, Irvine
+    location: Irvine, CA
+    courses:
+      - title: "`UPPP 135`: Urban Data Science"
+        date: Winter 2026
+        type: Undergraduate
+      - title: "`UPPP 216`: Quantitative Analysis for Planners"
+        date: Winter 2026
+        type: Graduate
+      - title: "`UPPP 206`: Microeconomic Analysis for Urban Planning"
+        date: Fall 2026
+        type: Graduate
 
-  - title: "`URSP 688Q`: Intermediate GIS"
-    date: Spring 2014
-    type: Graduate
+  - institution: University of California, Riverside
+    location: Riverside, CA
+    courses:
+      - title: "`SPP 150`: Exploring Urban Communities with GIS"
+        date: Fall 2021
+        type: Undergraduate
 
-  - title: "`URSP 688G`: Urban Planning Technology"
-    date: Fall 2014
-    type: Graduate
+  - institution: University of Illinois at Chicago
+    location: Chicago, IL
+    courses:
+      - title: "`UPP 461`: GIS for Urban Planners"
+        date: Fall 2017
+        type: Graduate
 
-  - title: "`URSP 688G`: Urban Planning Technology"
-    date: Spring 2013
-    type: Graduate
+  - institution: University of Maryland
+    location: College Park, MD
+    courses:
+      - title: "`URSP 688Y`: Smart Cities and Urban Data Science"
+        date: Spring 2017
+        type: Graduate
+      - title: "`URSP 688Q`: Intermediate GIS"
+        date: Spring 2014
+        type: Graduate
+      - title: "`URSP 688G`: Urban Planning Technology"
+        date: Fall 2014
+        type: Graduate
+      - title: "`URSP 688G`: Urban Planning Technology"
+        date: Spring 2013
+        type: Graduate
 
-uic_teaching:
-  - title: "`UPP 461`: GIS for Urban Planners"
-    date: Fall 2017
-    type: Graduate
-
-ucr_teaching:
-  - title: "`SPP 150`: Exploring Urban Communities with GIS"
-    date: Fall 2021
-    type: Undergraduate
+  - institution: Invited and Short Courses
+    location: ""
+    courses:
+      - title: "Spatial Data Analysis and Econometrics with PySAL (NARSC)"
+        date: 2024
+      - title: "Leveraging Python for Spatial Data Science (CARTO SDSC San Francisco)"
+        date: 2024
+      - title: "Spatial Data Analysis and Econometrics with PySAL (Western Regional Science Association)"
+        date: 2024
+      - title: "Spatial Data Science with PySAL (CARTO SDSC New York City)"
+        date: 2023
+      - title: "Spatial Data Analysis and Econometrics with PySAL (NARSC)"
+        date: 2023
+      - title: "Spatial and Urban Data Science with PySAL (NARSC)"
+        date: 2022
+      - title: "Spatial and Urban Data Science with PySAL (SciPy)"
+        date: 2022
+      - title: "Spatial Inequality Dynamics with PySAL (IALE)"
+        date: 2022
+      - title: "Spatial and Urban Data Science with PySAL (NARSC)"
+        date: 2020
+      - title: "Spatial Data Science with PySAL (ACM SIGSPATIAL)"
+        date: 2020
+      - title: "Spatial Data Science with PySAL (SciPy)"
+        date: 2020
 
 media_coverage:
   - author: "Austin, Sophie"

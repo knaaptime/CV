@@ -1,0 +1,932 @@
+// Elijah Knaap CV Template
+// Compiled from curriculum_vitae.yaml via Typst
+// Usage: typst compile template.typ eknaap_cv.pdf
+
+#let data = yaml("curriculum_vitae.yaml")
+#let twopage = sys.inputs.at("twopage", default: "false") == "true"
+#let last-updated = sys.inputs.at("date", default: "May 2026")
+
+// Font Awesome icons (flat, vector)
+#import "@preview/fontawesome:0.5.0": fa-phone, fa-envelope, fa-globe, fa-github, fa-graduation-cap, fa-circle-nodes
+
+// --------------------------------------------------
+// Fonts & Colors
+// --------------------------------------------------
+#let font-body = "IBM Plex Sans"
+#let font-name = "Libertinus Serif"
+#let font-mono = "IBM Plex Mono"
+#let accent-color = rgb("1a3a5c") // deep navy (used sparingly)
+#let text-color = rgb("1a1a1a")
+#let muted-color = rgb("707070")
+
+// --------------------------------------------------
+// Helpers
+// --------------------------------------------------
+
+// Recursively flatten YAML arrays into a single string
+#let flatten-yaml(val) = {
+  if val == none { return none }
+  if type(val) == str { return val }
+  if type(val) == array {
+    let parts = ()
+    for v in val {
+      let f = flatten-yaml(v)
+      if f != none { parts.push(f) }
+    }
+    return parts.join(" ")
+  }
+  return str(val)
+}
+
+// Helper: parse a single markdown pattern and return (before, match-content, after)
+// If no match, returns (text, none, "")
+#let parse-pattern(text, open, close, paren-open: none, paren-close: none) = {
+  let parts = text.split(open)
+  if parts.len() <= 1 { return (text, none, "") }
+  let before = parts.first()
+  let rest = parts.slice(1).join(open)
+  let close-parts = rest.split(close)
+  if close-parts.len() <= 1 { return (text, none, "") }
+  let inner = close-parts.first()
+  let after = close-parts.slice(1).join(close)
+
+  if paren-open != none {
+    let url-parts = after.split(paren-open)
+    if url-parts.len() <= 1 { return (text, none, "") }
+    let url-rest = url-parts.slice(1).join(paren-open)
+    let url-close-parts = url-rest.split(paren-close)
+    if url-close-parts.len() <= 1 { return (text, none, "") }
+    let url = url-close-parts.first()
+    after = url-close-parts.slice(1).join(paren-close)
+    return (before, (inner, url), after)
+  }
+
+  (before, (inner, ""), after)
+}
+
+// Convert simple Markdown to Typst content
+// Builds content piece-by-piece so links/code/bold/italic all work
+#let md-to-typst(text-str) = {
+  if text-str == none { return none }
+  let t = str(flatten-yaml(text-str))
+
+  let result = []
+  let remaining = t
+
+  while remaining.len() > 0 {
+    // Try to find the earliest markdown construct
+    let link-pos = remaining.find("[")
+    let code-pos = remaining.find("`")
+    let bold-pos = remaining.find("**")
+
+    let earliest = none
+    let kind = none
+
+    if link-pos != none { earliest = link-pos; kind = "link" }
+    if code-pos != none and (earliest == none or code-pos < earliest) { earliest = code-pos; kind = "code" }
+    if bold-pos != none and (earliest == none or bold-pos < earliest) { earliest = bold-pos; kind = "bold" }
+
+    if kind == none {
+      // Also check for single-star italic (but not when it's part of **)
+      let italic-pos = remaining.find("*")
+      if italic-pos != none {
+        // Make sure it's not the start of **
+        if remaining.slice(italic-pos, italic-pos + 2) != "**" {
+          kind = "italic"
+          earliest = italic-pos
+        }
+      }
+    }
+
+    if kind == none {
+      result += remaining
+      break
+    }
+
+    if kind == "link" {
+      let (before, match, after) = parse-pattern(remaining, "[", "]", paren-open: "(", paren-close: ")")
+      if match == none {
+        result += remaining
+        break
+      }
+      result += before
+      // Strip backticks from link text (e.g. [`PySAL`](url) → PySAL)
+      let link-text = match.at(0).replace("`", "")
+      result += link(match.at(1))[#link-text]
+      remaining = after
+    } else if kind == "code" {
+      let (before, match, after) = parse-pattern(remaining, "`", "`")
+      if match == none {
+        result += remaining
+        break
+      }
+      result += before
+      result += raw(match.at(0), lang: none)
+      remaining = after
+    } else if kind == "bold" {
+      let (before, match, after) = parse-pattern(remaining, "**", "**")
+      if match == none {
+        result += remaining
+        break
+      }
+      result += before
+      result += strong(match.at(0))
+      remaining = after
+    } else if kind == "italic" {
+      let (before, match, after) = parse-pattern(remaining, "*", "*")
+      if match == none {
+        result += remaining
+        break
+      }
+      result += before
+      result += emph(match.at(0))
+      remaining = after
+    }
+  }
+
+  result
+}
+
+// Bold "Knaap" and variants in author strings
+#let highlight-name(text-str) = {
+  if text-str == none { return none }
+  let t = str(flatten-yaml(text-str))
+  // Remove existing markdown bold markers
+  t = t.replace("**", "")
+
+  // Use split and reconstruct with strong()
+  let names = ("Elijah Knaap", "Eli Knaap", "E. Knaap")
+  for name in names {
+    let parts = t.split(name)
+    if parts.len() > 1 {
+      let result = parts.first()
+      for i in range(1, parts.len()) {
+        result += strong(name) + parts.at(i)
+      }
+      return result
+    }
+  }
+  t
+}
+
+// Format a date range nicely
+#let fmt-date(d) = {
+  if d == none { return none }
+  let s = str(d)
+  // Replace hyphens between years with en-dash
+  s = s.replace(regex("(\d{4})-(Present|\\d{4})"), m => m.captures.at(0) + "–" + m.captures.at(1))
+  s
+}
+
+// Filter items by twopage flag
+#let filter-twopage(items) = {
+  if not twopage { return items }
+  items.filter(it => {
+    if type(it) == dictionary {
+      it.at("twopage", default: false) == true
+    } else {
+      true
+    }
+  })
+}
+
+// --------------------------------------------------
+// Bibliography helpers (Hayagriva YAML)
+// --------------------------------------------------
+#let bib = yaml("convertedbib.yml")
+
+// Format author list from Hayagriva entry
+#let fmt-bib-authors(authors) = {
+  if authors == none { return none }
+  // If authors is a single string (e.g. from a malformed entry), wrap it
+  let author-list = if type(authors) == str { (authors,) } else { authors }
+  let names = ()
+  for a in author-list {
+    let name = if type(a) == str {
+      a
+    } else if type(a) == dictionary {
+      if a.at("given-name", default: none) != none {
+        a.given-name + " " + a.at("name", default: "")
+      } else {
+        a.at("name", default: "")
+      }
+    } else {
+      str(a)
+    }
+    // Bold my name
+    if name.contains("Knaap") and (name.contains("Elijah") or name.contains("Eli") or name.contains("E.")) {
+      name = strong(name)
+    }
+    names.push(name)
+  }
+  // Join with commas and "&" before last
+  if names.len() == 1 {
+    names.first()
+  } else if names.len() == 2 {
+    names.first() + " & " + names.last()
+  } else {
+    names.slice(0, names.len() - 1).join(", ") + ", & " + names.last()
+  }
+}
+
+// Sanitize literal unicode escape sequences that may appear in Hayagriva YAML
+#let sanitize-unicode(s) = {
+  if s == none { return none }
+  let t = str(s)
+  t = t.replace("\\u0026", "&")
+  t = t.replace("\\u2013", "–")
+  t = t.replace("\\u2014", "—")
+  t = t.replace("\\u2018", "'")
+  t = t.replace("\\u2019", "'")
+  t = t.replace("\\u201C", "\"")
+  t = t.replace("\\u201D", "\"")
+  t
+}
+
+// Format a single bibliography entry from Hayagriva data
+#let fmt-bib-entry(key) = {
+  let entry = bib.at(key, default: none)
+  if entry == none { return "[" + key + "]" }
+
+  let authors = fmt-bib-authors(entry.at("author", default: none))
+  let title = entry.at("title", default: none)
+  if type(title) == dictionary {
+    if title.at("value", default: none) != none {
+      title = title.value
+    } else if title.at("short", default: none) != none {
+      title = title.short
+    } else {
+      title = ""
+    }
+  }
+  title = sanitize-unicode(str(title).replace("{", "").replace("}", ""))
+
+  let date = entry.at("date", default: none)
+  let year = if date != none {
+    if type(date) == str {
+      date.split("-").first()
+    } else {
+      str(date)
+    }
+  } else { "" }
+
+  let parent = entry.at("parent", default: none)
+  let journal = none
+  let volume = none
+  let issue = none
+  let pages = none
+  let publisher = none
+
+  if parent != none {
+    if type(parent) == dictionary {
+      journal = parent.at("title", default: none)
+      volume = parent.at("volume", default: none)
+      issue = parent.at("issue", default: none)
+    } else if type(parent) == array {
+      for p in parent {
+        if type(p) == dictionary {
+          if journal == none { journal = p.at("title", default: none) }
+          if volume == none { volume = p.at("volume", default: none) }
+          if issue == none { issue = p.at("issue", default: none) }
+        }
+      }
+    }
+  }
+
+  // Also check top-level fields
+  if volume == none { volume = entry.at("volume", default: none) }
+  if issue == none { issue = entry.at("issue", default: none) }
+  let page-range = entry.at("page-range", default: none)
+  if page-range != none { pages = str(page-range) }
+
+  let doi = none
+  let serial = entry.at("serial-number", default: none)
+  if serial != none and type(serial) == dictionary {
+    doi = serial.at("doi", default: none)
+  }
+
+  // Build output — year first
+  let result = ()
+  result.push(year + ". ")
+  if authors != none { result.push(authors + ". ") }
+  result.push("" + title + ". ")
+  if journal != none {
+    result.push(emph(sanitize-unicode(str(journal).replace("{", "").replace("}", ""))))
+    if volume != none {
+      result.push(" " + str(volume))
+      if issue != none { result.push("(" + str(issue) + ")") }
+    }
+    if pages != none { result.push(": " + pages) }
+    result.push(". ")
+  }
+  if doi != none { result.push("DOI: " + link("https://doi.org/" + doi)[#doi]) }
+
+  result.join("")
+}
+
+// --------------------------------------------------
+// Page Setup
+// --------------------------------------------------
+#set page(
+  paper: "us-letter",
+  margin: (left: 2.0cm, right: 2.0cm, top: 2.0cm, bottom: 2.0cm),
+  numbering: "1",
+  number-align: right,
+)
+
+// Running header on pages 2+
+#set page(
+  header: context {
+    if counter(page).get().first() > 1 {
+      align(center)[
+        #grid(
+          columns: (1fr, 1fr),
+          align(left)[
+            #text(size: 8pt, fill: muted-color)[#data.name]
+          ],
+          align(right)[
+            #text(size: 8pt, fill: muted-color)[Curriculum Vitae]
+          ],
+        )
+        #v(0.2em)
+        #line(length: 100%, stroke: 0.3pt + luma(200))
+        #v(0.4em)
+      ]
+    }
+  },
+  footer: context {
+    if counter(page).get().first() > 1 {
+      align(right)[
+        #text(size: 8pt, fill: muted-color)[#counter(page).get().first()]
+      ]
+    }
+  },
+)
+
+#set text(
+  font: font-body,
+  size: 11pt,
+  fill: text-color,
+  lang: "en",
+)
+
+#set par(
+  leading: 0.65em,
+  justify: false,
+)
+
+// Make links subtle with thin underline (Acadennial style)
+#show link: it => underline(stroke: 0.4pt + luma(180), offset: 2pt, it)
+
+// --------------------------------------------------
+// Header
+// --------------------------------------------------
+#let header-block = [
+  #text(font: font-name, size: 22pt, weight: "bold", fill: text-color)[
+    #upper(data.name)
+  ]
+  #v(0.4em)
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 2em,
+    row-gutter: 0.15em,
+    align: (left, right),
+    text(size: 9pt, fill: muted-color)[
+      #for line in data.address [
+        #line #linebreak()
+      ]
+    ],
+    text(size: 9pt)[
+      #if data.tel != none [
+        #fa-phone() #data.tel
+        #linebreak()
+      ]
+      #if data.email != none [
+        #fa-envelope() #link("mailto:" + data.email)[#data.email]
+        #linebreak()
+      ]
+      #if data.www != none [
+        #fa-globe() #link("https://" + data.www)[#data.www]
+        #linebreak()
+      ]
+      #if data.github != none [
+        #fa-github() #link("https://github.com/" + data.github)[#data.github]
+        #linebreak()
+      ]
+      #if data.scholar != none [
+        #fa-graduation-cap() #link("https://scholar.google.com/citations?user=" + data.scholar + "&hl=en")[Scholar]
+        #linebreak()
+      ]
+      #if data.orcid != none [
+        #fa-circle-nodes() #link("https://orcid.org/" + data.orcid)[#data.orcid]
+        #linebreak()
+      ]
+    ],
+  )
+  #v(0.6em)
+  #line(length: 100%, stroke: 0.5pt + luma(180))
+  #v(0.5em)
+]
+
+// --------------------------------------------------
+// Section styling
+// --------------------------------------------------
+#let section(title) = [
+  #v(1.0em)
+  #text(font: font-body, size: 11pt, weight: "bold", fill: text-color, tracking: 0.3pt)[
+    #upper(title)
+  ]
+  #v(0.15em)
+  #line(length: 100%, stroke: 0.4pt + luma(180))
+  #v(0.3em)
+]
+
+#let subsection(title) = [
+  #v(0.4em)
+  #text(font: font-body, size: 10pt, style: "italic", fill: text-color)[
+    #title
+  ]
+  #v(0.15em)
+]
+
+// --------------------------------------------------
+// Appointment entry
+// --------------------------------------------------
+#let appointment-entry(place, info) = [
+  #subsection(place)
+  #for item in info [
+    #grid(
+      columns: (1fr, auto),
+      gutter: 0.5em,
+      align(left)[
+        #h(0.5cm)
+        #text(size: 9.5pt)[#item.dept]
+        #text(size: 9.5pt, fill: muted-color)[, #item.position]
+      ],
+      align(right)[
+        #text(size: 8.5pt, fill: muted-color)[#fmt-date(item.date)]
+      ],
+    )
+    #v(0.15em)
+  ]
+  #v(0.15em)
+]
+
+// --------------------------------------------------
+// Education entry
+// --------------------------------------------------
+#let education-entry(ed) = [
+  #grid(
+    columns: (1fr, auto),
+    gutter: 0.5em,
+    align(left)[
+      #h(0.5cm)
+      #text(size: 9.5pt, weight: "bold")[#ed.degree] #text(size: 9.5pt)[, #ed.place]
+      #if ed.specialty != none {
+        text(size: 8.5pt, fill: muted-color)[; #ed.specialty]
+      }
+    ],
+    align(right)[
+      #text(size: 8.5pt, fill: muted-color)[#fmt-date(ed.date)]
+    ],
+  )
+  #v(0.15em)
+]
+
+// --------------------------------------------------
+// Publication entry (inline, no citekey)
+// --------------------------------------------------
+#let pub-inline(pub) = {
+  let parts = ()
+  if pub.at("author", default: none) != none {
+    parts.push(highlight-name(pub.author) + ", ")
+  }
+  if pub.at("title", default: none) != none {
+    parts.push("\"" + pub.title + ".\" ")
+  }
+  if pub.at("journal", default: none) != none {
+    let j = emph(pub.journal)
+    if pub.at("journal_info", default: none) != none {
+      j = j + ", " + pub.journal_info
+    }
+    parts.push(j + ". ")
+  }
+  if pub.at("date", default: none) != none {
+    parts.push(fmt-date(pub.date) + ".")
+  }
+  if pub.at("description", default: none) != none {
+    parts.push(" " + md-to-typst(pub.description) + ".")
+  }
+  parts.join("")
+}
+
+// --------------------------------------------------
+// Grant entry
+// --------------------------------------------------
+#let grant-entry(g) = [
+  #grid(
+    columns: (1fr, auto),
+    gutter: 0.5em,
+    align(left)[
+      #h(0.5cm)
+      #text(size: 9.5pt, weight: "bold")[#md-to-typst(g.funder)]
+    ],
+    align(right)[
+      #text(size: 8.5pt, fill: muted-color)[#fmt-date(g.date)]
+    ],
+  )
+  #h(0.5cm)
+  #text(size: 9pt)[#md-to-typst(g.title)]
+  #linebreak()
+  #h(0.5cm)
+  #text(size: 8.5pt, fill: muted-color)[#md-to-typst(g.role) #h(1em) #g.amount]
+  #v(0.3em)
+]
+
+// Build a talk entry string from parts
+#let build-talk-text(title, host, place, date) = {
+  let t = "\"" + title + ".\" "
+  if host != none {
+    t += host + ", "
+  }
+  t += place + ". " + date + "."
+  t
+}
+
+// --------------------------------------------------
+// Talk entry
+// --------------------------------------------------
+#let talk-entry(t) = [
+  #par(hanging-indent: 0.5cm)[
+    #set text(size: 9.5pt)
+    #build-talk-text(
+      str(flatten-yaml(t.title)),
+      if t.at("host", default: none) != none { str(flatten-yaml(t.host)) } else { none },
+      str(flatten-yaml(t.place)),
+      fmt-date(t.date)
+    )
+  ]
+  #v(0.2em)
+]
+
+// --------------------------------------------------
+// Award entry
+// --------------------------------------------------
+#let award-entry(a) = [
+  #grid(
+    columns: (1fr, auto),
+    gutter: 0.5em,
+    align(left)[
+      #h(0.5cm)
+      #text(size: 9.5pt)[#a.title]
+    ],
+    align(right)[
+      #text(size: 8.5pt, fill: muted-color)[#fmt-date(a.date)]
+    ],
+  )
+  #h(0.5cm)
+  #text(size: 8.5pt, fill: muted-color, style: "italic")[#a.giver]
+  #v(0.2em)
+]
+
+// --------------------------------------------------
+// Teaching entry
+// --------------------------------------------------
+#let teaching-entry(t) = [
+  #grid(
+    columns: (1fr, auto),
+    gutter: 0.5em,
+    align(left)[
+      #h(0.5cm)
+      #text(size: 9.5pt)[#t.title]
+    ],
+    align(right)[
+      #text(size: 8.5pt, fill: muted-color)[#fmt-date(t.date)]
+    ],
+  )
+  #v(0.15em)
+]
+
+// --------------------------------------------------
+// Service entry
+// --------------------------------------------------
+#let service-entry(s) = [
+  #subsection(s.type)
+  #for gig in s.gigs [
+    #if not twopage or gig.at("twopage", default: false) == true [
+      #par(hanging-indent: 0.5cm)[
+        #set text(size: 9pt)
+        #gig.item
+      ]
+      #v(0.1em)
+    ]
+  ]
+  #v(0.15em)
+]
+
+// --------------------------------------------------
+// Computing / competencies entry
+// --------------------------------------------------
+#let competency-entry(c) = [
+  #subsection(c.type)
+  #for item in c.items [
+    #par(hanging-indent: 0.5cm)[
+      #set text(size: 9pt)
+      #md-to-typst(item)
+    ]
+    #v(0.1em)
+  ]
+  #v(0.15em)
+]
+
+// --------------------------------------------------
+// Media coverage entry
+// --------------------------------------------------
+#let media-entry(m) = [
+  #par(hanging-indent: 0.5cm)[
+    #set text(size: 9pt)
+    #if m.at("author", default: none) != none {
+      m.author + ". "
+    }
+    "\"" + m.title + "\" — "
+    #emph(m.journal) + ", " + fmt-date(m.date) + "."
+  ]
+  #v(0.1em)
+]
+
+// --------------------------------------------------
+// Public history entry
+// --------------------------------------------------
+#let public-history-entry(ph) = [
+  #subsection(ph.role)
+  #for gig in ph.gigs [
+    #par(hanging-indent: 0.5cm)[
+      #set text(size: 9pt)
+      #gig.item #fmt-date(gig.date).
+    ]
+    #v(0.1em)
+  ]
+  #v(0.15em)
+]
+
+// ==================================================
+// DOCUMENT
+// ==================================================
+
+#header-block
+
+// --------------------------------------------------
+// Academic Appointments
+// --------------------------------------------------
+#section("Academic Appointments")
+
+#for appt in data.appointment [
+  #appointment-entry(appt.place, appt.info)
+]
+
+// --------------------------------------------------
+// Editorial Appointments
+// --------------------------------------------------
+#section("Editorial Appointments")
+
+#for ed in data.editorial [
+  #grid(
+    columns: (1fr, auto),
+    gutter: 0.5em,
+    align(left)[
+      #h(0.5cm)
+      #text(size: 9.5pt)[#ed.journal]
+    ],
+    align(right)[
+      #text(size: 8.5pt, fill: muted-color)[#fmt-date(ed.date)]
+    ],
+  )
+  #h(0.5cm)
+  #text(size: 8.5pt, fill: muted-color)[#ed.role]
+  #v(0.2em)
+]
+
+// --------------------------------------------------
+// Education
+// --------------------------------------------------
+#section("Education")
+
+#for ed in data.education [
+  #education-entry(ed)
+]
+
+// --------------------------------------------------
+// Publications
+// --------------------------------------------------
+#section("Publications")
+
+// --- Manuscripts in Progress / Under Review ---
+#let manuscripts = data.publication.filter(p => p.at("manuscript", default: false) == true)
+#let manuscripts-filtered = filter-twopage(manuscripts)
+
+#if manuscripts-filtered.len() > 0 [
+  #subsection("Manuscripts in Progress")
+  #for pub in manuscripts-filtered [
+    #par(hanging-indent: 0.5cm)[
+      #set text(size: 9.5pt)
+      #pub-inline(pub)
+    ]
+    #v(0.2em)
+  ]
+]
+
+// --- Books ---
+#let books = data.publication.filter(p => p.at("book", default: false) == true)
+#let books-filtered = filter-twopage(books)
+
+#if books-filtered.len() > 0 [
+  #subsection("Books")
+  #for pub in books-filtered [
+    #par(hanging-indent: 0.5cm)[
+      #set text(size: 9.5pt)
+      #if pub.at("citekey", default: none) != none {
+        fmt-bib-entry(pub.citekey)
+      } else {
+        pub-inline(pub)
+      }
+    ]
+    #v(0.2em)
+  ]
+]
+
+// --- Peer-Reviewed Journal Articles & Book Chapters ---
+#let academic = data.publication.filter(p => {
+  let is-manuscript = p.at("manuscript", default: false) == true
+  let is-book = p.at("book", default: false) == true
+  let is-report = p.at("report", default: false) == true
+  let is-academic = p.at("academic", default: false) == true
+  not is-manuscript and not is-book and (is-academic or p.at("citekey", default: none) != none)
+})
+#let academic-filtered = filter-twopage(academic)
+
+#if academic-filtered.len() > 0 [
+  #subsection("Peer-Reviewed Journal Articles & Book Chapters")
+  #for pub in academic-filtered [
+    #par(hanging-indent: 0.5cm)[
+      #set text(size: 9.5pt)
+      #if pub.at("citekey", default: none) != none {
+        fmt-bib-entry(pub.citekey)
+      } else {
+        pub-inline(pub)
+      }
+    ]
+    #v(0.2em)
+  ]
+]
+
+// --- Technical Reports ---
+#let reports = data.publication.filter(p => p.at("report", default: false) == true)
+#let reports-filtered = filter-twopage(reports)
+
+#if reports-filtered.len() > 0 [
+  #subsection("Technical Reports")
+  #for pub in reports-filtered [
+    #par(hanging-indent: 0.5cm)[
+      #set text(size: 9.5pt)
+      #if pub.at("citekey", default: none) != none {
+        fmt-bib-entry(pub.citekey)
+      } else {
+        pub-inline(pub)
+      }
+    ]
+    #v(0.2em)
+  ]
+]
+
+// --- Software ---
+#let software = data.software
+#let software-filtered = filter-twopage(software)
+
+#if software-filtered.len() > 0 [
+  #subsection("Software")
+  #for pub in software-filtered [
+    #par(hanging-indent: 0.5cm)[
+      #set text(size: 9.5pt)
+      #if pub.at("citekey", default: none) != none {
+        fmt-bib-entry(pub.citekey)
+      } else {
+        pub-inline(pub)
+      }
+    ]
+    #v(0.2em)
+  ]
+]
+
+// --------------------------------------------------
+// Grants
+// --------------------------------------------------
+#section("Grants")
+
+#for g in data.grants [
+  #grant-entry(g)
+]
+
+// --------------------------------------------------
+// Invited Talks
+// --------------------------------------------------
+#section("Invited Talks")
+
+#let invited-filtered = filter-twopage(data.invited_talk)
+#for t in invited-filtered [
+  #talk-entry(t)
+]
+
+// --------------------------------------------------
+// Conference Talks
+// --------------------------------------------------
+#section("Conference Talks")
+
+#let conf-filtered = filter-twopage(data.conference)
+#for t in conf-filtered [
+  #talk-entry(t)
+]
+
+// --------------------------------------------------
+// Awards
+// --------------------------------------------------
+#section("Awards")
+
+#for a in data.awards [
+  #award-entry(a)
+]
+
+// --------------------------------------------------
+// Courses Taught
+// --------------------------------------------------
+#section("Courses Taught")
+
+#subsection("Invited and Short Courses")
+#for t in data.workshops [
+  #teaching-entry(t)
+]
+
+#subsection("University of California, Irvine")
+#for t in data.uci_teaching [
+  #teaching-entry(t)
+]
+
+#subsection("University of California, Riverside")
+#for t in data.ucr_teaching [
+  #teaching-entry(t)
+]
+
+#subsection("University of Illinois at Chicago")
+#for t in data.uic_teaching [
+  #teaching-entry(t)
+]
+
+#subsection("University of Maryland")
+#for t in data.umd_teaching [
+  #teaching-entry(t)
+]
+
+// --------------------------------------------------
+// Public History
+// --------------------------------------------------
+#section("Public History")
+
+#if data.at("public_history", default: none) != none [
+  #for ph in data.public_history [
+    #public-history-entry(ph)
+  ]
+]
+
+#subsection("Selected Media Coverage")
+#if data.at("media_coverage", default: none) != none [
+  #for m in data.media_coverage [
+    #media-entry(m)
+  ]
+]
+
+// --------------------------------------------------
+// Service
+// --------------------------------------------------
+#section("Service")
+
+#for s in data.service [
+  #service-entry(s)
+]
+
+// --------------------------------------------------
+// Computing
+// --------------------------------------------------
+#section("Computing")
+
+#for c in data.competencies [
+  #competency-entry(c)
+]
+
+// --------------------------------------------------
+// Footer
+// --------------------------------------------------
+#v(1fr)
+#align(right)[
+  #text(size: 7.5pt, fill: muted-color)[
+    Last updated #last-updated
+  ]
+]

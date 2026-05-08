@@ -1,0 +1,1057 @@
+avin2016NCHRP0836:
+  type: report
+  title: '{NCHRP} 08-36: {Sketch Planning Tools} for {Regional Sustainability}'
+  author:
+  - Avin, Uri
+  - Porter, Christopher
+  - name: Stroh
+    given-name: David
+    prefix: von
+  - Knaap, Elijah
+  - Patnode, Paul
+  date: 2016
+  publisher:
+    name: null
+    location: Cambridge, MA
+  organization: Cambridge Systematics, Inc.
+cortes2019PysalSegregation:
+  type: article
+  title: 'Pysal/Segregation: {Segregation Analysis}, {Inference}, and {Decomposition}'
+  author:
+  - Cortes, Renan Xavier
+  - Knaap, Elijah
+  - Rey, Sergio
+  - Kang, Wei
+  - Stephens, Philip
+  - Wolf, Levi John
+  - Härkönen, Antti
+  - Gaboardi, James
+  - Arribas-Bel, Dani
+  date: 2019-07-19
+  url:
+    value: https://zenodo.org/record/3343074
+    date: 2019-11-02
+  serial-number:
+    doi: 10.5281/ZENODO.3343074
+  parent:
+    type: periodical
+cortes2019PysalSegregationa:
+  type: misc
+  title: 'Pysal/Segregation: {Release} 1.1.1 (Bug Fixes)'
+  author:
+  - Cortes, Renan Xavier
+  - Knaap, Eli
+  - Rey, Sergio
+  - Kang, Wei
+  - Stephens, Philip
+  - Wolf, Levi John
+  - Härkönen, Antti
+  - Gaboardi, James
+  - Arribas-Bel, Dani
+  date: 2019-07-19
+  url:
+    value: https://github.com/pysal/segregation
+    date: 2019-08-22
+  serial-number:
+    doi: 10.5281/ZENODO.3343074
+cortes2020OpensourceFramework:
+  type: article
+  title: 'An Open-Source Framework for Non-Spatial and Spatial Segregation Measures: The {PySAL} Segregation Module'
+  author:
+  - Cortes, Renan Xavier
+  - Rey, Sergio
+  - Knaap, Elijah
+  - Wolf, Levi John
+  date: 2020
+  page-range: 135-166
+  url: http://link.springer.com/10.1007/s42001-019-00059-3
+  serial-number:
+    doi: 10.1007/s42001-019-00059-3
+    isbn: '0123456789'
+    issn: 2432-2717
+  note: 7 citations (Crossref) [2022-08-11]
+  parent:
+    type: periodical
+    title: Journal of Computational Social Science
+    publisher: Springer Singapore
+    issue: 1
+    volume: 3
+feng2021SpoptPython:
+  type: article
+  title: 'Spopt: A Python Package for Solving Spatial Optimization Problems in {PySAL}'
+  author:
+  - Feng, Xin
+  - Barcelos, Germano
+  - Gaboardi, James D
+  - Wei, Ran
+  - Wolf, Levi J.
+  - Zhao, Qunshan
+  - Rey, Sergio J.
+  - Knaap, Elijah
+  - Wei, Ran
+  - Wolf, Levi J.
+  - Zhao, Qunshan
+  - Rey, Sergio J.
+  date: 2021-06-14
+  page-range: 1-7
+  url: https://joss.theoj.org/papers/10.21105/joss.03330
+  serial-number:
+    doi: 10.21105/joss.03330
+    issn: 2475-9066
+  note: 0 citations (Crossref) [2022-08-11]
+  parent:
+    type: periodical
+    title: Journal of Open Source Software
+    publisher: Open Journals
+    issue: 74
+    volume: 7
+finio2018EquitableRegion:
+  type: report
+  title: 'Toward an {Equitable Region}: {Lessons} from {Baltimore}’s {Sustainable Communities Initiative}'
+  author:
+  - Finio, Nicholas
+  - Lung-Amam, Willow
+  - Bedford, Brandon
+  - Knaap, Gerrit
+  - Dawkins, Casey
+  - Knaap, Elijah
+  date: 2018
+  publisher:
+    name: null
+    location: Columbia, MD
+  organization: Enterprise Community Partners, Inc.
+  url: https://www.enterprisecommunity.org/download?fid=9718&nid=6931
+finio2019MetropolitanPlanning:
+  type: article
+  title: 'Metropolitan Planning in a Vacuum: {Lessons} on Regional Equity Planning from {Baltimore}’s {Sustainable Communities Initiative}'
+  author:
+  - Finio, Nicholas
+  - Lung-Amam, Willow
+  - Knaap, Gerrit-Jan
+  - Dawkins, Casey
+  - Knaap, Elijah
+  date: 2019-02
+  page-range: 1-19
+  url: https://www.tandfonline.com/doi/full/10.1080/07352166.2019.1565822
+  serial-number:
+    doi: 10.1080/07352166.2019.1565822
+    issn: 0735-2166
+  parent:
+    type: periodical
+    title: Journal of Urban Affairs
+finio2022SmartGrowths:
+  type: anthos
+  title: 'Smart Growth''s Misbegotten Legacy: Gentrification'
+  author:
+  - Finio, Nicholas
+  - Knaap, Elijah
+  date: 2022-07-08
+  editor:
+  - Knaap, Gerrit
+  - Lewis, Rebecca
+  - Chakraborty, Arnab
+  - June-Friesen, Katy
+  url: https://www.elgaronline.com/view/book/9781789904697/book-part-9781789904697-26.xml
+  serial-number:
+    doi: 10.4337/9781789904697.00026
+    isbn: 978-1-78990-469-7 978-1-78990-468-0
+  abstract: From the 1960s through the 1990s empirical literature established that the process of gentrification, the in-movement of higher-class individuals into disinvested urban areas, was occurring in cities across America. This phenomenon occurred despite population decline in major cities and the physical expansion of their suburbs over the same decades. Simultaneously, arguments for smart growth and redevelopment of decaying urban cores rose in tenor. What smart growth advocates did not consider, however, were the negative impacts of advocating for inner-area redevelopment. Limits to suburban growth can increase urban density but in tandem increase land and housing prices. Smart growth policies can create a loss of affordable housing and accelerate gentrification and displacement. In this chapter, we investigate the relationship between smart growth policies and gentrification. We then detail how a 21st century vision of smart growth can more equitably mitigate the consequences of gentrification.
+  parent:
+    type: anthology
+    title: Handbook on {Smart Growth}
+    publisher: Edward Elgar Publishing
+gaboardi2023PysalSpopt:
+  type: misc
+  title:
+    value: Pysal/Spopt
+    short: Pysal/Spopt
+  author:
+  - Gaboardi, James
+  - Erin
+  - Rey, Sergio
+  - Barcelos, Germano
+  - Knaap, Eli
+  - name: Feng
+    given-name: Xin
+    prefix: (Selena)
+  - Rwei5
+  - Ellersiek, Timothy
+  - Wolf, Levi John
+  - Fleischmann, Martin
+  - Bearman, Nick
+  - Camargo, Pedro
+  date: 2023-01-14
+  organization: Zenodo
+  url:
+    value: https://zenodo.org/record/4444155
+    date: 2023-10-13
+  serial-number:
+    doi: 10.5281/ZENODO.4444155
+    version: v0.5.0
+  abstract: 'What''s Changed Bug Fixes Fix CLSCP-SO bugs and add tests by @jGaboardi in https://github.com/pysal/spopt/pull/316 [BUG] {}$<${}code{}$>${}affinity{}$<${}/code{}$>${} in Skater spanning forest by @jGaboardi in https://github.com/pysal/spopt/pull/333 [BUG] bounds for client assignment variables by @jGaboardi in https://github.com/pysal/spopt/pull/336 ### Enhancements LSCP-B by @erinrolson in https://github.com/pysal/spopt/pull/259 P dispersion by @erinrolson in https://github.com/pysal/spopt/pull/268 ### Regionalization Region-k-means seed by @jGaboardi in https://github.com/pysal/spopt/pull/294 expose SPENC kwargs by @jGaboardi in https://github.com/pysal/spopt/pull/312 ### Facility Location Rewrite LSCPB formulation by @erinrolson in https://github.com/pysal/spopt/pull/272 New attributes &amp; functionality for {}$<${}code{}$>${}locate{}$<${}/code{}$>${} models by @jGaboardi in https://github.com/pysal/spopt/pull/296 start of doc work – focusing on {}$<${}code{}$>${}locate{}$<${}/code{}$>${} docs by @jGaboardi in https://github.com/pysal/spopt/pull/302 Streamline redundant parameter passing in constraint constructors by @jGaboardi in https://github.com/pysal/spopt/pull/319 individual {}$<${}code{}$>${}locate{}$<${}/code{}$>${} test, tqdm, &amp; bare minimal testing env by @jGaboardi in https://github.com/pysal/spopt/pull/324 Clean up the implementation of the capacitated LSCP by @jGaboardi in https://github.com/pysal/spopt/pull/329 ### Other Changes JOSS – update footnote hyperlinks by @jGaboardi in https://github.com/pysal/spopt/pull/254 Update citation info by @jGaboardi in https://github.com/pysal/spopt/pull/256 correct bitex cite syntax by @jGaboardi in https://github.com/pysal/spopt/pull/257 Locate Notebooks with API inconsistent usage by @gegen07 in https://github.com/pysal/spopt/pull/261 mark k_means_heuristic_synth_small test with xfail by @jGaboardi in https://github.com/pysal/spopt/pull/264 Add spacing in lscp math definition by @erinrolson in https://github.com/pysal/spopt/pull/266 Update typo in p-median example by @nickbearman in https://github.com/pysal/spopt/pull/275 .coverage in .gitignore by @jGaboardi in https://github.com/pysal/spopt/pull/277 testing overhaul, etc by @jGaboardi in https://github.com/pysal/spopt/pull/279 Update/cleanup/standardize notebooks by @jGaboardi in https://github.com/pysal/spopt/pull/288 Drop Py37, update binders, &amp; test future shapely dev by @jGaboardi in https://github.com/pysal/spopt/pull/292 remove pip install in notebooks by @jGaboardi in https://github.com/pysal/spopt/pull/293 [pre-commit.ci] pre-commit autoupdate by @pre-commit-ci in https://github.com/pysal/spopt/pull/301 utilize {}$<${}code{}$>${}BaseSpOptExactSolver{}$<${}/code{}$>${} by @jGaboardi in https://github.com/pysal/spopt/pull/305 doc work and formatting continued (random_region, util, ward) by @jGaboardi in https://github.com/pysal/spopt/pull/307 [pre-commit.ci] pre-commit autoupdate by @pre-commit-ci in https://github.com/pysal/spopt/pull/313 Facility capacity for LSCP by @erinrolson in https://github.com/pysal/spopt/pull/273 workaround for cascading references in docs by @jGaboardi in https://github.com/pysal/spopt/pull/309 doc build env correction by @jGaboardi in https://github.com/pysal/spopt/pull/334 polish up docstrings, etc. in skater.py by @jGaboardi in https://github.com/pysal/spopt/pull/335 Update {}$<${}code{}$>${}release_and_publish.yml{}$<${}/code{}$>${} by @jGaboardi in https://github.com/pysal/spopt/pull/338 add versioneer action by @jGaboardi in https://github.com/pysal/spopt/pull/340 Update Versioneer by @github-actions in https://github.com/pysal/spopt/pull/342 Add {}$<${}code{}$>${}requirements_notebooks.txt{}$<${}/code{}$>${} to MANIFEST by @jGaboardi in https://github.com/pysal/spopt/pull/344 New Contributors @erinrolson made their first contribution in https://github.com/pysal/spopt/pull/266 @nickbearman made their first contribution in https://github.com/pysal/spopt/pull/275 @pre-commit-ci made their first contribution in https://github.com/pysal/spopt/pull/301 @github-actions made their first contribution in https://github.com/pysal/spopt/pull/342 {}$<${}strong{}$>${}Full Changelog{}$<${}/strong{}$>${}: https://github.com/pysal/spopt/compare/v0.4.1...v0.5.0'
+han2019AdaptiveChoropleth:
+  type: article
+  title: 'Adaptive {Choropleth Mapper}: {An Open-Source Web-Based Tool} for {Synchronous Exploration} of {Multiple Variables} at {Multiple Spatial Extents}'
+  author:
+  - Han, Su
+  - Rey, Sergio
+  - Knaap, Elijah
+  - Kang, Wei
+  - Wolf, Levi John
+  date: 2019-11-11
+  page-range: '509'
+  url: https://www.mdpi.com/2220-9964/8/11/509
+  serial-number:
+    doi: 10.3390/ijgi8110509
+    issn: 2220-9964
+  abstract: Choropleth mapping is an essential visualization technique for exploratory spatial data analysis. Visualizing multiple choropleth maps is a technique that spatial analysts use to reveal spatiotemporal patterns of one variable or to compare the geographical distributions of multiple variables. Critical features for effective exploration of multiple choropleth maps are (1) automated computation of the same class intervals for shading different choropleth maps, (2) dynamic visualization of local variation in a variable, and (3) linking for synchronous exploration of multiple choropleth maps. Since the 1990s, these features have been developed and are now included in many commercial geographic information system (GIS) software packages. However, many choropleth mapping tools include only one or two of the three features described above. On the other hand, freely available mapping tools that support side-by-side multiple choropleth map visualizations are usually desktop software only. As a result, most existing tools supporting multiple choropleth-map visualizations cannot be easily integrated with Web-based and open-source data visualization libraries, which have become mainstream in visual analytics and geovisualization. To fill this gap, we introduce an open-source Web-based choropleth mapping tool called the Adaptive Choropleth Mapper (ACM), which combines the three critical features for flexible choropleth mapping.
+  parent:
+    type: periodical
+    title: ISPRS International Journal of Geo-Information
+    issue: 11
+    volume: 8
+han2019HowCities:
+  type: article
+  title: How {Do Cities Flow} in an {Emergency}? {Tracing Human Mobility Patterns} during a {Natural Disaster} with {Big Data} and {Geospatial Data Science}
+  author:
+  - Han, Su Yeon
+  - Tsou, Ming-hsiang
+  - Knaap, Elijah
+  - Rey, Sergio
+  - Cao, Guofeng
+  date: 2019-05-06
+  page-range: '51'
+  url: https://www.mdpi.com/2413-8851/3/2/51
+  serial-number:
+    doi: 10.3390/urbansci3020051
+    issn: 2413-8851
+  note: 24 citations (Crossref) [2022-08-10]
+  abstract: 'Understanding human movements in the face of natural disasters is critical for disaster evacuation planning, management, and relief. Despite the clear need for such work, these studies are rare in the literature due to the lack of available data measuring spatiotemporal mobility patterns during actual disasters. This study explores the spatiotemporal patterns of evacuation travels by leveraging users’ location information from millions of tweets posted in the hours prior and concurrent to Hurricane Matthew. Our analysis yields several practical insights, including the following: (1) We identified trajectories of Twitter users moving out of evacuation zones once the evacuation was ordered and then returning home after the hurricane passed. (2) Evacuation zone residents produced an unusually large number of tweets outside evacuation zones during the evacuation order period. (3) It took several days for the evacuees in both South Carolina and Georgia to leave their residential areas after the mandatory evacuation was ordered, but Georgia residents typically took more time to return home. (4) Evacuees are more likely to choose larger cities farther away as their destinations for safety instead of nearby small cities. (5) Human movements during the evacuation follow a log-normal distribution.'
+  parent:
+    type: periodical
+    title: Urban Science
+    issue: 2
+    volume: 3
+kang2019PysalGiddy:
+  type: misc
+  title: 'Pysal/Giddy: Giddy 2.2.1'
+  author:
+  - Kang, Wei
+  - Rey, Sergio
+  - Stephens, Philip
+  - Malizia, Nicholas
+  - Wolf, Levi John
+  - Lumnitz, Stefanie
+  - Gaboardi, James
+  - jlaura
+  - Schmidt, Charles
+  - Knaap, Eli
+  - Eschbacher, Andy
+  date: 2019-07-26
+  url:
+    value: https://github.com/pysal/giddy
+    date: 2019-08-22
+  serial-number:
+    doi: 10.5281/ZENODO.3351744
+kang2020SensitivitySequence:
+  type: article
+  title: Sensitivity of Sequence Methods in the Study of Neighborhood Change in the {United States}
+  author:
+  - Kang, Wei
+  - Rey, Sergio
+  - Wolf, Levi
+  - Knaap, Elijah
+  - Han, Su
+  date: 2020-05
+  page-range: '101480'
+  url: https://doi.org/10.1016/j.compenvurbsys.2020.101480
+  serial-number:
+    doi: 10.1016/j.compenvurbsys.2020.101480
+    issn: '01989715'
+  note: 3 citations (Crossref) [2022-08-10]
+  abstract: There is a recent surge in research focused on urban transformations in the United States via empirical analysis of neighborhood sequences. The alignment-based sequence analysis methods have seen many applications in urban neighborhood change research. However, it is unclear to what extent these methods are robust in terms of producing consistent and converging neighborhood sequence typologies. This article sheds light on this issue by applying four sequence analysis methods to the same data set – 50 largest Metropolitan Statistical Areas (MSAs) of the United States from 1970 to 2010, and finds that these methods do not provide converging neighborhood sequence typologies, and their behavior varies across MSAs, thus prohibiting meaningful comparisons of similar studies. MSAs with higher average household income in 1970 tend to be less sensitive to the choice of the SA methods. In other words, when investigating neighborhood change in these MSAs, different SA methods tend to produce a more converging neighborhood sequence typology. Comparatively, for MSAs hosting neighborhoods which have experienced frequent changes during the period 1970–2010, they are less likely to produce similar typologies with different SA methods. In addition, there is a big difference in the neighborhood sequence typology between applying the classic SA methods with varying costs and using the SA variant focusing on the second-order sequence property. After comparing the behavior of these methods, we highlight one method (``OMecenter'') which leverages the socioeconomic similarities of neighborhoods and suggest researchers consider it as the building block towards designing a meaningful sequence analysis method for neighborhood change research.
+  parent:
+    type: periodical
+    title: Computers, Environment and Urban Systems
+    publisher: Elsevier
+    volume: 81
+kang2021ChangesEconomic:
+  type: article
+  title: 'Changes in the Economic Status of Neighbourhoods in {US} Metropolitan Areas from 1980 to 2010: {Stability}, Growth and Polarisation'
+  author:
+  - Kang, Wei
+  - Knaap, Elijah
+  - Rey, Sergio
+  date: 2021-10-07
+  page-range: '004209802110425'
+  url: http://journals.sagepub.com/doi/10.1177/00420980211042549
+  serial-number:
+    doi: 10.1177/00420980211042549
+    issn: 0042-0980
+  abstract: 'In this paper we move away from a static view of neighbourhood inequality and investigate the dynamics of neighbourhood economic status, which ties together spatial income inequality at different moments in time. Using census data from three decades (1980–2010) in 294 metropolitan statistical areas, we use a statistical decomposition method to unpack the aggregate spatiotemporal income dynamic into its contributing components: stability, growth and polarisation, providing a new look at the economic fortunes of diverse neighbourhoods. We examine the relative strength of each component in driving the overall pattern, in addition to whether, how, and why these forces wax and wane across space and over time. Our results show that over the long run, growth is a dominant form of change across all metros, but there is a very clear decline in its prominence over time. Further, we find a growing positive relationship between the components of dispersion and growth, in a reversal of prior trends. Looking across metro areas, we find temporal heterogeneity has been driven by different socioeconomic factors over time (such as sectoral growth in certain decades), and that these relationships vary enormously with geography and time. Together these findings suggest a high level of temporal heterogeneity in neighbourhood income dynamics, a phenomenon which remains largely unexplored in the current literature. There is no universal law governing the changing economic status of neighbourhoods in the US over the last 40 years, and our work demonstrates the importance of considering shifting dynamics over multiple spatial and temporal scales.'
+  parent:
+    type: periodical
+    title: Urban Studies
+knaap2016PolycentrismSustainable:
+  type: article
+  title: 'Polycentrism as a Sustainable Development Strategy: Empirical Analysis from the State of {Maryland}'
+  author:
+  - Knaap, Elijah
+  - Ding, Chengri
+  - Niu, Yi
+  - Mishra, Sabyasachee
+  date: 2016-01-02
+  page-range: 73-92
+  url: http://www.tandfonline.com/doi/full/10.1080/17549175.2015.1029509
+  serial-number:
+    doi: 10.1080/17549175.2015.1029509
+    issn: 1754-9175
+  note: 3 citations (Crossref) [2022-08-11]
+  parent:
+    type: periodical
+    title: 'Journal of Urbanism: International Research on Placemaking and Urban Sustainability'
+    publisher: Routledge
+    issue: 1
+    volume: 9
+knaap2017CartographyOpportunity:
+  type: article
+  title: 'The {Cartography} of {Opportunity}: {Spatial Data Science} for {Equitable Urban Policy}'
+  author: Knaap, Elijah
+  date: 2017-11-02
+  page-range: 913-940
+  url: https://www.tandfonline.com/doi/full/10.1080/10511482.2017.1331930
+  serial-number:
+    doi: 10.1080/10511482.2017.1331930
+    issn: 1051-1482
+  parent:
+    type: periodical
+    title: Housing Policy Debate
+    issue: 6
+    volume: 27
+knaap2019GeosnapGeospatial:
+  type: misc
+  title: 'Geosnap: {The Geospatial Neighborhood Analysis Package}'
+  author:
+  - Knaap, Elijah
+  - Kang, Wei
+  - Rey, Sergio
+  - Wolf, Levi John
+  - Cortes, Renan Xavier
+  - Han, Su
+  date: 2019-11-02
+  url:
+    value: https://github.com/spatialucr/geosnap
+    date: 2019-11-02
+  serial-number:
+    doi: 10.5281/ZENODO.3526163
+knaap2020MandownScholarly:
+  type: misc
+  title: 'Mandown: Scholarly Manuscripts in Markdown'
+  author: Knaap, Elijah
+  date: 2020-01-28
+  url:
+    value: https://github.com/knaaptime/mandown
+    date: 2020-01-28
+  serial-number:
+    doi: 10.5281/zenodo.3629662
+knaap2020PysalTobler:
+  type: misc
+  title: Pysal/Tobler
+  author:
+  - Knaap, Eli
+  - Cortes, Renan Xavier
+  - Rey, Sergio
+  - Gaboardi, James
+  - Frontiera, Patty
+  date: 2020-09-23
+  url:
+    value: https://zenodo.org/record/3386576
+    date: 2020-12-10
+  serial-number:
+    doi: 10.5281/zenodo.3386576
+knaap2022SpatialAnalysis:
+  type: anthos
+  title:
+    value: 'The Spatial Analysis of Gentrification: {Formalizing} Geography in Models of a Multidimensional Urban Process'
+    short: The Spatial Analysis of Gentrification
+  author: Knaap, Elijah
+  date: 2022-11-15
+  editor:
+  - Rey, Sergio J.
+  - Franklin, Rachel
+  page-range: 384-399
+  url: https://www.elgaronline.com/view/book/9781789903942/book-part-9781789903942-32.xml
+  serial-number:
+    doi: 10.4337/9781789903942.00032
+    isbn: 978-1-78990-394-2 978-1-78990-393-5
+  parent:
+    type: anthology
+    title: Handbook of {Spatial Analysis} in the {Social Sciences}
+    publisher: Edward Elgar Publishing
+knaap2023SegregatedDesign:
+  type: article
+  title:
+    value: Segregated by Design? {Street} Network Topological Structure and the Measurement of Urban Segregation
+    short: Segregated by Design?
+  author:
+  - Knaap, Elijah
+  - Rey, Sergio
+  date: 2023-08-23
+  page-range: '23998083231197956'
+  url: http://journals.sagepub.com/doi/10.1177/23998083231197956
+  serial-number:
+    doi: 10.1177/23998083231197956
+    issn: 2399-8083, 2399-8091
+  language: en-US
+  abstract: Racial residential segregation is a longstanding topic of focus across the disciplines of urban social science. Classically, segregation indices are calculated based on areal groupings (e.g., counties or census tracts), with more recent research exploring ways that spatial relationships can enter the equation. Spatial segregation measures embody the notion that proximity to one’s neighbors is a better specification of residential segregation than simply who resides together inside the same arbitrarily drawn polygon. Thus, they expand the notion of “who is nearby” to include those who are geographically close to each polygon rather than a binary inside/outside distinction. Yet spatial segregation indices often resort to crude measurements of proximity, such as the Euclidean distance between observations, given the complexity and data requirements of calculating more theoretically appropriate measures, such as distance along the pedestrian travel network. In this paper, we examine the ramifications of such decisions. For each metropolitan region in the U.S., we compute both Euclidean and network-based spatial segregation indices. We use a novel inferential framework to examine the statistical significance of the difference between the two measures and following, we use features of the network topology (e.g., connectivity, circuity, throughput) to explain this difference using a series of regression models. We show that there is often a large difference between segregation indices when measured by these two strategies (which is frequently significant). Further, we explain which topology measures reduce the observed gap and discuss implications for urban planning and design paradigms.
+  parent:
+    type: periodical
+    title: 'Environment and Planning B: Urban Analytics and City Science'
+knaap2024GeosnapGeospatial:
+  type: article
+  title:
+    value: 'Geosnap: {The Geospatial Neighborhood Analysis Package}: {Open Tools} for {Urban}, {Regional}, and {Neighborhood Science}'
+    short: Geosnap
+  author:
+  - Knaap, Elijah
+  - Rey, Sergio
+  date: 2024-07-10
+  url: https://doi.curvenote.com/10.25080/FVWM4182
+  serial-number:
+    doi: 10.25080/FVWM4182
+  abstract: Understanding neighborhood context is critical for social science research, public policy analysis, and urban planning. The social meaning, formal definition, and formal operationalization of “neighborhood” depends on the study or application, however, so neighborhood analysis and modeling requires both flexibility and adherence to a formal pipeline. Maintaining that balance is challenging for a variety of reasons. To address those challenges, geosnap , the Geospatial Neighborhood Analysis Package provides a suite of tools for exploring, modeling, and visualizing the social context and spatial extent of neighborhoods and regions over time. It brings together state-of-the-art techniques from geodemographics, regionalization, spatial data science, and segregation analysis to support social science research, public policy analysis, and urban planning. It provides a simple interface tailored to formal analysis of spatiotemporal urban data.
+  parent:
+  - type: proceedings
+    publisher:
+      name: null
+      location: Tacoma, Washington
+  - type: conference
+    title: Python in {Science Conference}
+knaap2024MeasuringTwo:
+  type: article
+  title:
+    value: 'Measuring Two Decades of Urban Spatial Structure: {The} Evolution of Agglomeration Economies in {American} Metros'
+    short: Measuring Two Decades of Urban Spatial Structure
+  author:
+  - Knaap, Elijah
+  - Rey, Sergio
+  date: 2024-06-01
+  page-range: '102116'
+  url: https://www.sciencedirect.com/science/article/pii/S0198971524000450
+  serial-number:
+    doi: 10.1016/j.compenvurbsys.2024.102116
+    issn: 0198-9715
+  abstract: In this paper we examine the evolution of urban spatial structure in U.S. metropolitan areas over nearly two decades. Using annual block-level data from the Longitudinal Employment Household Dynamics database, we introduce a technique for identifying regional employment centers that both adheres to urban economic theory and pays homage to classic contributions in local spatial statistics. Centers are defined as local spatial statistical outliers on the network-based job accessibility surface. We proceed by identifying the location and employment makeup of centers for each metropolitan region in the USA from 2002 to 2019 and discuss emergent trends across time and space. Critically, we not only explore empirical patterns, but we discuss the relationship between polycentricity, the evolution of urbanization and localization economies, and regional specialization. We confirm again the pattern of polycentricity in U.S. metros and show that the structure of metropolitan employment is largely stable over time. We also document a continuing trend away from urbanization economies into more specialized subcenters.
+  parent:
+    type: periodical
+    title: Computers, Environment and Urban Systems
+    volume: 110
+knaapMappingOpportunity:
+  type: article
+  title: 'Mapping {Opportunity}: {A Critical Assessment}'
+  author:
+  - Knaap, Eli
+  - Knaap, Gerrit-Jan
+  - Liu, Chao
+  parent:
+    type: periodical
+liuOpportunityMapping:
+  type: article
+  title: 'Opportunity {Mapping}: {A} Conceptual {Analysis} and Application to the {Baltimore Metropolitan Area}'
+  author:
+  - Liu, Chao
+  - Knaap, Eli
+  - Knaap, Gerrit-Jan
+  parent:
+    type: periodical
+liuReclassificationSustainable:
+  type: article
+  title: 'Reclassification of {Sustainable Neighborhoods}: {An Opportunity Indicator Analysis} in {Baltimore Metropolitan Area}'
+  author:
+  - Liu, Chao
+  - Knaap, Eli
+  - Knaap, Gerrit
+  parent:
+    type: periodical
+lung-amam2018OpportunityWhom:
+  type: article
+  title: Opportunity for {Whom}? {The Diverse Definitions} of {Neighborhood Opportunity} in {Baltimore}
+  author:
+  - Lung-Amam, Willow S.
+  - Knaap, Elijah
+  - Dawkins, Casey
+  - Knaap, Gerrit-Jan
+  date: 2018-09
+  page-range: 636-657
+  url: http://doi.wiley.com/10.1111/cico.12318
+  serial-number:
+    doi: 10.1111/cico.12318
+    issn: '15356841'
+  note: 2 citations (Crossref) [2022-08-11]
+  parent:
+    type: periodical
+    title: City & Community
+    issue: 3
+    volume: 17
+lung-amam2019MiCasa:
+  type: article
+  title: 'Mi {Casa} No Es {Su Casa} : {The Fight} for {Equitable Transit-Oriented Development} in an {Inner-Ring Suburb}'
+  author:
+  - Lung-Amam, Willow
+  - Pendall, Rolf
+  - Knaap, Elijah
+  date: 2019-12-09
+  page-range: 442-455
+  url: http://journals.sagepub.com/doi/10.1177/0739456X19878248
+  serial-number:
+    doi: 10.1177/0739456X19878248
+    issn: 0739-456X
+  abstract: Transit-oriented development (TOD) often raises land values and can promote gentrification and the displacement in low-income communities. Little research, however, has shown how communities have organized to fight for more equitable TOD processes and outcomes within particular metropolitan contexts and dynamics of neighborhood change. This case study examines the role of neighborhood-based advocacy and organizing in fighting for equitable TOD and tackling key political and planning challenges in a predominantly Latinx immigrant inner-ring suburb. Their successes show the strengths of community-based, cross-sector coalitions in generating more equitable and inclusive TOD processes, plans, and policies that target conditions of place-based precarity.
+  parent:
+    type: periodical
+    title: Journal of Planning Education and Research
+    issue: 4
+    volume: 39
+maRetailLocation:
+  type: article
+  title: 'Retail {Location} and {Transit}: {An Econometric Examination} of {Retail Location} in {Prince George}’s and {Montgomery County}, {Maryland}'
+  author:
+  - Ma, Ting
+  - Knaap, Eli
+  - Knaap, Gerrit-Jan
+  parent:
+    type: periodical
+mishra2014LocatingMost:
+  type: article
+  title: 'Locating the {Most Connected Transit Stop}, {Route}, and {Transfer Center}: {Tool} for {Users} and {Decision Makers}'
+  author:
+  - Mishra, Sabyasachee
+  - Welch, Timothy
+  - Torrens, Paul
+  - Zhu, Haojie
+  - Knaap, Elijah
+  date: 2014
+  parent:
+    type: proceedings
+    title: Transportation {Research Board} 93rd {Annual Meeting}
+    issue: 14–5367
+mishra2014ToolMeasuring:
+  type: article
+  title: A Tool for Measuring and Visualizing Connectivity of Transit Stop, Route and Transfer Center in a Multimodal Transportation Network
+  author:
+  - Mishra, Sabyasachee
+  - Welch, Timothy F.
+  - Torrens, Paul M.
+  - Fu, Cheng
+  - Zhu, Haojie
+  - Knaap, Elijah
+  date: 2014-03-28
+  page-range: 77-99
+  url: http://link.springer.com/10.1007/s12469-014-0091-2
+  serial-number:
+    doi: 10.1007/s12469-014-0091-2
+    isbn: 1866-749X\r1613-7159
+    issn: '16137159'
+  note: 15 citations (Crossref) [2022-08-10]
+  abstract: Agencies at the federal, state and local level are aiming to enhance the public transportation system (PTS) as one alternative to alleviate congestion and to cater to the needs of captive riders. To effectively act as a viable alternative transportation mode, the system must be highly efficient. One way to measure efficiency of the PTS is connectivity. In a multimodal transportation system, transit is a key component. Transit connectivity is relatively complex to calculate, as one has to consider fares, schedule, capacity, frequency and other features of the system at large. Thus, assessing transit connectivity requires a systematic approach using many diverse parameters involved in real-world service provision. In this paper, we use a graph theoretic approach to evaluate transit connectivity at various levels of service and for various components of transit, such as nodes, lines, and transfer centers in a multimodal transportation system. Further, we provide a platform for computing connectivity over large-scale applications, using visualization to communicate results in the context of their geography and to facilitate public transit decision-making. The proposed framework is then applied to a comprehensive transit network in the Washington-Baltimore region. Underpinning the visualization, we introduce a novel spatial data architecture and Web-based interface designed with free and open source libraries and crowd-sourced contextual data, accessible on various platforms such as mobile phones, tablets and personal computers. The proposed methodology is a useful tool for both riders and decision-makers in assessing transit connectivity in a multimodal transit network in a number of ways such as the identification of under-served transit areas, prioritization and allocation of funds to locations for improving transit service.
+  parent:
+    type: periodical
+    title: Public Transport
+    issue: 1
+    volume: 7
+nedovic-budic2018StrategicPlanning:
+  type: article
+  title: Strategic {Planning} for {GIS Design}
+  author:
+  - Nedovic-Budic, Zorica
+  - Knaap, Elijah
+  - Ran, Jing
+  date: 2018-07-01
+  url: https://gistbok.ucgis.org/bok-topics/planning-design
+  serial-number:
+    doi: 10.22224/gistbok/2018.3.8
+    issn: '25772848'
+  parent:
+    type: periodical
+    title: Geographic Information Science & Technology Body of Knowledge
+    issue: Q3
+    volume: 2018
+pendall2014DrivingOpportunity:
+  type: report
+  title: 'Driving to {Opportunity}: {Understanding} the {Links} among {Transportation Access}, {Residential Outcomes}, and {Economic Opportuniy} for {Housing Voucher Recipients}'
+  author:
+  - Pendall, Rolf
+  - Hayes, Christopher
+  - George, Arthur Taz
+  - Mcdade, Zach
+  - Dawkins, Casey
+  - Jeon Sik, Jae
+  - Knaap, Elijah
+  - Blumenberg, Evelyn
+  - Pierce, Gregory
+  - Smart, Michael
+  date: 2014
+  publisher:
+    name: null
+    location: Washington DC
+  organization: Urban Institute
+  page-range: '68'
+  url: https://www.urban.org/research/publication/driving-opportunity-understanding-links-among-transportation-access-residential-outcomes-and-economic-opportunity-housing-voucher-recipients
+  abstract: In the 1990s and early 2000s, the Department of Housing and Urban Development sponsored two major experiments to test whether housing choice vouchers propelled low-income households into greater economic security, the Moving to Opportunity for Fair Housing program (MTO) and the Welfare to Work Voucher program (WTW). Using data from these programs, this study examines differences in residential location and employment outcomes between voucher recipients with access to automobiles and those without. Overall, the findings underscore the positive role of automobiles in outcomes for housing voucher participants.
+pendall2015DrivingOpportunities:
+  type: article
+  title: 'Driving to {Opportunities}: {Voucher Users}, {Cars}, and {Movement} to {Sustainable Neighborhoods}'
+  author:
+  - Pendall, Rolf
+  - Hayes, Christopher
+  - George, Arthur
+  - Dawkins, Casey
+  - Jeon, Jae Sik
+  - Knaap, Elijah
+  - Blumenberg, Evelyn
+  - Pierce, Gregory
+  - Smart, Michael
+  date: 2015
+  page-range: 57-87
+  url: https://www.huduser.gov/portal/periodicals/cityscpe/vol17num2/article2.html
+  abstract: Tenant-based rental vouchers have expanded housing choice for millions of low-income households, yet assisted households still face hurdles when trying to secure housing in high-opportunity neighborhoods with desirable economic, social, and environmental characteristics. Although inadequate transportation is arguably one of the most impor- tant hurdles to securing housing in high-opportunity neighborhoods, existing studies of voucher users’ location choices have n ot yet explored the connections between trans- portation access and residential location outcomes. This article discusses the results from a recent study that attempts to close that gap. Our study draws on data from the Moving to Opportunity for Fair Housing demonstration program and the Welfare-to- Work Voucher Program, two residential mobility initiatives that randomly assigned rental vouchers to low-income households seeking housing assistance. Using a variety of approaches—including cluster analysis, bivariate comparisons, and multivariate analysis—we find evidence of important connections between automobile access and improved neighborhood conditions. We also find that neighborhoods with similar levels of poverty exhibit a wide array of other characteristics that matter differently for dif- ferent kinds of households. Our findings suggest a need for more integrated and holistic planning and program development to account for the importance of both cars and transit to low-income households’ well-being.
+  parent:
+    type: periodical
+    title: Cityscape
+    publisher: US Department of Housing & Urban Development
+    issue: 2
+    volume: 17
+rey2018SpatioTemporalAnalysis:
+  type: article
+  title: 'Spatio-{Temporal Analysis} of {Socioeconomic Neighborhoods}: The {Open Source Longitudinal Neighborhood Analysis Package} ({OSLNAP})'
+  author:
+  - Rey, Sergio
+  - Knaap, Elijah
+  - Han, Su
+  - Wolf, Levi
+  - Kang, Wei
+  date: 2018
+  page-range: 121-128
+  url: https://conference.scipy.org/proceedings/scipy2018/serge_rey.html
+  serial-number:
+    doi: 10.25080/majora-4af1f417-012
+  note: 3 citations (Crossref) [2022-08-10]
+  parent:
+    type: proceedings
+    title: Proceedings of the 16th {Python} in {Science Conference}
+    publisher: SciPy
+rey2020VisualAnalytics:
+  type: article
+  title: A {Visual Analytics System} for {Space}–{Time Dynamics} of {Regional Income Distributions Utilizing Animated Flow Maps} and {Rank}–Based {Markov Chains}
+  author:
+  - Rey, Sergio
+  - Han, Su Yeon
+  - Kang, Wei
+  - Knaap, Elijah
+  - Cortes, Renan Xavier
+  date: 2020-10-26
+  page-range: 537-557
+  url: https://onlinelibrary.wiley.com/doi/abs/10.1111/gean.12239
+  serial-number:
+    doi: 10.1111/gean.12239
+    issn: 0016-7363
+  parent:
+    type: periodical
+    title: Geographical Analysis
+    issue: 4
+    volume: 52
+rey2021ComparativeSpatial:
+  type: article
+  title: Comparative {Spatial Segregation Analytics}
+  author:
+  - Rey, Sergio Joseph
+  - Cortes, Renan
+  - Knaap, Elijah
+  date: 2021-01-24
+  page-range: 1-34
+  url: https://doi.org/10.1007/s40980-021-00075-w
+  serial-number:
+    doi: 10.1007/s40980-021-00075-w
+    isbn: '0123456789'
+    issn: 2364-2289
+  note: 1 citations (Crossref) [2022-08-10]
+  parent:
+    type: periodical
+    title: Spatial Demography
+    publisher: Springer International Publishing
+    issue: January
+rey2021PySALEcosystem:
+  type: article
+  title: 'The {PySAL Ecosystem}: {Philosophy} and {Implementation}'
+  author:
+  - Rey, Sergio J.
+  - Anselin, Luc
+  - Amaral, Pedro
+  - Arribas-Bel, Dani
+  - Cortes, Renan Xavier
+  - Gaboardi, James David
+  - Kang, Wei
+  - Knaap, Elijah
+  - Li, Ziqi
+  - Lumnitz, Stefanie
+  - Oshan, Taylor M.
+  - Shao, Hu
+  - Wolf, Levi John
+  date: 2021-06
+  page-range: gean.12276
+  url: https://onlinelibrary.wiley.com/doi/10.1111/gean.12276
+  serial-number:
+    doi: 10.1111/gean.12276
+    issn: 0016-7363
+  note: 5 citations (Crossref) [2022-08-10]
+  abstract: PySAL is a library for geocomputation and spatial data science. Written in Python, the library has a long history of supporting novel scholarship and broadening methodological impacts far afield of academic work. Recently, many new techniques, methods of analyses, and development modes have been implemented, making the library much larger and more encompassing than that previously discussed in the literature. As such, we provide an introduction to the library as it stands now, as well as the scientific and conceptual underpinnings of its core set of components. Finally, we provide a prospective look at the library's future evolution.
+  parent:
+    type: periodical
+    title: Geographical Analysis
+rey2022LegacyRedlining:
+  type: article
+  title: 'The {Legacy} of {Redlining}: {A Spatial Dynamics Perspective}'
+  author:
+  - Rey, Sergio
+  - Knaap, Elijah
+  date: 2022-08-07
+  url: http://journals.sagepub.com/doi/10.1177/01600176221116566
+  serial-number:
+    doi: 10.1177/01600176221116566
+    issn: 0160-0176
+  abstract: This paper investigates the long-term impacts of the federal Home Owners’ Loan Corporation (HOLC) mortgage risk assessment maps on the spatial dynamics of recent income and racial distributions in California metropolitan areas over the 1990-2010 period. We combine historical HOLC boundaries with modern Census tract data and apply recently developed methods of spatial distribution dynamics to examine if legacy impacts are reflected in recent urban dynamics. Cities with HOLC assessments are found to have higher levels of isolation segregation than the non-HOLC group, but no difference in unevenness segregation between the two groups of cities are found. We find no difference in income or racial and ethnic distributional dynamics between the two groups of cities over the period. At the intra-urban scale, we find that the intersectionality of residing in a C or D graded tract that is also a low-income tract falls predominately upon the minority populations in these eight HOLC cities. Our findings indicate that neighborhoods with poor housing markets and high minority concentrations rarely experience a dramatic change in either their racial and ethnic or socioeconomic compositions—and that negative externalities (e.g. lower home prices and greater segregation levels) emanate from these neighborhoods, with inertia spilling over into nearby zones.
+  parent:
+    type: periodical
+    title: International Regional Science Review
+    issue: 0
+    volume: 0
+rey2023PysalEsda:
+  type: misc
+  title:
+    value: Pysal/Esda
+    short: Pysal/Esda
+  author:
+  - Rey, Sergio
+  - Wolf, Levi John
+  - Gaboardi, James
+  - Arribas-Bel, Dani
+  - Kang, Wei
+  - Mhwang4
+  - Laura, Jay
+  - Stephens, Philip
+  - Fleischmann, Martin
+  - Schmidt, Charles
+  - Lumnitz, Stefanie
+  - Knaap, Eli
+  - Folch, David C.
+  - Duque, Juan C
+  - Anselin, Luc
+  - Malizia, Nicholas
+  - Filipe
+  - Louf, Thomas
+  - Matthewborish
+  - Sauer, Jeff
+  - Morales, Leo
+  - Mlyons-Tcc
+  - Mridul Seth
+  - Fernandez, Nicolas
+  date: 2023-08-25
+  organization: Zenodo
+  url:
+    value: https://zenodo.org/record/1403275
+    date: 2023-10-13
+  serial-number:
+    doi: 10.5281/ZENODO.1403275
+    version: v2.5.0
+  abstract: 'What''s Changed Bug Fixes ensure {}$<${}code{}$>${}min_sample&gt;=1{}$<${}/code{}$>${} in {}$<${}code{}$>${}adbscan{}$<${}/code{}$>${} by @jGaboardi in https://github.com/pysal/esda/pull/235 Fix assuncao_rate function by @jGaboardi in https://github.com/pysal/esda/pull/236 Bug fixes across Lee and swap to survival function for #243 by @ljwolf in https://github.com/pysal/esda/pull/245 ### Other Changes Fix failure in silhouette_alist by @sjsrey in https://github.com/pysal/esda/pull/218 Update envs and CI, etc. by @jGaboardi in https://github.com/pysal/esda/pull/224 Remove matplotlib import by @sjsrey in https://github.com/pysal/esda/pull/217 xfail 2 tests using scikit-learn for DBSCAN by @jGaboardi in https://github.com/pysal/esda/pull/225 only download datasets needed for CI testing by @jGaboardi in https://github.com/pysal/esda/pull/227 Format repo: black/isort/flake8 repo by @jGaboardi in https://github.com/pysal/esda/pull/230 custom codecov reporting by @jGaboardi in https://github.com/pysal/esda/pull/231 add .coveragerc by @jGaboardi in https://github.com/pysal/esda/pull/238 BUG: Don''t include w.id_order in calculation of local C by @sjsrey in https://github.com/pysal/esda/pull/242 REF: require shapely 2 instead of pygeos by @martinfleis in https://github.com/pysal/esda/pull/244 future warn for .by_col() methods by @jGaboardi in https://github.com/pysal/esda/pull/237 DOC: add Altman (1998) to references by @martinfleis in https://github.com/pysal/esda/pull/249 added space to help with code formatting by @cornhundred in https://github.com/pysal/esda/pull/251 Use more precise calculation of minimum bounding circle area by @martinfleis in https://github.com/pysal/esda/pull/257 CI: properly test min and dev by @martinfleis in https://github.com/pysal/esda/pull/258 update to pyproject by @knaaptime in https://github.com/pysal/esda/pull/256 TST: skip tests failing on sklearn regression by @martinfleis in https://github.com/pysal/esda/pull/263 fix second areal moment calculation, cascade changes down to other stats by @ljwolf in https://github.com/pysal/esda/pull/261 fix math formatting in second_areal_moment by @martinfleis in https://github.com/pysal/esda/pull/264 GHA: update release actions by @martinfleis in https://github.com/pysal/esda/pull/265 New Contributors @cornhundred made their first contribution in https://github.com/pysal/esda/pull/251 {}$<${}strong{}$>${}Full Changelog{}$<${}/strong{}$>${}: https://github.com/pysal/esda/compare/v2.4.3...v2.5.0'
+rey2023PysalLibpysal:
+  type: misc
+  title:
+    value: Pysal/Libpysal
+    short: Pysal/Libpysal
+  author:
+  - Rey, Sergio
+  - Wolf, Levi John
+  - Stephens, Philip
+  - Gaboardi, James
+  - Schmidt, Charles
+  - Fleischmann, Martin
+  - Laura, Jay
+  - Arribas-Bel, Dani
+  - Oshan, Taylor
+  - Folch, David C.
+  - Mhwang4
+  - Kang, Wei
+  - Malizia, Nicholas
+  - Amaral, Pedro
+  - Knaap, Eli
+  - Anselin, Luc
+  - Mragank Shekhar
+  - De Andrade, Elliott Sales
+  - Winslow, Andrew
+  - Marynia
+  - Shao, Hu
+  - KSai
+  - Lumnitz, Stefanie
+  - Couwenberg, Bas
+  - Gregg, Forest
+  - Jotham Apaloo
+  - Siddharth S
+  - Eschbacher, Andy
+  - Reagan, Andy
+  date: 2023-10-01
+  organization: Zenodo
+  url: https://zenodo.org/record/1472807
+  serial-number:
+    doi: 10.5281/ZENODO.1472807
+    version: v4.8.0
+  abstract: 'What''s Changed Bug Fixes fix indexing issue with adjlist construction by @ljwolf in https://github.com/pysal/libpysal/pull/528 custom ids for W.asymmetry (#540) by @jGaboardi in https://github.com/pysal/libpysal/pull/543 ### Enhancements TST: fix tests of the Graph class by @martinfleis in https://github.com/pysal/libpysal/pull/541 graph.Graph build_* constructors by @martinfleis in https://github.com/pysal/libpysal/pull/542 ### Maintenance drop 3.7 support by @jGaboardi in https://github.com/pysal/libpysal/pull/502 set nopython=True in jit in alpha shapes by @martinfleis in https://github.com/pysal/libpysal/pull/560 overhaul infrastructure by @knaaptime in https://github.com/pysal/libpysal/pull/579 ### Other Changes Add start of workbench notebook by @darribas in https://github.com/pysal/libpysal/pull/392 xarray geograph implementation by @ljwolf in https://github.com/pysal/libpysal/pull/395 Expand weights benchmark by @martinfleis in https://github.com/pysal/libpysal/pull/398 Draft of adjacency table as df by @sjsrey in https://github.com/pysal/libpysal/pull/397 Fix warnings from Sphinx by @QuLogic in https://github.com/pysal/libpysal/pull/492 Fix Linux user path test by @QuLogic in https://github.com/pysal/libpysal/pull/491 Implements W.from_WSP by @sjsrey in https://github.com/pysal/libpysal/pull/496 ENH: add W.to_sparse W.from_sparse by @sjsrey in https://github.com/pysal/libpysal/pull/498 Remove automatic polling of remotes by @sjsrey in https://github.com/pysal/libpysal/pull/504 API: Change the handling of IDs in from_dataframe constructors by @martinfleis in https://github.com/pysal/libpysal/pull/477 Remove sklearn dependency by @sjsrey in https://github.com/pysal/libpysal/pull/509 Removing internal use of id_order in to_adjlist by @sjsrey in https://github.com/pysal/libpysal/pull/510 Handle set_index properly in to_adjlist by @sjsrey in https://github.com/pysal/libpysal/pull/511 CI: revamp CI matrix and set bump minimal requirements by @martinfleis in https://github.com/pysal/libpysal/pull/521 REF: use shapely 2 instead of pygeos by @martinfleis in https://github.com/pysal/libpysal/pull/523 TST: fix sparse instance assertion by @martinfleis in https://github.com/pysal/libpysal/pull/532 BUG: fix weights plotting by @martinfleis in https://github.com/pysal/libpysal/pull/533 BUG: fix WSP2W weights casting by @martinfleis in https://github.com/pysal/libpysal/pull/539 Test graph class by @martinfleis in https://github.com/pysal/libpysal/pull/536 Explicitly set nopython=False in numba.jit by @robna in https://github.com/pysal/libpysal/pull/535 Geographs _triangulation weights by @sjsrey in https://github.com/pysal/libpysal/pull/537 clarify {}$<${}code{}$>${}Graph.asymmetry(){}$<${}/code{}$>${} docstring by @jGaboardi in https://github.com/pysal/libpysal/pull/546 expand graph.Graph constructors and other functionality by @martinfleis in https://github.com/pysal/libpysal/pull/544 CI/COMPAT: update CI actions and dev channel setup, fix scipy compatibility by @martinfleis in https://github.com/pysal/libpysal/pull/550 BUG: fix Graph.to_W by @martinfleis in https://github.com/pysal/libpysal/pull/551 Intercept Coincident points by @ljwolf in https://github.com/pysal/libpysal/pull/548 fix piping of constructors to Graph after #548 by @martinfleis in https://github.com/pysal/libpysal/pull/553 tests for clique policy in triangulation weights by @sjsrey in https://github.com/pysal/libpysal/pull/552 Coindicent tests by @martinfleis in https://github.com/pysal/libpysal/pull/554 adjacency as mutliindex series by @martinfleis in https://github.com/pysal/libpysal/pull/557 add from_adjacency and handle sorting by @knaaptime in https://github.com/pysal/libpysal/pull/555 minor cleanups of geographs by @martinfleis in https://github.com/pysal/libpysal/pull/559 perimeter weights, fix kernel, set_ops by @martinfleis in https://github.com/pysal/libpysal/pull/561 Geographs by @ljwolf in https://github.com/pysal/libpysal/pull/563 remove {}$<${}code{}$>${}conftest.py{}$<${}/code{}$>${} in graph tests by @jGaboardi in https://github.com/pysal/libpysal/pull/565 finalise contiguity graph builders by @martinfleis in https://github.com/pysal/libpysal/pull/566 implement fuzzy contiguity on Graph by @martinfleis in https://github.com/pysal/libpysal/pull/564 Update {}$<${}code{}$>${}test_contiguity.py{}$<${}/code{}$>${} – minor typos by @jGaboardi in https://github.com/pysal/libpysal/pull/567 Revert "Bump codecov/codecov-action from 3 to 4" by @jGaboardi in https://github.com/pysal/libpysal/pull/570 BUG: fix graph kernel builder when kernel returns zero by @martinfleis in https://github.com/pysal/libpysal/pull/569 DOC: add Graph to API docs by @martinfleis in https://github.com/pysal/libpysal/pull/572 finalise kernel constructors in graph by @martinfleis in https://github.com/pysal/libpysal/pull/571 triangulation tests + better ci setup by @martinfleis in https://github.com/pysal/libpysal/pull/574 implement set ops and to_networkx by @martinfleis in https://github.com/pysal/libpysal/pull/575 TST: properly skip isomorphic test by @martinfleis in https://github.com/pysal/libpysal/pull/576 implement higher_order, components via sparse.matrix by @martinfleis in https://github.com/pysal/libpysal/pull/577 GHA: update release action by @martinfleis in https://github.com/pysal/libpysal/pull/578 Update release action, etc. to prep for v4.8.0 by @jGaboardi in https://github.com/pysal/libpysal/pull/580 README is rst, not md –&gt; update pyproject.toml by @jGaboardi in https://github.com/pysal/libpysal/pull/581 New Contributors @robna made their first contribution in https://github.com/pysal/libpysal/pull/535 {}$<${}strong{}$>${}Full Changelog{}$<${}/strong{}$>${}: https://github.com/pysal/libpysal/compare/v4.7.0...v4.8.0'
+rey2023PysalPointpats:
+  type: misc
+  title:
+    value: Pysal/Pointpats
+    short: Pysal/Pointpats
+  author:
+  - Rey, Sergio
+  - Kang, Wei
+  - Wolf, Levi John
+  - Shao, Hu
+  - Knaap, Eli
+  - Fleischmann, Martin
+  - Mridul Seth
+  - Sugam Srivastava
+  - Gaboardi, James
+  - PrivateAGI
+  - Palla, Giovanni
+  - Arribas-Bel, Dani
+  - Qiusheng Wu
+  date: 2023-09-29
+  organization: Zenodo
+  url:
+    value: https://zenodo.org/record/2366048
+    date: 2023-10-13
+  serial-number:
+    doi: 10.5281/ZENODO.2366048
+    version: v2.4.0
+  abstract: 'What''s Changed Bug Fixes Docs by @weikang9009 in https://github.com/pysal/pointpats/pull/95 add packages for building docs in env file by @weikang9009 in https://github.com/pysal/pointpats/pull/96 fix error and API for quadrat based statistics by @weikang9009 in https://github.com/pysal/pointpats/pull/104 ### Enhancements ENH: return axis when plotting QStatistic, default to equal aspect when plotting PointPattern by @martinfleis in https://github.com/pysal/pointpats/pull/116 ### Other Changes Fix github action for docs building by @weikang9009 in https://github.com/pysal/pointpats/pull/97 README edits for Release of v2.3.0 by @weikang9009 in https://github.com/pysal/pointpats/pull/98 REF: use shapely 2 instead of pygeos by @martinfleis in https://github.com/pysal/pointpats/pull/102 COMPAT: ensure we pass numpy array to cKDtree and combat with sklearn 1.3.0 by @martinfleis in https://github.com/pysal/pointpats/pull/107 Handle scipy and pytest deprecations by @martinfleis in https://github.com/pysal/pointpats/pull/109 CI: test against nightlies of scipy and sklearn by @martinfleis in https://github.com/pysal/pointpats/pull/110 silence cg warnings by @martinfleis in https://github.com/pysal/pointpats/pull/115 Fix support truncation and remove superfluous content by @ljwolf in https://github.com/pysal/pointpats/pull/105 migrate to pyproject by @knaaptime in https://github.com/pysal/pointpats/pull/117 ENH: plot_density for KDE plotting of point patterns based on statsmodels by @martinfleis in https://github.com/pysal/pointpats/pull/118 Edges by @sjsrey in https://github.com/pysal/pointpats/pull/119 Knox enhancements by @sjsrey in https://github.com/pysal/pointpats/pull/111 Revert "Edges" by @sjsrey in https://github.com/pysal/pointpats/pull/120 CI: update actions by @martinfleis in https://github.com/pysal/pointpats/pull/124 plot density on axis by @martinfleis in https://github.com/pysal/pointpats/pull/123 Add symmetric st-neighbors in local knox by @sjsrey in https://github.com/pysal/pointpats/pull/121 remove stale doc deps by @sjsrey in https://github.com/pysal/pointpats/pull/126 readme in pyproject by @knaaptime in https://github.com/pysal/pointpats/pull/127 New Contributors @knaaptime made their first contribution in https://github.com/pysal/pointpats/pull/117 {}$<${}strong{}$>${}Full Changelog{}$<${}/strong{}$>${}: https://github.com/pysal/pointpats/compare/v2.3.0...v2.4.0'
+rey2024MeasuringSpatial:
+  type: article
+  title: Measuring {Spatial Congruence} in the {School-Neighborhood Nexus}
+  author:
+  - Rey, Sergio J.
+  - Knaap, Elijah
+  - Wei, Ran
+  - Skrah, Dylan
+  date: 2024
+  url: https://link.springer.com/epdf/10.1007/s12061-024-09603-9
+  serial-number:
+    doi: 10.1007/s12061-024-09603-9
+    issn: 1874-463X
+  language: en-US
+  abstract: This research addresses the critical need for a comprehensive understanding of the spatial dynamics between public schools and residential neighborhoods, both of which significantly influence children’s life outcomes. The study introduces innovative methodologies for examining the spatial relationships between school catchment areas and neighborhoods through geodemographic clustering and spatial congruence measures. By applying these methods to the largest 110 metropolitan areas in the United States, encompassing 24,507 elementary school catchments and 17,608 neighborhoods, the research provides novel insights into how these spatial interactions affect ethnoracial integration and educational diversity. The findings reveal the potential of targeted policy interventions that leverage these spatial relationships to promote equity and reduce segregation in educational settings, thereby offering a valuable framework for policymakers to improve access to opportunities across diverse communities.
+  parent:
+    type: periodical
+    title: Applied Spatial Analysis and Policy
+rey2024UnravelingIncommensurate:
+  type: article
+  title:
+    value: 'Unraveling {Incommensurate Spatial Partitions}: {A Bipartite Graph Approach} to {School-Neighborhood Interactions} and {Their Impacts}'
+    short: Unraveling {Incommensurate Spatial Partitions}
+  author:
+  - Rey, Sergio J.
+  - Knaap, Elijah
+  - Neal, Zachary P.
+  - Andris, Clio
+  date: 2024-11-05
+  url: https://doi.org/10.1007/s11067-024-09655-x
+  serial-number:
+    doi: 10.1007/s11067-024-09655-x
+    issn: 1572-9427
+  language: en-US
+  abstract: This paper investigates the challenges and opportunities arising from incommensurate spatial partitions (ISPs) in regional science and spatial econometrics, focusing on how processes with overlapping yet distinct boundaries, interact and influence each other. ISPs are prevalent in various domains, including housing markets, employment centers, voting districts, and educational institutions, often complicating spatial econometric modeling and analysis. Using the intersection of school catchment areas and neighborhoods as a primary case study, the paper introduces a novel methodological framework utilizing bipartite graphs. This approach reframes the relationship between different spatial units, allowing for the analysis of multi-process spatial contexts without needing harmonization of spatial supports. The paper also develops new spatial weights derived from the bipartite graph, facilitating both exploratory spatial data analysis and confirmatory spatial econometric modeling. These methods are illustrated through a case study of San Diego, California analyzing 198 neighborhoods and 370 public elementary school catchments.
+  parent:
+    type: periodical
+    title: Networks and Spatial Economics
+rey2025ExploringSpaceTime:
+  type: article
+  title: Exploring {Space-Time Interactions} in {Fatal Opioid Overdoses}
+  author:
+  - Rey, Sergio J.
+  - Knaap, Elijah
+  - Cabral, Alejandra
+  - Syvertsen, Jennifer
+  date: 2025-07-19
+  url: https://onlinelibrary.wiley.com/doi/10.1111/gean.70019
+  serial-number:
+    doi: 10.1111/gean.70019
+    issn: 0016-7363, 1538-4632
+  language: en-US
+  abstract: ABSTRACT This study investigates fatal opioid overdoses in Riverside County, California, between January 2020 and March 2023, employing advanced spatial‐temporal analysis methods to uncover significant clusters and their underlying contexts. By integrating global and local Knox tests, the research identifies both broad trends and specific hotspots of fatal overdoses. The findings reveal substantial spatial disparities, with higher overdose rates in rural areas and neighborhoods characterized by lower socioeconomic status and larger Hispanic populations. Despite a lower overall overdose risk among Hispanics, their neighborhoods exhibit a higher occurrence of fatal overdoses, highlighting complex interactions between individual and environmental factors. These insights underscore the need for targeted, contextually informed public health interventions and policies to effectively address the opioid crisis.
+  parent:
+    type: periodical
+    title: Geographical Analysis
+reynolds2020AccessibilityParks:
+  type: article
+  title:
+    value: 'Accessibility to {Parks} and {Trails} and {Physical Health Measures} in {CATSLife}: {Evaluating Selection}'
+    short: Accessibility to {Parks} and {Trails} and {Physical Health Measures} in {CATSLife}
+  author:
+  - Reynolds, Chandra
+  - Knaap, Elijah
+  - Corley, Robin
+  - Gebelin, Kyle
+  - Munoz, Elizabeth
+  - Rhee, Soo
+  - Wadsworth, Sally
+  date: 2020-12-16
+  page-range: 508-509
+  url: https://academic.oup.com/innovateage/article/4/Supplement_1/508/6038532
+  serial-number:
+    doi: 10.1093/geroni/igaa057.1642
+    issn: 2399-5300
+  language: en-US
+  abstract: Abstract Associations of obesity and cardiovascular health with neighborhood walkability have been observed in the literature; however, limited research has evaluated self-selection that may underlie associations. We measured accessibility to parks and trails using geospatial measurements as well as self-reported activity-friendliness of neighborhoods (ease of walking, biking, and recreating) in 1140 participants (ages 28-49 years) in the ongoing Colorado Adoption/Twin Study of Lifespan behavioral development and cognitive aging (CATSLife). Physical health indicators included BMI, resting heart rate, and mean arterial blood pressure. The relative similarity of siblings’ accessibility was evaluated to consider self-selection; all models were adjusted for sociodemographics including education. BMI was associated with accessibility to parks, with each increasing log(mile) distance associated with 1.2 BMI unit increase (se=.49, p&lt;0.02). Self-reported neighborhood activity-friendliness was comparable in prediction of BMI (p&lt;0.01). Greater trail accessibility was associated with lower resting heart rate (b=-.30, se=.14, p&lt;0.04) and mean arterial pressure (b=-0.33, se=0.14, p&lt;0.03), whereas self-reported neighborhood activity-friendliness was not associated (p&gt;0.40). Measures of park accessibility tended to be more similar among identical twins (median ICC = 0.30) than fraternal twins or siblings (median ICC = 0.15) or siblings in adoptive families (median ICC = 0.12), excluding siblings who live together. Measures of trail accessibility were consistent across sibling types (median ICCs = 0.25-0.27). Sibling similarity for park accessibility modestly increased with genetic relatedness suggesting potential heritable contributions, whereas comparable similarity was apparent for trail accessibility. Altogether, small associations were observed for park and trail access with physical health, with indications of environmental selection.
+  parent:
+    type: periodical
+    title: Innovation in Aging
+    issue: Supplement_1
+    volume: 4
+sartori2012ChallengesOpportunities:
+  type: report
+  title: 'Challenges and {Opportunities} for {Economic Prosperity} in the 21st {Century}: {Sustainable} and {Equitable Economic Development} in {Maryland}'
+  author:
+  - Sartori, Jason
+  - Knaap, Gerrit
+  - Liu, Chao
+  - Niu, Yi
+  - Ding, Chengri
+  - Knaap, Elijah
+  - Sandborn, Avery
+  date: 2012
+  publisher:
+    name: null
+    location: College Park, MD
+  organization: National Center for Smart Growth Research & Education
+syvertsen2025EmergenceFentanyl:
+  type: article
+  title:
+    value: 'The Emergence of Fentanyl in a Stimulant Landscape: {Un}/Intentional Use, Social Relations, and Developing Communities of Care'
+    short: The Emergence of Fentanyl in a Stimulant Landscape
+  author:
+  - Syvertsen, Jennifer
+  - Cabral, Alejandra
+  - Knaap, Elijah
+  - Rey, Sergio
+  - Pollini, Robin A.
+  date: 2025
+  page-range: '104807'
+  url: https://www.sciencedirect.com/science/article/pii/S0955395925001069
+  serial-number:
+    doi: 10.1016/j.drugpo.2025.104807
+    issn: 0955-3959
+  abstract: Background The introduction of fentanyl into the unregulated drug supply has drastically altered drug landscapes across the United States and increasingly contributed to overdose. As part of a larger study about opioid overdose, we assessed how the emergence of fentanyl has shaped health outcomes and social relations in an underserved region of California. Methods From 2022–2024, we engaged in ethnographic fieldwork, surveys, and qualitative interviews with people 18+ years old and reporting opioid or stimulant use in the prior three months. We generated descriptive statistics and examined un/intentional fentanyl use among people using opioids (regardless of stimulant use) compared to those exclusively using stimulants. Qualitative interviews were thematically coded to lend insight into the social contexts of fentanyl use. Results Of 195 survey participants, 31 % were women, and 60 % identified as racialized groups, with an average age of 43; the qualitative sub-sample (n = 53 interviews) was similar. People using opioids were often initially unintentionally exposed to fentanyl through the heroin supply or prescription pills, but shifted to intentional use. People using stimulants attributed unintentional fentanyl use to adulterated methamphetamine, mistaking fentanyl for other drugs, and sharing smoking tools. Socially, fentanyl heightened overdose risk and fueled community stigma, while paradoxically instantiating forms of community care (i.e., overdose response, warning those experimenting with fentanyl). Conclusion Our research calls for evidence-based education about fentanyl, expanded access to harm reduction services, including community drug checking and safer smoking supplies, and low-barrier drug treatment as part of broader efforts to promote community care.
+  parent:
+    type: periodical
+    title: International Journal of Drug Policy
+    volume: 140
+wadsworth2019CATSLifeStudy:
+  type: article
+  title: '{CATSLife}: {A Study} of {Lifespan Behavioral Development} and {Cognitive Functioning}'
+  author:
+  - Wadsworth, Sally J.
+  - Corley, Robin P.
+  - Munoz, Elizabeth
+  - Trubenstein, Paige
+  - Knaap, Elijah
+  - Defries, John C.
+  - Plomin, Robert
+  - Reynolds, Chandra A.
+  date: 2019-12-24
+  page-range: '829'
+  url: https://www.cambridge.org/core/product/identifier/S1832427419000495/type/journal_article
+  serial-number:
+    doi: 10.1017/thg.2019.126
+    issn: 1832-4274
+  note: 0 citations (Crossref) [2022-08-11]
+  abstract: © The Author(s) 2019. In the original article, Figure 7 contained an error. Unfortunately, components of the Index of Relative Rurality (IRR) were incorrectly scaled towards urbanicity, rather than towards rurality. The correction does not affect the authors substantive conclusion that the IRR results show "appreciable variability in our sample". However, the corrected version of Figure 7 is shown below. In addition, on page 8 of the original aritcle, "IRR County range = 0.05, 0.75" should be "IRR County range = 0.05, 0.80". The authors would like to apologise for the error.
+  parent:
+    type: periodical
+    title: Twin Research and Human Genetics
+    issue: 6
+    volume: 22
+wei2021EfficientRegionalization:
+  type: article
+  title: Efficient Regionalization for Spatially Explicit Neighborhood Delineation
+  author:
+  - Wei, Ran
+  - Rey, Sergio
+  - Knaap, Elijah
+  date: 2021-01-02
+  page-range: 135-151
+  url: https://www.tandfonline.com/doi/full/10.1080/13658816.2020.1759806
+  serial-number:
+    doi: 10.1080/13658816.2020.1759806
+    issn: 1365-8816
+  parent:
+    type: periodical
+    title: International Journal of Geographical Information Science
+    issue: 1
+    volume: 35
+wei2022ReducingRacial:
+  type: article
+  title: Reducing Racial Segregation of Public School Districts
+  author:
+  - Wei, Ran
+  - Feng, Xin
+  - Rey, Sergio
+  - Knaap, Elijah
+  date: 2022-08
+  page-range: '101415'
+  url: https://linkinghub.elsevier.com/retrieve/pii/S0038012122002166
+  serial-number:
+    doi: 10.1016/j.seps.2022.101415
+    issn: '00380121'
+  language: en-US
+  note: 0 citations (Crossref) [2022-08-17]
+  parent:
+    type: periodical
+    title: Socio-Economic Planning Sciences
+wei2023AmericanCommunity:
+  type: article
+  title: American {Community Survey} ({ACS}) {Data Uncertainty} and the {Analysis} of {Segregation Dynamics}
+  author:
+  - Wei, Ran
+  - Knaap, Elijah
+  - Rey, Sergio
+  date: 2023-02
+  page-range: '5'
+  url: https://link.springer.com/10.1007/s11113-023-09754-6
+  serial-number:
+    doi: 10.1007/s11113-023-09754-6
+    issn: 0167-5923, 1573-7829
+  language: en-US
+  abstract: Abstract American Community Survey (ACS) data have become the workhorse for the empirical analysis of segregation in the U.S.A. during the past decade. The increased frequency the ACS offers over the 10-year Census, which is the main reason for its popularity, comes with an increased level of uncertainty in the published estimates due to the reduced sampling ratio of ACS (1:40 households) relative to the Census (1:6 households). This paper introduces a new approach to integrate ACS data uncertainty into the analysis of segregation. Our method relies on variance replicate estimates for the 5-year ACS and advances over existing approaches by explicitly taking into account the covariance between ACS estimates when developing sampling distributions for segregation indices. We illustrate our approach with a study of comparative segregation dynamics for 29 metropolitan statistical areas in California, using the 2010–2014 and 2015–2019. Our methods yield different results than the simulation technique described by Napierala and Denton (Demography 54(1):285–309, 2017). Taking the ACS estimate covariance into account yields larger error margins than those generated with the simulated approach when the number of census tracts is large and minority percentage is low, and the converse is true when the number of census tracts is small and minority percentage is high.
+  parent:
+    type: periodical
+    title: Population Research and Policy Review
+    issue: 1
+    volume: 42
+wolf2019GeosilhouettesGeographical:
+  type: article
+  title: 'Geosilhouettes: {Geographical} Measures of Cluster Fit'
+  author:
+  - Wolf, Levi John
+  - Knaap, Elijah
+  - Rey, Sergio
+  date: 2019-09-25
+  url: http://journals.sagepub.com/doi/10.1177/2399808319875752
+  serial-number:
+    doi: 10.1177/2399808319875752
+    isbn: '1464420715620'
+    issn: 2399-8083
+  note: 3 citations (Crossref) [2022-08-11]
+  abstract: Regionalization, under various guises and descriptions, is a longstanding and pervasive interest of urban studies. With an increasingly large number of studies on urban place detection in language, behavior, pricing, and demography, recent critiques of longstanding regional science perspectives on place detection have focused on the arbitrariness and non-geographical nature of measures of best fit. In this paper, we develop new explicitlygeographical measures of cluster fit. These hybrid spatial-social measures, called geosilhouettes, are demonstrated to capture the “core” of geographical clusters in racial data on census blocks in Brooklyn neighborhoods. These new geosilhouettes are also useful in a variety of boundary analysis and outlier detection uses. These new measures are defined, demonstrated, and new directions are suggested.
+  parent:
+    type: periodical
+    title: 'Environment and Planning B: Urban Analytics and City Science'
+
