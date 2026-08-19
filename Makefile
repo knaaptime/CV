@@ -7,7 +7,7 @@ convertedbib.yml: knaap.bib
 	$(HAYAGRIVA) knaap.bib > convertedbib.yml
 
 # Full CV (all entries)
-eknaap_cv.pdf: template.typ curriculum_vitae.yaml convertedbib.yml
+cv: template.typ curriculum_vitae.yaml convertedbib.yml
 	typst compile template.typ eknaap_cv.pdf
 
 # Short CV (twopage entries only)

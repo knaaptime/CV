@@ -47,9 +47,9 @@ appointment:
       - position: Research Scientist & Assoc. Director
         dept: Center for Geospatial Sciences
         date: 2019 -- 2022
-      - position: Adjunct Professor
-        dept: School of Public Policy
-        date: 2021
+      # - position: Adjunct Professor
+      #   dept: School of Public Policy
+      #   date: 2021
       - position: Postdoctoral Scholar
         dept: School of Public Policy
         date: 2018 -- 2019
@@ -155,8 +155,7 @@ publication:
   #   public: true
   #   manuscript: true
 
-  - title: "Measuring the Purple Line's Effect on Residential Rents: Spatial
-      Econometrics and Causal Inference in Urban Policy Analysis"
+  - title: "Space Is Not a Control Group: Causal Designs in the Presence of Spatial Dependence"
     author: "**Elijah Knaap**"
     journal: "Journal of Regional Science"
     date: "In Revision"
@@ -182,7 +181,7 @@ publication:
 
   - title:  "Locating Harm Reduction Services to Mitigate Fatal Overdose Risk in Riverside County, California"
     author: "**Elijah Knaap**, Sergio Rey, Jennifer Syvertsen & Alejandra Cabral"
-    journal: "Health and Place"
+    journal: "Computers, Environment, and Urban Systems"
     date: "Under Review"
     twopage: true
     public: true
@@ -196,6 +195,29 @@ publication:
     public: true
     manuscript: true
 
+  - title: 'tobler: Spatial interpolation and areal analysis for Python'
+    author: "**Elijah Knaap**, Sergio J. Rey, Renan X. Cortes, Martin Fleischmann James D. Gaboardi, and Daniel Arribas-Bel"
+    journal: "Journal of Open Source Software"
+    date: "Under Review"
+    twopage: true
+    public: true
+    manuscript: true
+
+  - title: "segregation: Segregation Analysis, Inference, and Decomposition in Python"
+    author: " Renan X. Cortes, **Elijah Knaap**, Sergio J. Rey"
+    journal: "Journal of Open Source Software"
+    date: "Under Review"
+    twopage: true
+    public: true
+    manuscript: true
+
+  - title: Fast, Accurate Log-Determinants for Spatial Autoregressive Models
+    author: Elijah Knaap
+    journal: Journal of Computational and Graphical Statistics
+    date: "Under Review"
+    twopage: true
+    public: true
+    manuscript: true
 
   # - title:
   #     "Learning Geographical Manifolds: A Kernel Trick for Geographical Machine
@@ -932,7 +954,7 @@ media_coverage:
 grants:
   - title: "POSE: Phase II: An Open Source Ecosystem for Spatial Data Science "
     funder: "National Science Foundation [#2345820](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2345820&HistoricalAwards=false)"
-    date: 2024 - Present
+    date: 2024 - 2027
     amount: $1,484,914
     role: "  Co-PI (PI: Sergio Rey)"
 
