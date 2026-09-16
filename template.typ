@@ -10,7 +10,7 @@
 // --------------------------------------------------
 #let data = yaml("curriculum_vitae.yaml")
 #let twopage = sys.inputs.at("twopage", default: "false") == "true"
-#let last-updated = sys.inputs.at("date", default: "May 2026")
+#let last-updated = sys.inputs.at("date", default: "August 2026")
 
 // Bibliography data (Hayagriva YAML converted from knaap.bib)
 #let bib = yaml("convertedbib.yml")
@@ -471,9 +471,10 @@
 
 #if books-filtered.len() > 0 [
   === Books
-  #for pub in books-filtered [
-    #par(hanging-indent: 1.5em)[
+  #for (i, pub) in books-filtered.enumerate() [
+    #par(hanging-indent: 2.5em)[
       #set text(size: 9.5pt)
+      #strong("B" + str(i + 1) + " ")
       #if pub.at("citekey", default: none) != none [
         #fmt-bib-entry(pub.citekey)
       ] else [
@@ -490,15 +491,16 @@
   let is-book = p.at("book", default: false) == true
   let is-report = p.at("report", default: false) == true
   let is-academic = p.at("academic", default: false) == true
-  not is-manuscript and not is-book and (is-academic or p.at("citekey", default: none) != none)
+  not is-manuscript and not is-book and not is-report and (is-academic or p.at("citekey", default: none) != none)
 })
 #let academic-filtered = filter-twopage(academic)
 
 #if academic-filtered.len() > 0 [
   === Peer-Reviewed Journal Articles \& Book Chapters
-  #for pub in academic-filtered [
-    #par(hanging-indent: 1.5em)[
+  #for (i, pub) in academic-filtered.enumerate() [
+    #par(hanging-indent: 2.5em)[
       #set text(size: 9.5pt)
+      #strong("J" + str(i + 1) + " ")
       #if pub.at("citekey", default: none) != none [
         #fmt-bib-entry(pub.citekey)
       ] else [
@@ -515,9 +517,10 @@
 
 #if reports-filtered.len() > 0 [
   === Technical Reports
-  #for pub in reports-filtered [
-    #par(hanging-indent: 1.5em)[
+  #for (i, pub) in reports-filtered.enumerate() [
+    #par(hanging-indent: 2.5em)[
       #set text(size: 9.5pt)
+      #strong("R" + str(i + 1) + " ")
       #if pub.at("citekey", default: none) != none [
         #fmt-bib-entry(pub.citekey)
       ] else [
@@ -534,9 +537,10 @@
 
 #if software-filtered.len() > 0 [
   === Software
-  #for pub in software-filtered [
-    #par(hanging-indent: 1.5em)[
+  #for (i, pub) in software-filtered.enumerate() [
+    #par(hanging-indent: 2.5em)[
       #set text(size: 9.5pt)
+      #strong("S" + str(i + 1) + " ")
       #if pub.at("citekey", default: none) != none [
         #fmt-bib-entry(pub.citekey)
       ] else [
@@ -553,9 +557,10 @@
 
 #if manuscripts-filtered.len() > 0 [
   === Manuscripts in Progress
-  #for pub in manuscripts-filtered [
-    #par(hanging-indent: 1.5em)[
+  #for (i, pub) in manuscripts-filtered.enumerate() [
+    #par(hanging-indent: 2.5em)[
       #set text(size: 9.5pt)
+      #strong("M" + str(i + 1) + " ")
       #if pub.at("author", default: none) != none [
         #highlight-name(pub.author). 
       ]

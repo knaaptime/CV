@@ -203,17 +203,9 @@ publication:
     public: true
     manuscript: true
 
-  - title: "segregation: Segregation Analysis, Inference, and Decomposition in Python"
-    author: " Renan X. Cortes, **Elijah Knaap**, Sergio J. Rey"
-    journal: "Journal of Open Source Software"
-    date: "Under Review"
-    twopage: true
-    public: true
-    manuscript: true
-
-  - title: Fast, Accurate Log-Determinants for Spatial Autoregressive Models
+  - title: Interpolating the log-determinant in the spatial autoregressive parameter
     author: Elijah Knaap
-    journal: Journal of Computational and Graphical Statistics
+    journal: Journal of Geographical Systems
     date: "Under Review"
     twopage: true
     public: true
@@ -276,12 +268,17 @@ publication:
   #   academic:        true
 
   ### Start `published` section
+  - citekey: cortes2026SegregationSegregation
+    peer_reviwed: true
+    academic: true
+
+
   - title:
       "Urban Analysis and Spatial Science: Theory, Methods, & Code for Studying
       Neighborhoods, Cities, & Regions"
     author: "**Knaap, Elijah**"
     journal: "Under Contract with CRC Press"
-    date: "Forthcoming 2025. Online version available in draft at [https://knaaptime.com/urban_analysis](https://knaaptime.com/urban_analysis)"
+    date: "Forthcoming 2027. Online version available in draft at https://knaaptime.com/urban_analysis"
     book: true
     public: true
     twopage: true
@@ -468,6 +465,16 @@ publication:
 
 # Software
 software:
+  - citekey: knaaptime2026KnaaptimeBayesplain
+    twopage: true
+    academic: true
+    software: true
+
+  - citekey: knaap2026OturnsPandarm
+    twopage: true
+    academic: true
+    software: true
+
   - citekey: knaap2020MandownScholarly
     twopage: true
     academic: true
@@ -560,7 +567,7 @@ invited_talk:
 
   - date: March 14, 2015
     title: "Retail Location and Transit: An Econometric Examination of Retail
-      Location in Prince George’s and Montgomery County"
+      Location in Prince George's and Montgomery County"
     host: "Transit, Development, and Forme Urbaine: Washington et Paris"
     place: Paris, France
     twopage: true
@@ -575,6 +582,34 @@ invited_talk:
 
 conference:
 
+  - title: "Panel: Open Source Spatial Data Science: Government & Industry"
+    author: Elijah Knaap & Taylor Oshan
+    host: "Annual Meeting of American Association of Geographers"
+    place: Santa Fe, New Mexico
+    date: March, 2026
+    twopage: true
+
+  - title: "Spatial Data Science Summit"
+    author: Elijah Knaap
+    host: "Berkeley Institute for Data Science"
+    place: Berkeley, California
+    date: March, 2026
+    twopage: true
+
+  - title: "Zoning and Segregation in Principal Cities and Suburbs: Another Look at the Examples of Houston and Dallas, Texas"
+    author: Elijah Knaap
+    host: "Annual Meeting of the Western Regional Science Association"
+    place: Santa Fe, New Mexico
+    date: February, 2026
+    twopage: true
+
+  - title: "Zoning and Segregation: The Roles of Spatial Scale and Metropolitan Fragmentation"
+    author: Elijah Knaap
+    host: "Annual Meeting of the North American Regional Science Association"
+    place: Denver, Colorado
+    date: November, 2025
+    twopage: true
+  
   - title: "Location Choices and Overdose Fatalities: Structural Sorting in the Opioid Epidemic"
     author: Elijah Knaap, Sergio Rey, Jennifer Syvertsen & Alejandra Cabral
     host: "Annual Meeting of the North American Regional Science Council"
@@ -777,7 +812,7 @@ conference:
     author: "Elijah Knaap, Chao Liu, & Gerrit Knaap"
     host: Makeover Montgomery II
     place: Silver Spring, Maryland
-    date: October, 2014
+    date: May, 2014
     twopage: true
 
   - title:
@@ -786,7 +821,7 @@ conference:
     author: "Mishra, S., Welch, T. F., Torrens, P. M., Zhu, H., & Knaap, E."
     host: Transportation Research Board 93rd Annual Meeting
     place: Washington D.C.
-    date: October, 2014
+    date: January, 2014
     twopage: true
 
   - title: "Opportunity Mapping: A Conceptual Analysis and Application to the
@@ -837,6 +872,12 @@ conference:
     twopage: true
 
 workshops:
+  - title: "Spatial Data Analysis and Econometrics with PySAL (Western Regional Science Association)"
+    date: 2026
+  - title: "Spatial Data Analysis and Econometrics with PySAL (NARSC)"
+    date: 2025
+  - title: "Spatial: Networks, Interaction, & Econometrics for Migration (NERSA/NARSC Summer Program)"
+    date: 2025
   - title: "Spatial Data Analysis and Econometrics with PySAL (NARSC)"
     date: 2024
   - title: "Leveraging Python for Spatial Data Science (CARTO SDSC San Francisco)"
@@ -869,7 +910,7 @@ teaching:
       - title: "`UPPP 135`: Urban Data Science"
         date: Winter 2026
         type: Undergraduate
-      - title: "`UPPP 216`: Quantitative Analysis for Planners"
+      - title: "`UPPP 214`: Quantitative Analysis for Planners"
         date: Winter 2026
         type: Graduate
       - title: "`UPPP 206`: Microeconomic Analysis for Urban Planning"
@@ -909,6 +950,12 @@ teaching:
   - institution: Invited and Short Courses
     location: ""
     courses:
+      - title: "Spatial Data Analysis and Econometrics with PySAL (Western Regional Science Association)"
+        date: 2026
+      - title: "Spatial Data Analysis and Econometrics with PySAL (NARSC)"
+        date: 2025
+      - title: "Spatial: Networks, Interaction, & Econometrics for Migration (NERSA/NARSC Summer Program)"
+        date: 2025
       - title: "Spatial Data Analysis and Econometrics with PySAL (NARSC)"
         date: 2024
       - title: "Leveraging Python for Spatial Data Science (CARTO SDSC San Francisco)"
@@ -1043,6 +1090,25 @@ awards:
     date: 2012
 
 service:
+  - type: "University and Department Service"
+    gigs:
+      - item: "Undergraduate Planning Committee, Dept. of Urban Planning and Public Policy, UC Irvine"
+        twopage: true
+
+      - item: "Doctoral Candidacy Committee, Montana Kyle Rodriguez Reinoehl, Dept. of Civil and Environmental Engineering, UC Irvine (2025)"
+        twopage: true
+
+  - type: "Conference Organization"
+    gigs:
+      - item: "Co-Organizer, Spatial Data Science Summit, Berkeley Institute for Data Science (2026)"
+        twopage: true
+
+      - item: "Co-Organizer and Co-Chair, \"Open Source Spatial Data Science: Government & Industry,\" American Association of Geographers Annual Meeting (2026)"
+        twopage: true
+
+      - item: "Session Chair and Discussant, Housing, Real Estate & Urban Policies, Western Regional Science Association (2026)"
+        twopage: true
+
   - type: "Professional Memberships"
     gigs:
       - item: "American Association of Geographers"

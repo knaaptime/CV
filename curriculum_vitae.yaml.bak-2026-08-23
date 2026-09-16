@@ -1,0 +1,1150 @@
+name: Elijah Knaap
+address:
+  - Urban Planning & Public Policy
+  - School of Social Ecology
+  - University of California Irvine 
+  - Irvine, CA 92697-7075
+email: ek@knaaptime.com
+#twitter: "@knaaptime"
+www: knaaptime.com
+tel: 301.246.0210
+orcid: 0000-0001-7520-2238
+github: knaaptime
+scholar: 06YccNQAAAAJ
+bibliography: knaap.bib
+#csl:              apa-cv.csl
+
+appointment:
+  - place: University of California, Irvine
+    location: Irvine, CA
+    info:
+      - position: Assistant Professor
+        dept: Dept. Urban Planning and Public Policy
+        date: 2025 --
+      - position: Faculty Affiliate
+        dept: Institute for Transportation Studies
+        date: 2025 --
+      - position: Faculty Affiliate
+        dept: Center for Population Inequality & Policy
+        date: 2025 --
+
+  - place: San Diego State University
+    location: San Diego, CA
+    info:
+      - position: Adjunct Professor
+        dept: Dept. of Geographical Sciences
+        date: 2025 -- 
+      - position: Senior Research Scientist & Assoc. Director
+        dept: Center for Open Geographical Science
+        date: 2022 -- 2025
+      - position: Adjunct Professor
+        dept: School of Public Affairs
+        date: 2022 -- 2025
+
+  - place: University of California, Riverside
+    location: Riverside, CA
+    info:
+      - position: Research Scientist & Assoc. Director
+        dept: Center for Geospatial Sciences
+        date: 2019 -- 2022
+      # - position: Adjunct Professor
+      #   dept: School of Public Policy
+      #   date: 2021
+      - position: Postdoctoral Scholar
+        dept: School of Public Policy
+        date: 2018 -- 2019
+
+  - place: University of Illinois at Chicago
+    location: Chicago, IL
+    info:
+      - position: Visiting Assistant Professor
+        dept: Urban Planning and Policy
+        date: 2017 -- 2018
+
+  - place: University of Maryland
+    location: College Park, MD
+    info:
+      - position: Adjunct Professor
+        dept: School of Information Studies
+        date: 2016 – 2017
+      - position: Adjunct Professor
+        dept: Dept. Urban Studies and Planning
+        date: 2016 – 2017
+
+# -
+#      place:         Enterprise Community Partners, Inc.
+#      info:
+#      -
+#        position:  Bart Harvey Postdoctoral Research Fellow
+#        dept:      Knowledge, Impact, & Strategy
+#        date:      2016 – 2017
+# -
+#   place:       University of Maryland
+#   items:
+#     -
+#       position: Spatial Research Coordinator
+#       dept:    National Center for Smart Growth Research and Education
+#       date:    2013 – 2016
+#     -
+#       position: Graduate Research Assistant
+#       date:    2011 – 2013
+
+editorial:
+  - journal: "Growth and Change: A Journal of Urban and Regional Policy"
+    role: "Editorial Board"
+    date: 2022 --
+
+  - journal: "Reaching Regions"
+    role: "Editorial Board"
+    date: 2023 --
+
+education:
+  - degree: Ph.D.
+    place: University of Maryland
+    location: College Park, MD
+    field: Urban and Regional Planning & Design
+    date: 2016
+    specialty: Housing and Urban Economics
+
+  - degree: M.A.
+    place: University of Maryland
+    location: College Park, MD
+    field: Community Planning
+    date: 2013
+    specialty: Land-Use Policy and Planning Support Systems
+
+  - degree: B.A.
+    place: University of Maryland
+    location: College Park, MD
+    field: Sociology
+    date: 2011
+    specialty: Social Stratification and Inequality
+
+# Refereed Articles
+publication:
+  ### Start `under review` section (denoted with manuscript=True)
+
+  # - title:
+  #     "Measuring the Relationship Between Park Accessibility and BMI: What's the
+  #     Meaning of Access?"
+  #   author:
+  #     "**Elijah Knaap**, Chandra Reynolds, Sergio Rey, Robin Corley & Sally
+  #     Wadsworth"
+  #   journal: "Landscape and Urban Planning"
+  #   date: "In Revision"
+  #   twopage: true
+  #   public: true
+  #   manuscript: true
+
+  # - title:
+  #     "The Daily Ballet of Temporary Integration: Spatio-Temporal Segregation
+  #     Dynamics in Metropolitan U.S.A."
+  #   author: "**Elijah Knaap**, Sergio Rey, Renan Cortes & Wei Kang"
+  #   journal: "Growth and Change: A Journal of Urban and Regional Policy"
+  #   date: "In Revision"
+  #   twopage: true
+  #   public: true
+  #   manuscript: true
+
+  # - title: "Modeling Urban Neighborhoods: A Survey of Approaches for Identifying
+  #     Socio-Spatial Structure"
+  #   author: "**Elijah Knaap**, Levi Wolf, Sergio Rey, Su Han & Wei Kang"
+  #   journal: "Geography Compass"
+  #   date: "In Revision"
+  #   twopage: true
+  #   public: true
+  #   manuscript: true
+
+  - title: "Space Is Not a Control Group: Causal Designs in the Presence of Spatial Dependence"
+    author: "**Elijah Knaap**"
+    journal: "Journal of Regional Science"
+    date: "In Revision"
+    twopage: true
+    public: true
+    manuscript: true
+
+  - title: "A Bayesian Lagrange-Multiplier Framework for Spatial Cross-Section, Panel, and Flow Models"
+    author: "**Elijah Knaap**"
+    journal: "Spatial Economic Analysis"
+    date: "Under Review"
+    twopage: true
+    public: true
+    manuscript: true
+
+  - title: "Zoning and Segregation in Principal Cities and Suburbs: Another Look at the Examples of Houston and Dallas, Texas"
+    author: "**Elijah Knaap**"
+    journal: "Annnals of Regional Science"
+    date: "Under Review"
+    twopage: true
+    public: true
+    manuscript: true
+
+  - title:  "Locating Harm Reduction Services to Mitigate Fatal Overdose Risk in Riverside County, California"
+    author: "**Elijah Knaap**, Sergio Rey, Jennifer Syvertsen & Alejandra Cabral"
+    journal: "Computers, Environment, and Urban Systems"
+    date: "Under Review"
+    twopage: true
+    public: true
+    manuscript: true
+
+  - title: 'The "Chilling Effect" of ICE Enforcement: Evidence from High-Frequency Mobility and Spending Data in the Los Angeles Region'
+    author: "T. William Lester, Matthew Wilson, & **Elijah Knaap**"
+    journal: "Journal of Policy Analysis and Management"
+    date: "Under Review"
+    twopage: true
+    public: true
+    manuscript: true
+
+  - title: 'tobler: Spatial interpolation and areal analysis for Python'
+    author: "**Elijah Knaap**, Sergio J. Rey, Renan X. Cortes, Martin Fleischmann James D. Gaboardi, and Daniel Arribas-Bel"
+    journal: "Journal of Open Source Software"
+    date: "Under Review"
+    twopage: true
+    public: true
+    manuscript: true
+
+  - title: "segregation: Segregation Analysis, Inference, and Decomposition in Python"
+    author: " Renan X. Cortes, **Elijah Knaap**, Sergio J. Rey"
+    journal: "Journal of Open Source Software"
+    date: "Under Review"
+    twopage: true
+    public: true
+    manuscript: true
+
+  - title: Fast, Accurate Log-Determinants for Spatial Autoregressive Models
+    author: Elijah Knaap
+    journal: Computational Statistics and Data Analysis
+    date: "Under Review"
+    twopage: true
+    public: true
+    manuscript: true
+
+  # - title:
+  #     "Learning Geographical Manifolds: A Kernel Trick for Geographical Machine
+  #     Learning"
+  #   author: "Levi Wolf & **Elijah Knaap**"
+  #   journal: "Geographical Analysis"
+  #   date: "Under Review"
+  #   twopage: true
+  #   public: true
+  #   manuscript: true
+
+  #-
+  #  title:         "The Chicago School Meets Machine Learning: Simulating Multivariate Neighborhood Change with Spatial Markov Chains and Cellular Automata"
+  #  author:        "**Elijah Knaap**, Sergio Rey Levi Wolf, & Nicholas Finio"
+  #  journal:       "Computers Environment and Urban Systems"
+  #  date:          "Under Review"
+  #  twopage:       true
+  #  public:        true
+  #  manuscript:    true
+
+  ### Start `in progress` section (also denoted with manuscript=True)
+  ### this is just for my own organization
+
+  #  -
+  #    title: "Gentrification With a White Picket Fence: Neighborhood Upgrading in US Suburbs, 1980-2016"
+  #    author:       "Nicholas Finio & **Elijah Knaap**"
+  #    journal:      "In Progress"
+  #    twopage:      true
+  #    public:       true
+  #    manuscript:   true
+  #
+
+  #    title:        "Who Moves to Opportunity? Spatial Returns to Housing Assistance and the Effect of Specialized Mobility Programs"
+  #    author:       "**Elijah Knaap**"
+  #    journal:      "In Progress"
+  #    twopage:      true
+  #    public:       true
+  #    manuscript:   true
+  #
+  #  -
+  #    title: "Housing Assistance in Black and White: A Discrete Choice Model of Residential Sorting in Housing Voucher Programs"
+  #    author:       "**Elijah Knaap**"
+  #    journal:      "In Progress"
+  #    twopage:      true
+  #    public:       true
+  #    manuscript:   true
+
+  ### Start `forthcoming` section
+
+  # -
+  #   title: "American Community Survey (ACS) Data Uncertainty and the Analysis of Segregation Dynamics"
+  #   author:        "Ran Wei, **Elijah Knaap** & Sergio Rey"
+  #   journal:       "Population Research and Policy Review"
+  #   date:          "Forthcoming"
+  #   twopage:       true
+  #   academic:        true
+
+  ### Start `published` section
+  - title:
+      "Urban Analysis and Spatial Science: Theory, Methods, & Code for Studying
+      Neighborhoods, Cities, & Regions"
+    author: "**Knaap, Elijah**"
+    journal: "Under Contract with CRC Press"
+    date: "Forthcoming 2027. Online version available in draft at https://knaaptime.com/urban_analysis"
+    book: true
+    public: true
+    twopage: true
+
+  - citekey: rey2025ExploringSpaceTime
+    peer_reviewed: true
+    academic: true
+
+  - citekey: syvertsen2025EmergenceFentanyl
+    peer_reviewed: true
+    academic: true
+
+  - citekey: rey2024UnravelingIncommensurate
+    peer_reviewed: true
+    academic: true
+  
+  - citekey: knaap2024GeosnapGeospatial
+    peer_reviewed: true
+    academic: true
+
+  - citekey: rey2024MeasuringSpatial
+    peer_reviewed: true
+    academic: true
+
+  - citekey: knaap2024MeasuringTwo
+    peer_reviewed: true
+    academic: true
+
+  - citekey: knaap2023SegregatedDesign
+    peer_reviewed: true
+    academic: true
+
+  - citekey: wei2023AmericanCommunity
+    peer_reviewed: true
+    academic: true
+
+  - citekey: wei2022ReducingRacial
+    peer_reviewed: true
+    academic: true
+
+  - citekey: knaap2022SpatialAnalysis
+    twopage: true
+    public: true
+    peer_reviewed: true
+    academic: true
+
+  - citekey: finio2022SmartGrowths
+    academic: true
+    public: true
+    peer_reviewed: true
+
+  - citekey: rey2022LegacyRedlining
+    peer_reviewed: true
+    academic: true
+
+  - citekey: kang2021ChangesEconomic
+    peer_reviewed: true
+    academic: true
+
+  - citekey: feng2021SpoptPython
+    twopage: true
+    academic: true
+
+  - citekey: rey2021PySALEcosystem
+    peer_reviewed: true
+    academic: true
+
+  - citekey: reynolds2020AccessibilityParks
+    peer_reviewed: true
+    academic: true
+
+  - citekey: wei2021EfficientRegionalization
+    peer_reviewed: true
+    academic: true
+
+  - citekey: rey2021ComparativeSpatial
+    peer_reviewed: true
+    academic: true
+
+  - citekey: kang2020SensitivitySequence
+    peer_reviewed: true
+    academic: true
+
+  - citekey: cortes2020OpensourceFramework
+    peer_reviewed: true
+    academic: true
+
+  - citekey: han2019AdaptiveChoropleth
+    academic: true
+    peer_reviewed: true
+
+  - citekey: lung-amam2019MiCasa
+    academic: true
+    peer_reviewed: true
+
+  - citekey: wolf2019GeosilhouettesGeographical
+    academic: true
+    peer_reviewed: true
+
+  - citekey: wadsworth2019CATSLifeStudy
+    academic: true
+    peer_reviewed: true
+
+  - citekey: han2019HowCities
+    academic: true
+    peer_reviewed: true
+
+  - citekey: finio2019MetropolitanPlanning
+    academic: true
+    peer_reviewed: true
+
+  - citekey: lung-amam2018OpportunityWhom
+    academic: true
+    peer_reviewed: true
+
+  - citekey: rey2018SpatioTemporalAnalysis
+    academic: true
+    peer_reviewed: true
+
+  - citekey: nedovic-budic2018StrategicPlanning
+    public: true
+    peer_reviewed: true
+    academic: true
+
+  - citekey: knaap2017CartographyOpportunity
+    academic: true
+    twopage: true
+    peer_reviewed: true
+
+  - citekey: knaap2016PolycentrismSustainable
+    academic: true
+    twopage: true
+    peer_reviewed: true
+
+  - citekey: pendall2015DrivingOpportunities
+    academic: true
+    twopage: true
+
+  - citekey: mishra2014ToolMeasuring
+    twopage: true
+    academic: true
+    peer_reviewed: true
+
+  - citekey: mishra2014LocatingMost
+    academic: true
+    peer_reviewed: true
+
+  # Book Chapters
+
+  # Reports
+
+  - title: "The State of Work in the Inland Empire"
+    author:
+      "Ellen Reese, Saman Banafti, Marlenee Blas Pedral, Renan Cortes, Mirella
+      Deniz-Zaragoza, Luis Higinio, **Elijah Knaap**, Karthick Ramakrishnan,
+      Sono Shah, and Yiming Shao"
+    journal:
+      "Economic Mobility Group, Center for Social Innovation at the University
+      of California, Riverside"
+    date: 2018
+    public: true
+    report: true
+    twopage: true
+
+  - citekey: finio2018EquitableRegion
+    twopage: true
+    public: true
+    report: true
+
+  - citekey: avin2016NCHRP0836
+    twopage: true
+    public: true
+    report: true
+
+  - citekey: pendall2014DrivingOpportunity
+    twopage: true
+    public: true
+    report: true
+
+  - citekey: sartori2012ChallengesOpportunities
+    twopage: true
+    public: true
+    report: true
+
+# Software
+software:
+  - citekey: knaap2020MandownScholarly
+    twopage: true
+    academic: true
+    software: true
+
+  - citekey: knaap2020PysalTobler
+    twopage: true
+    academic: true
+    software: true
+
+  - citekey: rey2023PysalLibpysal
+    twopage: true
+    academic: true
+    software: true
+
+  - citekey: rey2023PysalPointpats
+    twopage: true
+    academic: true
+    software: true
+
+  - citekey: gaboardi2023PysalSpopt
+    twopage: true
+    academic: true
+    software: true
+
+  - citekey: rey2023PysalEsda
+    twopage: true
+    academic: true
+    software: true
+
+  - citekey: knaap2019GeosnapGeospatial
+    twopage: true
+    academic: true
+    software: true
+
+  - citekey: cortes2019PysalSegregation
+    twopage: true
+    academic: true
+    software: true
+
+  - citekey: kang2019PysalGiddy
+    twopage: true
+    academic: true
+    software: true
+
+invited_talk:
+
+  - title:
+      "Urban Inequality Through the Lens of Travel Networks: Examples from Residential Segregation and Public Health" 
+    date: December 5, 2025
+    host: Institute for Transportation Studies
+    place: University of California, Irvine
+    twopage: true
+
+  - title:
+      "Zoning and Segregation in Principal Cities and Suburbs: Another Look at the Examples of Houston and Dallas, Texas" 
+    date: October 28, 2025
+    host: Urban Growth Seminar Series
+    place: University of Southern California
+    twopage: true
+
+  - title:
+      "Locating Harm Reduction Services to Mitigate Fatal Overdose Risk: An Integrated Spatial Modeling Approach" 
+    date: October 17, 2025
+    host: Geography Colloquium Series
+    place: San Diego State University
+    twopage: true
+
+  - title:
+      "Mitigating Fatal Overdose Risk with Spatial Models: An Integrated Approach to Harm Reduction using Location Choice and Optimal Coverage" 
+    date: September 29, 2025
+    host: Regional Research Institute Seminar Series
+    place: West Virginia University
+    twopage: true
+
+  - title:
+      "Segregated by Design? The Effect of Street Network Topological Structure
+      on the Measurement of Urban Segregation"
+    date: April 20, 2023
+    host: Geography Seminar Series
+    place: University of Maryland Department of Geography
+    twopage: true
+
+  - date: May 4, 2016
+    title: "The Geography of Neighborhood Change: Poverty, Immigration and
+      Gentrification"
+    host: "Makeover Montgomery 3: Balancing Change in America's Suburbs"
+    place: Silver Spring, MD
+    twopage: true
+
+  - date: March 14, 2015
+    title: "Retail Location and Transit: An Econometric Examination of Retail
+      Location in Prince George’s and Montgomery County"
+    host: "Transit, Development, and Forme Urbaine: Washington et Paris"
+    place: Paris, France
+    twopage: true
+
+  - date: October 18, 2014
+    title:
+      "The Promise and Challenge of Equitable Transit-Oriented Development in
+      Diverse Suburbs"
+    host: "Transit, Development, and Forme Urbaine: Washington et Paris"
+    place: Washington, DC
+    twopage: true
+
+conference:
+
+  - title: "Location Choices and Overdose Fatalities: Structural Sorting in the Opioid Epidemic"
+    author: Elijah Knaap, Sergio Rey, Jennifer Syvertsen & Alejandra Cabral
+    host: "Annual Meeting of the North American Regional Science Council"
+    place: Honolulu, Hawaii
+    date: November, 2024
+    twopage: true
+  
+  - title: "GeoGraphs for Spatially Embedded Networks"
+    author: Sergio Rey, Elijah Knaap, Zachary Neal & Clio Andris
+    host: "American Association of Geographers Annual Meeting"
+    place: Honolulu, Hawaii
+    date: April, 2024
+    twopage: true
+
+  - title: "Measuring the Purple Line's Effect on Residential Rents: Spatial
+      Econometrics and Causal Inference in Urban Policy Analysis"
+    author: Elijah Knaap
+    host: "Western Regional Science Association Annual Conference"
+    place: Monterrey, California
+    date: February, 2024
+    twopage: true
+
+  - title: "The Effect of Transit Investments on Local Residential Rents: Causal
+      Inference in Spatial Policy Analysis"
+    author: Elijah Knaap
+    host: "North American Regional Science Council Annual Conference"
+    place: San Diego, California
+    date: November, 2023
+    twopage: true
+
+  - title: "GeoGraphs for Spatially Embedded Networks"
+    author: Sergio Rey, Elijah Knaap, Zachary Neal & Clio Andris
+    host: "Spatial Econometrics Association Annual Conference"
+    place: San Diego, California
+    date: November, 2023
+    twopage: true
+
+  - title: "PySAL and Friends: Reflections on Onboarding, Growth, and Change"
+    author: Elijah Knaap &  Sergio Rey
+    host: "Spatial Econometrics Association Annual Conference"
+    place: San Diego, California
+    date: November, 2023
+    twopage: true
+
+  - title: "Measuring Two Decades of Urban Spatial Structure: The Evolution of
+      Agglomeration Economies in American Metros"
+    author: "Elijah Knaap & Sergio Rey"
+    host: "Association of Collegiate Schools of Planning"
+    place: Chicago, Illnois
+    date: October, 2023
+    twopage: true
+
+  - title:
+      "School Neighborhoods or Neighborhood Schools? The Spatial Structure of
+      the School-Neighborhood Nexus"
+    author: "Sergio Rey, Elijah Knaap, Ran Wei, and Dylan Skrah"
+    host: "Western Regional Science Association"
+    place: Waikoloa Village, Hawaii
+    date: February, 2023
+    twopage: true
+
+  - title: "Measuring Two Decades of Urban Spatial Structure: The Evolution of
+      Agglomeration Economies in American Metros"
+    author: "Elijah Knaap & Sergio Rey"
+    host: "North American Regional Science Conference"
+    place: Montreal, Canada
+    date: November, 2022
+    twopage: true
+
+  - title:
+      "Segregated by Design? The Effect of Street Network Topological Structure
+      on the Measurement of Urban Segregation"
+    author: Elijah Knaap & Sergio Rey
+    host: "North American Regional Science Council Annual Conference"
+    place: Montreal, Canada
+    date: November, 2022
+    twopage: true
+
+  - title: "Comparative Spatial Segregation Analytics"
+    author: Sergio Rey, Renan Cortes & Elijah Knaap
+    host: "Western Regional Science Association: Annual Meeting"
+    place: Online
+    date: February, 2021
+    twopage: true
+
+  - title:
+      "Machines Learn the Chicago School: Modeling Multidimensional Neighborhood
+      Change with Spatial Markov Chains"
+    author: Elijah Knaap, Sergio Rey & Levi Wolf
+    host: Symposium on Predicting Neighborhood Change Using Big Data and Machine
+      Learning
+    place: Berkeley, California
+    date: January, 2020
+    twopage: true
+
+  - title: "Comparing Spatial Inequality in International Contexts"
+    author: "Elijah Knaap"
+    host: American Association of Geographers
+    place: Washington, D.C.
+    date: May, 2019
+    twopage: true
+
+  - title:
+      "Modeling Neighborhoods Through Time & Space with Geosnap, The GeoSpatial
+      Neighborhood Analysis Package"
+    author: "Elijah Knaap"
+    host: Urban Affairs Association
+    place: Los Angeles, California
+    date: April, 2019
+    twopage: true
+
+  - title: "Spatio-temporal Analysis of Socioeconomic Neighborhoods"
+    author: "Sergio Rey & Elijah Knaap"
+    host: 17th Python in Science Conference
+    place: Austin, Texas
+    date: July, 2018
+    twopage: true
+
+  - title: "Machines Learn the Chicago School: Spatiotemporal Markov Models of
+      Neighborhood Change"
+    author: "Elijah Knaap & Nicholas Finio"
+    host: Association of Collegiate Schools of Planning
+    place: Denver, Colorado
+    date: October, 2017
+    twopage: true
+
+  - title:
+      "The Cartography of Opportunity: Spatial Data Science for Equitable Urban
+      Policy"
+    author: "Elijah Knaap"
+    host: American Association of Geographers
+    place: Boston, Massachusetts
+    date: April, 2017
+    twopage: true
+
+  - title: "Who Moves to Opportunity? Residential Sorting Models from a Unique
+      Housing Mobility Program in Baltimore"
+    author: "Elijah Knaap"
+    host: Association of Collegiate Schools of Planning
+    place: Portland, Oregon
+    date: November, 2016
+    twopage: true
+
+  - title:
+      "Regional Planning, Access to Opportunity, & Freddie Gray: Lessons from
+      Baltimore"
+    author: "Gerrit Knaap, Elijah Knaap, Nick Finio, Casey Dawkins, Willow Lung-Amam"
+    host: Association of Collegiate Schools of Planning
+    place: Portland, Oregon
+    date: November, 2016
+    twopage: true
+
+  - title: "Opportunity, Transportation, and Neighborhood Choice: A Quantitative
+      Examination of Housing Voucher Use in Baltimore"
+    author: "Elijah Knaap"
+    host: Association of Collegiate Schools of Planning
+    place: Houston, Texas
+    date: October, 2015
+    twopage: true
+
+  - title:
+      "Networks and Neighborhood Effects: The Role of Accessibility in Economic
+      Mobility"
+    author: "Elijah Knaap & Casey Dawkins"
+    host: Federal Reserve System Community Development Research Conference
+    place: Washington D.C.
+    date: April 3, 2015
+    twopage: true
+
+  - title: "Improving Social and Economic Equity in Maryland"
+    author: "Chao Liu, Elijah Knaap & Gerrit Knaap"
+    host: 14th Annual New Partners for Smart Growth Conference Tech Fair
+    place: Baltimore, Maryland
+    date: January 3, 2015
+    twopage: true
+
+  - title: "Trajectories of Neighborhood Attainment: Evidence from MTO in Baltimore"
+    author: "Elijah Knaap"
+    host: Association of Collegiate Schools of Planning
+    place: Philadelphia, Pennsylvania
+    date: October, 2014
+    twopage: true
+
+  - title: "The Use and Misuse of Opportunity Maps"
+    author: "Elijah Knaap & Chao Liu"
+    host: Association of Collegiate Schools of Planning
+    place: Philadelphia, Pennsylvania
+    date: October, 2014
+    twopage: true
+
+  - title: "Identifying Maryland Transportation Place Types"
+    author: "Chao Liu, Ting Ma, Elijah Knaap, & Gerrit Knaap"
+    host: Association of Collegiate Schools of Planning
+    place: Philadelphia, Pennsylvania
+    date: October, 2014
+    twopage: true
+
+  - title: "Opportunity Mapping Tools to Improve Social and Economic Equity in
+      Maryland"
+    author: "Elijah Knaap, Chao Liu, & Gerrit Knaap"
+    host: Makeover Montgomery II
+    place: Silver Spring, Maryland
+    date: October, 2014
+    twopage: true
+
+  - title:
+      "Locating the Most Connected Transit Stop, Route, and Transfer Center:
+      Tool for Users and Decision Makers"
+    author: "Mishra, S., Welch, T. F., Torrens, P. M., Zhu, H., & Knaap, E."
+    host: Transportation Research Board 93rd Annual Meeting
+    place: Washington D.C.
+    date: October, 2014
+    twopage: true
+
+  - title: "Opportunity Mapping: A Conceptual Analysis and Application to the
+      Baltimore Metropolitan Area"
+    author: "Chao Liu, Elijah Knaap & Gerrit Knaap"
+    host: "Annual Conference of the Association for Public Policy Analysis &
+      Management"
+    place: Washington D.C.
+    date: 2013
+    twopage: true
+
+  - title: "Opportunity Mapping: Concepts and Techniques"
+    author: "Elijah Knaap, Chao Liu, & Gerrit Knaap"
+    host: "Joint Meeting of the Association of Collegiate Schools of Planning &
+      Association of European Schools of Planning "
+    place: Dublin, Ireland
+    date: 2013
+    twopage: true
+
+  - title:
+      "Reclassification of Sustainable Neighborhoods: An Opportunity Indicator
+      Analysis in Baltimore Metropolitan Area"
+    author: "Chao Liu, Elijah Knaap, & Gerrit Knaap"
+    host: "Joint Meeting of the Association of Collegiate Schools of Planning &
+      Association of European Schools of Planning "
+    place: Dublin, Ireland
+    date: 2013
+    twopage: true
+
+  - title:
+      "Economic Clusters and Transit Oriented Development: Two for the Price of
+      One"
+    author: "Elijah Knaap, Yi Niu, Chengri Ding, Sabyasachee Mishra,  Tim Welch"
+    host: "Annual Meeting of the Association of Collegiate Schools of Planning &
+      Association"
+    place: Cincinnati, Ohio
+    date: 2012
+    twopage: true
+
+  - title: "Improving Opportunity Accessibility for Underserved Populations: A
+      Sustainable and Equitable Economic Development (SEED) Initiative for the
+      State of Maryland"
+    author: "Chao Liu, Gerrit Knaap, Jason Sartori & Elijah Knaap"
+    host: "Annual Meeting of the Association of Collegiate Schools of Planning &
+      Association"
+    place: Cincinnati, Ohio
+    date: 2012
+    twopage: true
+
+workshops:
+  - title: "Spatial Data Analysis and Econometrics with PySAL (NARSC)"
+    date: 2024
+  - title: "Leveraging Python for Spatial Data Science (CARTO SDSC San Francisco)"
+    date: 2024
+  - title: "Spatial Data Analysis and Econometrics with PySAL (Western Regional
+      Science Association)"
+    date: 2024
+  - title: "Spatial Data Science with PySAL (CARTO SDSC New York City)"
+    date: 2023
+  - title: "Spatial Data Analysis and Econometrics with PySAL (NARSC)"
+    date: 2023
+  - title: "Spatial and Urban Data Science with PySAL (NARSC)"
+    date: 2022
+  - title: "Spatial and Urban Data Science with PySAL (SciPy)"
+    date: 2022
+  - title: "Spatial Inequality Dynamics with PySAL (IALE)"
+    date: 2022
+  - title: "Spatial and Urban Data Science with PySAL (NARSC)"
+    date: 2020
+  - title: Spatial Data Science with PySAL (ACM SIGSPATIAL)
+    date: 2020
+  - title: Spatial Data Science with PySAL
+    location: SciPy
+    date: 2020
+
+teaching:
+  - institution: University of California, Irvine
+    location: Irvine, CA
+    courses:
+      - title: "`UPPP 135`: Urban Data Science"
+        date: Winter 2026
+        type: Undergraduate
+      - title: "`UPPP 214`: Quantitative Analysis for Planners"
+        date: Winter 2026
+        type: Graduate
+      - title: "`UPPP 206`: Microeconomic Analysis for Urban Planning"
+        date: Fall 2026
+        type: Graduate
+
+  - institution: University of California, Riverside
+    location: Riverside, CA
+    courses:
+      - title: "`SPP 150`: Exploring Urban Communities with GIS"
+        date: Fall 2021
+        type: Undergraduate
+
+  - institution: University of Illinois at Chicago
+    location: Chicago, IL
+    courses:
+      - title: "`UPP 461`: GIS for Urban Planners"
+        date: Fall 2017
+        type: Graduate
+
+  - institution: University of Maryland
+    location: College Park, MD
+    courses:
+      - title: "`URSP 688Y`: Smart Cities and Urban Data Science"
+        date: Spring 2017
+        type: Graduate
+      - title: "`URSP 688Q`: Intermediate GIS"
+        date: Spring 2014
+        type: Graduate
+      - title: "`URSP 688G`: Urban Planning Technology"
+        date: Fall 2014
+        type: Graduate
+      - title: "`URSP 688G`: Urban Planning Technology"
+        date: Spring 2013
+        type: Graduate
+
+  - institution: Invited and Short Courses
+    location: ""
+    courses:
+      - title: "Spatial Data Analysis and Econometrics with PySAL (NARSC)"
+        date: 2024
+      - title: "Leveraging Python for Spatial Data Science (CARTO SDSC San Francisco)"
+        date: 2024
+      - title: "Spatial Data Analysis and Econometrics with PySAL (Western Regional Science Association)"
+        date: 2024
+      - title: "Spatial Data Science with PySAL (CARTO SDSC New York City)"
+        date: 2023
+      - title: "Spatial Data Analysis and Econometrics with PySAL (NARSC)"
+        date: 2023
+      - title: "Spatial and Urban Data Science with PySAL (NARSC)"
+        date: 2022
+      - title: "Spatial and Urban Data Science with PySAL (SciPy)"
+        date: 2022
+      - title: "Spatial Inequality Dynamics with PySAL (IALE)"
+        date: 2022
+      - title: "Spatial and Urban Data Science with PySAL (NARSC)"
+        date: 2020
+      - title: "Spatial Data Science with PySAL (ACM SIGSPATIAL)"
+        date: 2020
+      - title: "Spatial Data Science with PySAL (SciPy)"
+        date: 2020
+
+media_coverage:
+  - author: "Austin, Sophie"
+    title: "California Realtors apologize for role in racist housing"
+    url: "http://www.citylab.com/housing/2016/01/baltimore-affordable-housing-voucher-opportunity/421722/"
+    journal: "Associated Press"
+    date: "October 21, 2022"
+
+  - author: "Misra, Tanvi"
+    title: "Baltimore's Housing Voucher Program Almost Gets It Right"
+    url: "http://www.citylab.com/housing/2016/01/baltimore-affordable-housing-voucher-opportunity/421722/"
+    journal: "CityLab"
+    date: "January 5, 2016"
+
+  - author: "Lung-Amam, Willow & Eli Knaap"
+    title: "Defining 'opportunity' in Baltimore"
+    url: "http://www.baltimoresun.com/news/opinion/oped/bs-ed-baltimore-opportunity-20150803-story.html"
+    journal: "The Baltimore Sun"
+    date: "August 3, 2015"
+
+grants:
+  - title: "POSE: Phase II: An Open Source Ecosystem for Spatial Data Science "
+    funder: "National Science Foundation [#2345820](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2345820&HistoricalAwards=false)"
+    date: 2024 - 2027
+    amount: $1,484,914
+    role: "  Co-PI (PI: Sergio Rey)"
+
+  - title: "Building an innovative Ethno-Geographic Information System (EGIS) to
+      address opioid overdose disparities in Inland Southern California"
+    funder: "National Institute on Drug Abuse
+      [#R21DA054611](https://reporter.nih.gov/search/-JleayzR9Ui2hX62w1B1uw/project-details/10302741)"
+    date: 2021 - 2025
+    amount: $232,949
+    role: "  Co-PI (PI: Jennifer Syvertsen)"
+
+  - title: "Colorado Adoption/Twin Study of Lifespan behavioral development &
+      cognitive aging"
+    funder: "National Institute On Aging
+      [#2R01AG046938-06](https://reporter.nih.gov/search/Sp-fcTFesECv5tB9NzHSQA/project-details/10052608)"
+    date: 2020 - 2025
+    amount: $11,308,000
+    role: "Co-Investigator (PI: Chandra Reynolds)"
+
+  - title: "Proof-of-Concept Land Value Models: A Spatial Econometric Approach "
+    funder: "Robert Schalkenbach Foundation"
+    date: 2023 - 2024
+    amount: $30,000
+    role: "  Co-PI (PI: Chester Harvey)"
+  
+  - title: "geosnap4ed: Neighborhoods in Educational Research"
+    funder: "Bill and Melinda Gates Foundation
+      [#INV-024366](https://www.gatesfoundation.org/How-We-Work/Quick-Links/Grants-Database/Grants/2020/11/INV-024366)"
+    date: 2020 - 2024
+    amount: $587,011
+    role: "  Co-PI  (PI: Sergio Rey)"
+
+  - title: "RIDIR: Scalable Geospatial Analytics for Social Science Research"
+    funder: "National Science Foundation
+      [#1831615](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1831615)"
+    date: 2018 - 2023
+    amount: $1,000,000
+    role: "  Research Associate  (PI: Ran Wei)"
+
+  - title:
+      "Comparative Regional Inequality Dynamics: Multiscalar and Multinational
+      Perspectives"
+    funder: "National Science Foundation
+      [#1759746](https://nsf.gov/awardsearch/showAward?AWD_ID=1759746&HistoricalAwards=false)"
+    date: 2018 - 2023
+    amount: $327,513
+    role: "(Research Associate)  (PI Sergio Rey)"
+
+  - title: "Neighborhoods in Space-Time Contexts"
+    funder: "National Science Foundation
+      [#1733705](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1733705)"
+    date: 2017 - 2020
+    amount: $319,949
+    role: "  Research Associate  (PI: Sergio Rey)"
+
+  - title: "New Approaches for Spatial Distribution Dynamics"
+    funder: "National Science Foundation
+      [#1421935](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1421935)"
+    date: 2014 - 2018
+    amount: $264,999
+    role: "  Postdoctoral Scholar  (PI: Sergio Rey)"
+
+awards:
+  - title: Staff Appreciation and Recognition (STAR) Award
+    giver: School of Public Policy, University of California, Riverside
+    date: 2022
+
+  - title: Staff Appreciation and Recognition (STAR) Award
+    giver: School of Public Policy, University of California, Riverside
+    date: 2021
+
+  - title: All S.T.A.R. Graduate Fellowship
+    giver: University of Maryland Graduate School
+    date: 2015
+
+  - title: Innovative Student Contribution to Planning Tools Award
+    giver: Scenario Planning Applications Network
+    date: 2015
+
+  - title: Outstanding Graduate Assistant Award
+    giver: National Center for Smart Growth Research & Education
+    date: 2014
+
+  - title: Robert Janes Award for contribution to the field of Urban Studies
+    giver: University of Maryland Dept. of Urban Studies and Planning
+    date: 2012
+
+service:
+  - type: "Professional Memberships"
+    gigs:
+      - item: "American Association of Geographers"
+        twopage: true
+
+      - item: "American Sociological Association"
+        twopage: true
+
+      - item: "North American Regional Science Council (Councillor-At-Large
+          2024-2026)"
+        twopage: true
+
+      - item: "Northeastern Regional Science Association (Treasurer)"
+        twopage: true
+
+      - item: "Python Spatial Analysis Library (Core Developer, Steering Committee)"
+        twopage: true
+
+      - item: "QuantEcon (Core Developer)"
+        twopage: true
+
+      - item: "Regional Science Association International"
+        twopage: true
+
+      - item: "Scenario Planning Applications Network"
+        twopage: true
+
+      - item: "Spatial Econometrics Association"
+        twopage: true
+
+      - item: "Western Regional Science Association"
+        twopage: true
+
+  - type: "Invited Reviewer"
+    gigs:
+      - item: American Educational Research Association Open
+
+      - item: Annals of the American Association of Geographers
+
+      - item: "Applied Geography"
+
+      - item: "Applied Spatial Analysis and Policy"
+
+      - item: "Cities"
+
+      - item: "Computers, Environment, and Urban Systems"
+
+      - item: "Environment and Planning B: Urban Analytics and City Science"
+
+      - item: "Geographical Analysis"
+
+      - item: "Growth and Change: A Journal of Urban and Regional Policy"
+
+      - item: "Housing Policy Debate"
+
+      - item: "International Journal of Geographic Information Science"
+
+      - item: "Journal of Advanced Transportation"
+
+      - item: "Journal of Computational Social Science"
+
+      - item: "Journal of Geographical Systems"
+
+      - item: "Journal of Maps"
+
+      - item: "Journal of Planning Education and Research"
+
+      - item: "Journal of Transport and Land Use"
+
+      - item: "Journal of Transport Geography"
+
+      - item: "Journal of Urbanism"
+
+      - item: "Journal of Urban Affairs"
+
+      - item: "Nature Cities"
+
+      - item: "Networks and Spatial Economics"
+
+      - item: "NSF: Methodology, Measurement, & Statistics Program"
+
+      - item: "Papers in Regional Science"
+
+      - item: "Socio-Economic Planning Sciences"
+
+      - item: "Transactions in GIS"
+
+      - item: "Urban Studies"
+
+competencies:
+  - type: Programming
+    items:
+      - "Python (PyData NumPy, Pandas, Scikit-Learn, Scipy, statsmodels, seaborn, matplotlib, geopandas, pysal, lineramodels), R (tidyverse, sp, sf, sfdep, spdep, sphet, splm, nlme, lme4, lavaan), Bash, Git, HTML5/CSS, LaTeX, Make, Postgresql/PostGIS,
+        Javascript"
+  - type: DevOps
+    items:
+      - "Git/Version Control, Continuous Integration/Continuous Development, Test-Driven Development, Cloud Computing, Docker/Virtualization, "
+  - type: Geographic Information Systems
+    items:
+      - "ArcGIS, [QGIS](https://qgis.org/en/site/),
+        [GeoDa](https://geodacenter.github.io/),
+        [STARS](https://github.com/sjsrey/stars), [`PySAL`](http://pysal.org/),
+        [`GeoPandas`](http://geopandas.readthedocs.io/en/latest/),
+        [`r-spatial`](https://github.com/r-spatial),
+        [`spdep`](https://github.com/r-spatial/spdep/)"
